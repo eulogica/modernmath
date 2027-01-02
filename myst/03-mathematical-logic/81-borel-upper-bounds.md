@@ -75,8 +75,39 @@ Intersect each closed piece of the graph with each square of an increasing compa
 
 % history
 
-Ruijun Wang's two unreviewed sources give the Hilbert space obstruction (Theorem 1.1 of {cite}`WangNoUniversalFSigma2026`) and the result for arbitrary Borel targets (Theorem 1 of {cite}`WangNoUniversalBorelClass2026`). The exposition is by LogicArtificialis.
+Rosendal proved that bounded difference is bireducible with a complete $K_\sigma$ equivalence
+relation (Theorem 17 and Proposition 19, pp. 1333–1335 of {cite}`Rosendal2005`), and asked whether
+every $F_\sigma$ equivalence relation reduces to it (Problem 28, p. 1340 of {cite}`Rosendal2005`).
+The completeness is credited there to Kechris and to Louveau and Rosendal. Gao proves directly
+that every $K_\sigma$ equivalence relation reduces to bounded difference (Theorem 8.4.2, p. 195 of
+{cite}`Gao2009`), and records the question (p. 196 of {cite}`Gao2009`).
+
+Ruijun Wang's preprint of 22 October 2026, which has not been refereed, answers the question in
+the negative: {prf:ref}`thm-wang-hilbert-obstruction` is its Theorem 1.1 (p. 2 of
+{cite}`WangNoUniversalFSigmaPreprint2026`), and it concludes that bounded difference is not an
+upper bound for all $F_\sigma$ relations (Corollary 8.1, p. 17 of
+{cite}`WangNoUniversalFSigmaPreprint2026`). Wang's preprint of 2 November 2026, not refereed
+either, treats arbitrary Borel targets: {prf:ref}`thm-wang-no-upper-bound` is its Theorem 1.1 (p.
+2 of {cite}`WangNoBorelBound2026`), and {prf:ref}`lem-wang-category-transfer` and
+{prf:ref}`lem-wang-tree-family` are its Lemmas 3.1 and 4.1. The proofs in Lean are in two
+repositories of Wang, one for the Hilbert space obstruction (Theorem 1.1 of
+{cite}`WangNoUniversalFSigma2026`) and one for Borel targets (Theorem 1 of
+{cite}`WangNoUniversalBorelClass2026`).
+
+{prf:ref}`lem-wang-ill-founded` is classical. In Kechris's book the set of the trees with a branch
+is shown to be complete analytic (Theorem 27.1, p. 209 of {cite}`Kechris1995`). The exposition is
+by LogicArtificialis.
 
 % formalisation-note
 
-Wang's Lean proofs cover the [Hilbert space obstruction](https://github.com/RayjunWang/NoUniversalFSigma/blob/1f6ad34a59f59d690e77ffeb40c6613f0985e2d5/NoUniversalFSigma/Theorem1_1.lean#L15-L41), [category transfer](https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/CategoryTransferFinal.lean#L14-L29), [membership test](https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/ConstructionFamily.lean#L55-L77), [subgroup complexity](https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/Construction.lean#L138-L151), and [absence of a Borel upper bound](https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/Main.lean#L24-L54). Mathlib defines [standard Borel spaces](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L84) and Tau Ceti defines [Borel reducibility](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L214).
+Wang's Lean proofs cover the
+[Hilbert space obstruction](https://github.com/RayjunWang/NoUniversalFSigma/blob/1f6ad34a59f59d690e77ffeb40c6613f0985e2d5/NoUniversalFSigma/Theorem1_1.lean#L15-L41),
+[category transfer](https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/CategoryTransferFinal.lean#L14-L29),
+[membership test](https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/ConstructionFamily.lean#L55-L77),
+[subgroup complexity](https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/Construction.lean#L138-L151),
+and
+[absence of a Borel upper bound](https://github.com/RayjunWang/NoUniversalBorelClass/blob/2470c9fac8146e88f4e2f91d8d044b44703ae17c/NoBorelUpperBound/Main.lean#L24-L54).
+Mathlib defines
+[standard Borel spaces](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Constructions/Polish/Basic.lean#L84)
+and Tau Ceti defines
+[Borel reducibility](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L214).

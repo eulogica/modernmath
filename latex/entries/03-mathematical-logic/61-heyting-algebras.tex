@@ -628,14 +628,14 @@ of $H$ onto its image, which is a Heyting subalgebra of $\mathcal{O}(X)$.
 \end{proof}
 
 \begin{remark}[Intuitionistic logic]\label{rem:heyting-logic}
-\uses{def:heyting-algebra, thm:heyting-representation}
-\source{\cite[pp.~51--52]{Rasiowa1974}; \cite[pp.~57 and~65]{Rasiowa1974};
-  \cite[Exercise~XI.5, pp.~274--275, and p.~315]{Rasiowa1974}}
-Heyting algebras characterise intuitionistic logic algebraically. They are dual to the Brouwerian
-algebras. An instance of the connection with logic is Glivenko's theorem, given here without proof: a
-formula $\alpha$ of the intuitionistic propositional calculus is semantically valid, that is, takes
-the value $1$ under every valuation in the two-element Boolean algebra, if and only if
-$\neg\neg\alpha$ is derivable in that calculus.
+\uses{def:heyting-algebra, thm:heyting-representation, thm:intuitionistic-completeness, thm:glivenko}
+\source{\cite[pp.~51--52]{Rasiowa1974}; \cite[pp.~57 and~65]{Rasiowa1974}}
+Heyting algebras characterise intuitionistic logic algebraically: a propositional formula is derivable
+in the intuitionistic propositional calculus if and only if it takes the value $1$ under every valuation
+in every Heyting algebra (Theorem~\ref{thm:intuitionistic-completeness}). They are dual to the Brouwerian
+algebras. Another instance of the connection with logic is Glivenko's theorem
+(Theorem~\ref{thm:glivenko}): a propositional formula $\alpha$ takes the value $1$ under every valuation in
+the two-element Boolean algebra if and only if $\neg\neg\alpha$ is derivable in that calculus.
 \end{remark}
 
 \history
@@ -643,7 +643,7 @@ $\neg\neg\alpha$ is derivable in that calculus.
 The algebras are named after Heyting, who published a formal system of intuitionistic logic in 1930
 \cite{Heyting1930}. Glivenko had already shown in 1929 that the double negation of every
 classically provable formula is provable in intuitionistic propositional logic \cite{Glivenko1929}.
-This is the theorem in Remark~\ref{rem:heyting-logic}.
+This is Theorem~\ref{thm:glivenko}.
 
 The connection with ordered sets and with topology was found in the second half of the 1930s. Stone
 extended the representation of Boolean algebras to distributive lattices in 1937, with prime ideals
@@ -685,7 +685,7 @@ and~\ref{prop:pseudocomplement-rules} are taken from this book, except the rules
 $0\Rightarrow b$, for monotonicity, and for the double negation. The representation theorem is
 \cite[Theorem~IV.6.7, p.~65]{Rasiowa1974}, which also shows that the space is compact and $T_0$,
 and derives the result from \cite[Theorem~IV.3.1, pp.~57--58]{Rasiowa1974}. The algebraic
-characterisation of intuitionistic logic is the subject of \cite[Chapter~X]{Rasiowa1974}.
+characterisation of intuitionistic logic is the subject of \cite[Chapter~XI]{Rasiowa1974}.
 
 % formalisation-note
 

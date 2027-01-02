@@ -18,8 +18,16 @@ classification of finitely generated groups (Page~\ref{sec:fg-groups-classificat
 
 \begin{definition}[Relations of the map]\label{def:map-relations}
 \uses{prop:universal-analytic, rem:minimal-subshifts, def:homeomorphism-group, rem:cantor-minimal, def:fg-groups-space, thm:virtual-isomorphism, rem:metric-subclasses, def:lo-wo}
-\source{\cite[Section~2]{Thomas2008};
-  \cite[Definitions~1.1 and~1.2, Notation~1.4, and Remark~2.3]{Thomas2008}}
+\earliest{\cite[\S6, pp.~286--287 of the English translation]{Grigorchuk1984} for the space of the
+  marked groups with $m$ generators, in item (5)}
+\earliest{\cite[Section~1]{Thomas2003BLMS} for virtual isomorphism on the space of the groups with
+  universe $\mathbb{N}$, in item (5)}
+\origin{\cite[\S2, pp.~659--660]{Champetier2000} for the spaces of marked groups and their union, in
+  item (5); \cite[Definitions~1.1 and~1.2, p.~282, Notation~1.4, p.~283, and Section~2,
+  pp.~285--287]{Thomas2008} for the same spaces and the three relations on them, in item (5);
+  \cite[Sections~2.2 and~2.4, pp.~218 and~222--223]{Kaya2017Pointed} for item (3)}
+\othername{\cite[Section~1]{Thomas2003BLMS} and \cite[Definition~1.2, p.~282]{Thomas2008}:
+  \emph{commensurable up to finite kernels}, for virtually isomorphic}
 Besides the relations named on earlier pages, the map uses the following ones.
 \begin{enumerate}
 \item $E_{\Sigma^1_1}$ is an analytic equivalence relation to which every
@@ -76,7 +84,26 @@ relations $E_{\omega_1}$ and $\mathrm{id}(2^{\mathbb{N}})$, are incomparable.}\l
 
 \begin{theorem}\label{thm:map-reductions}
 \uses{def:map-relations, def:identity-relation, def:e0, def:lo-wo, thm:local-tfa, def:tfa-finite-rank, def:turing-equivalence, def:e-infinity, def:e1, def:ell-infinity, def:power, def:ellp, def:jump, def:iterated-jumps, def:measure-equivalence, thm:hjorth-tfa-tower, thm:universal-orbit-er}
-\source{\cite{Thomas2008}}
+\earliest{\cite[Theorem~1.4 and Corollary~1.5]{Thomas2002RankTwo} for ${\cong_2}<_B{\cong_3}$, in item (2)}
+\earliest{\cite[Theorem~5.1 and Corollary~5.3, pp.~248--252]{Thomas2003JAMS} for $E_0<_B{\cong^p_2}$, in item (2), in
+  the form that ${\cong^p_2}$ is not treeable, and so neither smooth nor Borel reducible to $E_0$;
+  \cite[Theorems~1.2 and~1.3, pp.~236--237, with Sections~3, 4, and~6, pp.~240--248
+  and~254--256]{Thomas2003JAMS} for ${\cong_3}<_BE_\infty$, in item (2)}
+\earliest{\cite[Theorem~1.1 and Corollary~1.2, p.~234, with Sections~3 to~6, pp.~236--251]{HjorthThomas2006} for
+  ${\cong^p_2}<_B{\cong_2}$ and for the incomparability of ${\cong^2_2}$ and ${\cong^3_2}$, in item (2)}
+\earliest{\cite[Theorems~1.1, 1.4, and~1.5, with Sections~2 and~3]{Thomas2003BLMS} for
+  $E_1\leq_B{\approx}$ and for the step from isomorphism to ${\approx}$, which gives
+  $E_\infty<_B{\approx}$, in item (3)}
+\earliest{\cite[Theorem~3.6, with Lemma~2.3]{Thomas2006Cayley} for $E_0\leq_B{\sim_{\mathrm{QI}}}$, in
+  item (3), in the form that ${\sim_{\mathrm{QI}}}$ is not smooth, on the space of the groups with
+  universe $\mathbb{N}$}
+\earliest{\cite[Theorems~3.2, 6.4, and~6.11, pp.~288, 301, and~303--305]{Thomas2008} for
+  ${\approx}<_BE_{\ell^\infty}$ and ${\sim_{\mathrm{QI}}}\leq_BE_{\ell^\infty}$, in item (3), on the
+  space of marked groups and with $E_{K_\sigma}$ in place of $E_{\ell^\infty}$}
+\earliest{\cite[Theorem~1, p.~216, with Section~4, pp.~227--232]{Kaya2017Pointed} for
+  ${=^+}\leq_B{\cong_{\mathrm{CMS}}}$, in item (4)}
+\earliest{\cite[Theorem~18 and Corollary~19, p.~1203]{Clemens2012} for
+  ${\cong^0_i}\not\leq_B{\cong_{\mathrm{graphs}}}$, in item (5)}
 \begin{enumerate}
 \item $\mathrm{id}(1)<_B\mathrm{id}(2)<_B\mathrm{id}(3)<_B\mathrm{id}(\mathbb{N})<_B\mathrm{id}(2^{\mathbb{N}})<_BE_0$,
   and $\mathrm{id}(\mathbb{N})<_BE_{\omega_1}<_BE_{\Sigma^1_1}$; neither of
@@ -104,8 +131,8 @@ relations $E_{\omega_1}$ and $\mathrm{id}(2^{\mathbb{N}})$, are incomparable.}\l
 
 \begin{proof}
 \uses{cor:e0-successor, prop:perfectly-many-classes, prop:universal-analytic, thm:local-tfa, thm:thomas-rank, thm:e-infinity-universal, thm:turing-not-hyperfinite, thm:djk, rem:minimal-subshifts, thm:thomas-velickovic, thm:virtual-isomorphism, prop:benchmark-nonreductions, thm:rosendal, thm:hkl, def:ell-infinity, thm:e0-power-not-sigma3, prop:pi03-reductions, rem:jump-orbit, cor:ellp-not-classifiable, prop:countable-below-jump, thm:jump-increases, def:iterated-jumps, thm:topological-realisation, thm:non-archimedean-classifiable, def:classifiable, thm:graphs-complete, thm:complete-analytic, rem:cantor-minimal, rem:cantor-homeomorphisms, def:homeomorphism-group, thm:benchmark-reductions, thm:friedman-stanley-complete, thm:paolini-shelah, rem:metric-subclasses, thm:clemens-gao-kechris, thm:miller, prop:orbit-er-analytic, def:lo-wo, prop:lo-wo, prop:ellp-below-ell-infinity}
-\source{\cite[Section~1 and Theorem~3.2]{Thomas2008}; \cite[Theorem~1.11]{Thomas2008};
-  \cite[Theorem~1.13]{Thomas2008}}
+\source{\cite[Theorems~3.1, 3.2, and~6.4]{Thomas2008}; \cite[Theorem~6.11]{Thomas2008};
+  \cite[Theorem~3.6]{Thomas2006Cayley}; \cite[Theorem~1.13]{Thomas2008}}
 We use two facts throughout. If $E\leq_BF$ and $F$ is Borel, then $E$ is
 Borel, being the preimage of $F$ under the product of a Borel map with itself;
 and if $f$ is a Borel reduction of $E$ to $F$, then every $E$-class is the
@@ -248,9 +275,7 @@ group, which is Borel (Theorem~\ref{thm:miller}).
 
 \begin{theorem}\label{thm:map-preprints}
 \uses{def:map-relations, def:e-infinity, def:e1, thm:map-reductions, prop:benchmark-nonreductions, thm:e1-orbit}
-\origin{\cite{LupiniQuasiIsometry2026}}
-\source{\cite[Theorem~1.2]{LupiniQuasiIsometry2026}; \cite[Theorem~1.1]{LupiniQuasiIsometry2026};
-  \cite[Conjecture~1.6]{Thomas2003BLMS}; \cite[Section~3]{Thomas2008}}
+\origin{\cite[Theorems~1.1 and~1.2, p.~2, with the proofs on pp.~19--21]{LupiniQuasiIsometry2026}}
 On the space $\mathcal{G}_{\mathrm{m}}$ of marked groups, there are continuous maps
 that reduce $E_\infty$ to isomorphism and to quasi-isometry at once, and $E_1$ to
 quasi-isometry. Hence
@@ -286,10 +311,8 @@ since $E_\infty\leq_B{\sim_{\mathrm{QI}}}$ and $E_\infty\not\leq_BE_1$
 
 \begin{theorem}\label{thm:map-vi-qi}
 \uses{def:map-relations, def:ell-infinity, thm:rosendal, thm:map-reductions}
-\origin{\cite{LupiniQIKsigma2026}}
-\source{\cite[Theorem~C]{LupiniQIKsigma2026}; \cite[Theorem~A]{LupiniQIKsigma2026};
-  \cite[Corollary~B]{LupiniQIKsigma2026}; \cite[Conjectures~1.6 and~1.9]{Thomas2008};
-  see also \cite[Question~1.7]{Thomas2003BLMS}}
+\origin{\cite[Theorem~A, p.~4, Corollary~B, p.~5, and Theorem~C, p.~6, with the proofs on pp.~19
+  and~20--28]{LupiniQIKsigma2026}}
 On the space $\mathcal{G}_{\mathrm{m}}$ of marked groups, there is a continuous map
 that reduces virtual isomorphism to quasi-isometry. There is also a continuous map from the compact
 space $\prod_{n\geq1}\{0,\dots,n-1\}$ to $\mathcal{G}_{\mathrm{m}}$ that reduces
@@ -349,8 +372,8 @@ ${\sim_{\mathrm{QI}}}\leq_BE_{\ell^\infty}$ by Theorem~\ref{thm:map-reductions}(
 
 \begin{remark}\label{rem:map-thomas-conjectures}
 \uses{thm:map-reductions, thm:map-preprints, thm:map-vi-qi}
-\source{\cite[Conjectures~1.6 and~1.9]{Thomas2008}; \cite[Theorem~1.10]{Thomas2008};
-  \cite[Theorem~1.11]{Thomas2008}; \cite[Theorem~1.12]{Thomas2008}}
+\earliest{\cite[Theorems~1.10 to~1.12, p.~284, with the proofs of Theorem~4.6, pp.~292--295, and of
+  Theorem~6.11, pp.~303--305]{Thomas2008} for the last sentence}
 By Theorem~\ref{thm:map-vi-qi}, virtual isomorphism is strictly Borel reducible to
 quasi-isometry on the space of marked groups, and quasi-isometry is a universal
 $K_\sigma$ equivalence relation. The same holds for graphs:
@@ -369,33 +392,35 @@ directly above equality of real numbers among the Borel equivalence relations in
 \cite{HKL1990}. Most arrows of the map come from the papers that followed, and are credited on the
 pages to which the proof of Theorem~\ref{thm:map-reductions} refers. The arrow to conjugacy of
 Cantor minimal systems is due to Kaya \cite[Theorems~1 and~2]{Kaya2017Pointed}, and the strictness
-of the arrow to isometry of zero-dimensional Polish metric spaces to Clemens
-\cite[Section~3]{ClemensGaoKechris2001}.
+of the arrow to isometry of zero-dimensional Polish metric spaces to Clemens, whose result was
+announced in 2001 \cite[Theorem~3.2]{ClemensGaoKechris2001} and published with a proof in 2012
+\cite[Corollary~19]{Clemens2012}. The chain of the isomorphism relations of torsion-free abelian
+groups of rank two and three in item (2) is due to Thomas \cite[Theorem~1.4 and
+Corollary~1.5]{Thomas2002RankTwo}, \cite[Theorems~1.2 and~1.3 and Corollary~5.3]{Thomas2003JAMS} and to Hjorth
+and Thomas \cite[Theorem~1.1 and Corollary~1.2]{HjorthThomas2006}.
 
-The space of marked groups was introduced by Grigorchuk in 1984 \cite{Grigorchuk1984}, and studied
-by Champetier in 2000 \cite{Champetier2000}. Isomorphism of finitely generated groups is a
-universal countable Borel equivalence relation by a theorem of Thomas and Veli\v{c}kovi\'c of 1999
-\cite{ThomasVelickovic1999}. In 2003 Thomas proved that virtual isomorphism is strictly more
-complicated, by reducing $E_1$ to it \cite[Theorems~1.4 and~1.5]{Thomas2003BLMS}. The same paper
-conjectures that isomorphism is strictly Borel reducible to quasi-isometry, and asks the same for
-virtual isomorphism \cite[Conjecture~1.6 and Question~1.7]{Thomas2003BLMS}. In a second paper, of
-2008, Thomas showed that the three relations are $K_\sigma$ equivalence relations on the space of
-marked groups \cite[Sections~2 and~3, with Theorem~3.2]{Thomas2008}, and that virtual isomorphism
-is not a universal one \cite[Theorems~1.11 and~6.11]{Thomas2008}. It follows there from results of
-Rosendal \cite{Rosendal2005} that quasi-isometry of connected $4$-regular graphs is universal
-\cite[Theorems~1.10 and~1.12, and Definition~4.1]{Thomas2008}. Thomas conjectured that
-quasi-isometry of finitely generated groups is universal too, and that virtual isomorphism is
-strictly Borel reducible to it \cite[Conjectures~1.6 and~1.9]{Thomas2008}, and left open whether
-quasi-isometry is essentially countable \cite[Section~3]{Thomas2008}. That it is not smooth had
-been known to Thomas before \cite[Theorem~1.13]{Thomas2008}.
+The space of marked groups was introduced by Grigorchuk in 1984 \cite{Grigorchuk1984}, and studied by
+Champetier in 2000 \cite{Champetier2000}. Isomorphism of finitely generated groups is a universal countable
+Borel equivalence relation by a theorem of Thomas and Veli\v{c}kovi\'c of 1999 \cite{ThomasVelickovic1999}.
+In 2003 Thomas proved that virtual isomorphism is strictly more complicated, by reducing $E_1$ to it
+\cite[Theorems~1.4 and~1.5]{Thomas2003BLMS}. The same paper conjectures that isomorphism is strictly Borel
+reducible to quasi-isometry, and asks the same for virtual isomorphism \cite[Conjecture~1.6 and
+Question~1.7]{Thomas2003BLMS}. In a second paper, of 2008, Thomas showed that the three relations are
+$K_\sigma$ equivalence relations on the space of marked groups \cite[Theorems~3.1, 3.2,
+and~6.4]{Thomas2008}, and that virtual isomorphism is not a universal one \cite[Theorems~1.11
+and~6.11]{Thomas2008}. It follows there from results of Rosendal \cite{Rosendal2005} that quasi-isometry of
+connected $4$-regular graphs is universal \cite[Theorems~1.10 and~1.12, and Definition~4.1]{Thomas2008}.
+Thomas conjectured that quasi-isometry of finitely generated groups is universal too, and that virtual
+isomorphism is strictly Borel reducible to it \cite[Conjectures~1.6 and~1.9]{Thomas2008}, and left open
+whether quasi-isometry is essentially countable \cite[Section~3]{Thomas2008}. Thomas had proved in 2006 that
+it is not smooth \cite[Theorem~3.6]{Thomas2006Cayley}, \cite[Theorem~1.13]{Thomas2008}.
 
-The three orange arrows of Figure~\ref{fig:reducibility-map} are theorems of LogicArtificialis from
-two preprints on Zenodo of 2026, which have not been refereed. The first preprint reduces
-$E_\infty$ and $E_1$ to quasi-isometry. It confirms the conjecture on isomorphism, and shows that
-quasi-isometry is not essentially countable \cite[Theorems~1.1 and~1.2]{LupiniQuasiIsometry2026}.
-The second reduces virtual isomorphism to quasi-isometry \cite[Theorem~C]{LupiniQIKsigma2026} and
-shows that quasi-isometry is a universal $K_\sigma$ equivalence relation
-\cite[Theorem~A and Corollary~B]{LupiniQIKsigma2026}; this proves the two conjectures of 2008. The
-proofs are on Page~\ref{sec:fg-groups-classification}. The relation $E_{K_\sigma}$ is defined by
-Thomas on the product of the sets $\{1,\dots,n\}$, and in the text on that of the sets
-$\{0,\dots,n-1\}$.
+The three orange arrows of Figure~\ref{fig:reducibility-map} are theorems of LogicArtificialis from two
+preprints on Zenodo of 2026, which have not been refereed. The first preprint reduces $E_\infty$ and $E_1$
+to quasi-isometry. It confirms the conjecture on isomorphism, and shows that quasi-isometry is not
+essentially countable \cite[Theorems~1.1 and~1.2]{LupiniQuasiIsometry2026}. The second reduces virtual
+isomorphism to quasi-isometry \cite[Theorem~C]{LupiniQIKsigma2026} and shows that quasi-isometry is a
+universal $K_\sigma$ equivalence relation \cite[Theorem~A and Corollary~B]{LupiniQIKsigma2026}; this proves
+the two conjectures of 2008. The proofs are on Page~\ref{sec:fg-groups-classification}. The relation
+$E_{K_\sigma}$ is defined by Thomas on the product of the sets $\{1,\dots,n\}$, and in the text on that of
+the sets $\{0,\dots,n-1\}$.

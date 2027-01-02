@@ -155,37 +155,53 @@ Let $X$ be a Polish $S_\infty$-space and $E=E^X_{S_\infty}$.
 
 % history
 
-Scott published the theorem that a countable structure is determined up to isomorphism by one
-sentence of $L_{\omega_1\omega}$ in 1965 {cite:p}`Scott1965`. In the same volume Karp
+The theorem that a countable structure is determined up to isomorphism by one sentence of
+$L_{\omega_1\omega}$ is in a paper of Scott for a symposium of 1963, printed in 1965
+{cite:p}`Scott1965`, to which Nadel and Hodges credit it (p. 275 of {cite}`Nadel1974`, p. 129 of
+{cite}`Hodges1993`). Another paper of Scott, of 1964, refers to this result and proves a more
+general one without logic: for every closed group of permutations of the natural numbers, the
+orbits of its action on the sets of natural numbers are Borel sets (pp. 117–122 of
+{cite}`Scott1964`). Barwise takes the canonical Scott sentences from a proof of Chang of 1968
+(Notes 6.15, p. 303 of {cite}`Barwise1975`). In the volume of Scott's paper of 1965 Karp
 characterised the structures that satisfy the same infinitary sentences by systems of partial
-isomorphisms {cite:p}`Karp1965`, whence {prf:ref}`lem-karp`. In 1974 Nadel bounded the ranks by
-means of admissible sets: Nadel's own statement is the bound $o(M)+\omega$ on the quantifier
-rank of the canonical Scott sentence (Theorem 3.3 of {cite}`Nadel1974`), and Gao proves the
-bound on the Scott rank itself (Theorem 12.3.3 of {cite}`Gao2009`). Gao credits the criterion at
-the end of {prf:ref}`rem-scott-rank-bounds` to Sacks (Theorem 12.3.4 of {cite}`Gao2009`).
+isomorphisms ({cite}`Karp1965`, p. 293 of {cite}`Barwise1975`), whence {prf:ref}`lem-karp`;
+Barwise and Eklof spelled out the case of countable structures in 1970, for formulas of bounded
+quantifier rank (Corollary 1.4, p. 33 of {cite}`BarwiseEklof1970`). In 1974 Nadel bounded the
+ranks by means of admissible sets: the Scott rank of a structure is at most $o(A)$ for every
+admissible set $A$ on which the structure lives, whence the bound $o(M)+\omega$ on the quantifier
+rank of the canonical Scott sentence (Theorem 3.3 and the argument before it, p. 278 of
+{cite}`Nadel1974`). Barwise and Sacks found this independently (p. 279 of {cite}`Nadel1974`). Gao
+proves the bound on the Scott rank by means of computable well-orders (Theorem 12.3.3 of
+{cite}`Gao2009`). Gao credits the criterion at the end of {prf:ref}`rem-scott-rank-bounds` to
+Sacks (Theorem 12.3.4 of {cite}`Gao2009`).
 
-In 1989 Friedman and Stanley compared the classes of well-founded trees of bounded countable
-rank, up to isomorphism (Section 1.2 of {cite}`FriedmanStanley1989`); Gao explains that these
-are, in essence, the iterated jumps (Section 13.2 of {cite}`Gao2009`). Becker and Kechris proved
-in 1996 that isomorphism on an invariant Borel class is Borel exactly when the Scott ranks are
-bounded below $\omega_1$, and that every Borel orbit equivalence relation of $S_\infty$ is
-reducible to isomorphism of well-founded extensional relations of bounded countable rank
-(Sections 7.1 and 7.3 of {cite}`BeckerKechris1996`); this is
-{prf:ref}`cor-borel-s-infinity-orbits` in another form. Friedman extended this in 2000 to all
-Borel equivalence relations that admit classification by countable structures
-{cite:p}`Friedman2000`.
+In 1989 Friedman and Stanley compared the classes of well-founded trees of bounded countable rank,
+up to isomorphism (Section 1.2 of {cite}`FriedmanStanley1989`); Gao explains that these are, in
+essence, the iterated jumps (Section 13.2 of {cite}`Gao2009`). Becker and Kechris proved in 1996
+that isomorphism on an invariant Borel class is Borel exactly when the Scott ranks are bounded
+below $\omega_1$, and that every Borel orbit equivalence relation of $S_\infty$ is reducible to
+isomorphism of well-founded extensional relations of bounded countable rank (Sections 7.1 and 7.3
+of {cite}`BeckerKechris1996`); this is {prf:ref}`cor-borel-s-infinity-orbits` in another form.
+Friedman extended this in 2000 to all Borel equivalence relations that admit classification by
+countable structures (Theorem 1.5, pp. 64–65 of {cite}`Friedman2000`).
 
-Potential Borel classes appear in a paper of Louveau of 1994, which gives an elementary proof of
-a theorem of Harrington: for every Borel class there is a Borel equivalence relation that is not
-Borel reducible to one in that class {cite:p}`Louveau1994`. Hjorth, Kechris, and Louveau
-determined the potential classes of the Borel orbit equivalence relations of closed subgroups of
-$S_\infty$ in 1998, together with the invariants that classify them {cite:p}`HKL1998`.
-{prf:ref}`thm-hkl-potential` gives the lowest cases. The case of $\boldsymbol{\Sigma}^0_2$ was
-known from the work of Hjorth and Kechris on countable models {cite:p}`HjorthKechris1996`.
-Hjorth's book of 2000 recasts the Scott analysis for arbitrary Polish $S_\infty$-spaces, as in
-{prf:ref}`thm-hjorth-scott` (Section 6.1 of {cite}`Hjorth2000`), and then extends it to actions
-of all Polish groups (Section 6.2 of {cite}`Hjorth2000`).
+Potential Borel classes appear in a paper of Louveau of 1994. Harrington had shown with the
+iterated jumps of equality that for every Borel class there is a Borel equivalence relation that
+is not Borel reducible to one in that class, by a delicate forcing argument, and Louveau gives a
+different and much simpler proof (pp. 151–152 of {cite}`Louveau1994`). Item (2) of
+{prf:ref}`prop-low-potential-classes` is in essence a corollary of the Glimm–Effros dichotomy of
+Harrington, Kechris, and Louveau of 1990 (Corollary 1.2 of {cite}`HKL1990`). Hjorth, Kechris, and
+Louveau determined the potential classes of the Borel orbit equivalence relations of closed
+subgroups of $S_\infty$ in 1998, together with the invariants that classify them
+{cite:p}`HKL1998`. {prf:ref}`thm-hkl-potential` gives the lowest cases. The case of
+$\boldsymbol{\Sigma}^0_2$ was known from the work of Hjorth and Kechris on countable models
+(Theorem 3.8 of {cite}`HjorthKechris1996`). Hjorth's book of 2000 recasts the Scott analysis for
+arbitrary Polish $S_\infty$-spaces, as in {prf:ref}`thm-hjorth-scott` (Section 6.1 of
+{cite}`Hjorth2000`), and then extends it to actions of all Polish groups (Section 6.2 of
+{cite}`Hjorth2000`).
 
 The text follows Chapter 12 of Gao's book {cite:p}`Gao2009`, with the bound of Nadel from the
 original paper. Other definitions of the Scott rank are in use; Montalbán proposed one in 2015
-that is tied to the complexity of the Scott sentences of the structure {cite:p}`Montalban2015`.
+that is tied to the complexity of the Scott sentences of the structure (Theorem 1.1 and Definition
+1.2 of {cite}`Montalban2015`), and uses it in a book of 2026 (Definition 2.3.4, p. 23, and Theorem
+2.4.3, p. 27 of {cite}`Montalban2026`).

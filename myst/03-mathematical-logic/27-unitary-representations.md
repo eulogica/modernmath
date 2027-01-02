@@ -66,18 +66,26 @@ by countable structures
 Hjorth calls the representation theory of infinite groups the area in which the division into
 smooth and non-smooth classification problems received perhaps its first clear formulation
 (Section 1.1 of {cite}`Hjorth2000`). The quotient Borel structure on the set of irreducible
-representations up to unitary equivalence is named after Mackey, who studied it in 1957
-{cite:p}`Mackey1957`. Theorems of Glimm of 1961 on $C^*$-algebras {cite:p}`Glimm1961` and of
-Thoma of 1968 on discrete groups {cite:p}`Thoma1968` together show that unitary equivalence of
-the irreducible representations of a countable group is smooth exactly when the group is
-abelian-by-finite; Thomas states them in this form (Theorem 1.1 of {cite}`Thomas2015`).
+representations up to unitary equivalence is named after Mackey, who introduced it in 1957
+({cite}`Mackey1957`; see p. 51 of {cite}`Effros1965`). In 1960 Dixmier gave the representations
+of a separable $C^*$-algebra on a fixed separable Hilbert space the topology of pointwise
+convergence, and showed that they and the irreducible ones among them form Polish spaces, on
+which the unitary group acts by homeomorphisms with unitary equivalence as its orbit equivalence
+relation (pp. 5–9 of {cite}`Dixmier1960Structures`). Theorems of Glimm of 1961 on
+$C^*$-algebras {cite:p}`Glimm1961` and of Thoma on discrete groups together show that unitary
+equivalence of the irreducible representations of a countable group is smooth exactly when the
+group is abelian-by-finite; Thomas states them in this form (Theorem 1.1 of
+{cite}`Thomas2015`). Thoma's theorem is that a discrete group is of type I if and
+only if it is abelian-by-finite; Thoma proved it for countable groups in 1964 (Satz 6, p. 132 of
+{cite}`Thoma1964`), and for all discrete groups in 1968 (p. 190 of {cite}`Thoma1968`).
 
 Building on Thoma's work, Hjorth proved that for all other countable groups classification by
 countable structures fails too, since the unitary group acts turbulently on an invariant set of
 irreducible representations. This is the general theorem of
 {prf:ref}`rem-representations-abelian-by-finite`. The proof was in a typed note of 1997, and the
-book of 2000 states the theorem and proves it for the free group $F_\infty$ (Theorems 1.6 and
-5.9 of {cite}`Hjorth2000`). Conjugacy of unitary operators, the case of all representations of
+book of 2000 states the theorem and proves it for the free group $F_\infty$ (Theorems 1.6 and 5.9
+of {cite}`Hjorth2000`). Kechris's book of 2010 contains a proof of the general theorem (Theorem
+H.9 of {cite}`Kechris2010`). Conjugacy of unitary operators, the case of all representations of
 $\mathbb{Z}$, was treated by Kechris and Sofronidis {cite:p}`KechrisSofronidis2001`.
 
 Later work passed from groups to $C^*$-algebras. Kerr, Li, and Pichot gave in 2010 criteria for

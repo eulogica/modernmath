@@ -2732,10 +2732,12 @@ These are {prf:ref}`thm-cc-main` and {prf:ref}`thm-cc-nonarch-cli-realization`.
 :label: rem-cc-farah-solecki-question
 
 It has been asked whether every uncountable Polish group contains Polish
-subgroups of every Solecki rank.{prf:ref}`thm-hjorth-unbounded` gives a positive answer for abelian
-groups. It is conjectured that there is an uncountable Polish group
-all of whose abelian subgroups are discrete; for such a group the theorem gives no
-information. For ranks alone,
+subgroups of every Solecki rank. {prf:ref}`thm-hjorth-unbounded` gives a positive answer for abelian groups, and hence for every Polish group with an uncountable
+abelian subgroup, since the closure of such a subgroup is abelian. This does not settle the question:
+there are uncountable Polish groups all of whose abelian subgroups are discrete, even closed subgroups of
+$S_\infty$, and for such a group the theorem gives no information. The answer is also positive for
+uncountable solvable Polish groups, and for every Polish group that has a continuous homomorphism onto an
+uncountable abelian Polish group. For ranks alone,
 {prf:ref}`thm-hjorth-unbounded` already gives Polish subgroups of every Solecki rank in
 $G^{\mathbb{N}}$ for every nontrivial Polish group $G$; what
 {prf:ref}`thm-cc-powers` adds is the exact complexity class at each rank.
@@ -2770,74 +2772,81 @@ of {cite}`SaintRaymond1976`). The text keeps the indexing of Borel functions of 
 216 of {cite}`SaintRaymond1976`), which differs at infinite ordinals from the one in the book of
 Kechris (Definition 24.2 and Theorem 24.3 of {cite}`Kechris1995`).
 
-Solecki extended the canonical approximation to Polish subgroups in 1999 {cite:p}`Solecki1999`.
-In 2006 Farah and Solecki compared its length with the least multiplicative class of the
-subgroup (Theorem 3.1 of {cite}`FarahSolecki2006`). The results of
-[](#sec-cc-complexity-solecki) on the Borel classes of Solecki subgroups are essentially in that
-paper, and the text takes two of their steps from it; the notation for Vaught transforms is that
-of Gao (Section 3.2 of {cite}`Gao2009`). In the same year Tsankov showed for zero-dimensional
-groups that a Polish subgroup is $\boldsymbol\Pi^0_3$ exactly when its open sets are relatively
-$\boldsymbol\Sigma^0_2$ (Proposition 4.6 of {cite}`Tsankov2006`). The proof of
+Solecki extended the canonical approximation to Polish subgroups in 1999 {cite:p}`Solecki1999`. In
+2006 Farah and Solecki compared its length with the least multiplicative class of the subgroup
+(Theorem 3.1 of {cite}`FarahSolecki2006`). The results of [](#sec-cc-complexity-solecki) on the
+Borel classes of Solecki subgroups are essentially in that paper, and the text takes two of their
+steps from it. Their general form is in Section 5 of {cite}`LupiniJEMS2026`. The notation for Vaught
+transforms is that of Gao (Section 3.2 of {cite}`Gao2009`). Also in 2006, Tsankov showed for
+zero-dimensional groups that a Polish subgroup is $\boldsymbol\Pi^0_3$ exactly when its open sets
+are relatively $\boldsymbol\Sigma^0_2$ (Proposition 4.6 of {cite}`Tsankov2006`). The proof of
 {prf:ref}`thm-cc-saint-raymond-rank` adapts this argument, and the neighbourhood basis of
-{prf:ref}`prop-cc-pi3-local` also follows from Tsankov's paper. For ranges of injective
-operators between separable Fréchet spaces, the last assertion of that proposition and
-{prf:ref}`lem-cc-delta-complexity2` had been proved by Banakh, Dobrowolski, and Plichko in 2000
-(Theorem 1.3 of {cite}`BDP2000`).
+{prf:ref}`prop-cc-pi3-local` is in the same paper (Lemma 4.5 and the proof of Proposition 4.6 of
+{cite}`Tsankov2006`). For ranges of injective operators between separable Fréchet spaces, the last
+assertion of that proposition and {prf:ref}`lem-cc-delta-complexity2` had been proved by Banakh,
+Dobrowolski, and Plichko in 2000 (Theorem 1.3 of {cite}`BDP2000`).
 
 Hjorth, Kechris, and Louveau determined in 1998 the potential classes of the Borel equivalence
-relations induced by Borel actions of closed subgroups of $S_\infty$; they are the classes
-listed in {prf:ref}`thm-allison-spectrum`. For non-Archimedean subgroups the list of
-{prf:ref}`thm-cc-classifiable-classes` is implicit in their results, with realisations in
-$\mathbb{Z}_2^{\mathbb{N}}$ (Theorem 1, Propositions 5.1–5.2, and Section 5 of {cite}`HKL1998`).
-The collapse of potential classes is Theorem 4.1(ii),(iii) of {cite}`HKL1998`. For positive
-limits {prf:ref}`thm-hkl-nonarchimedean` follows from it; the case $\lambda=0$ and the proof
-given here are Lupini's (Proposition 6.6 of {cite}`LupiniPolishSubgroupsArXiv2026`). Allison
-asked which of these classes occur for a single group, and {prf:ref}`thm-allison-spectrum` comes
-from Allison's preprint {cite:p}`Allison2020`. {prf:ref}`thm-cc-countable-structures` is
-Lupini's. Its proof uses the relations $T(\alpha)$ of Friedman (p. 62 of {cite}`Friedman2000`),
-to which every Borel relation classifiable by countable structures reduces (Theorem 1.5 of
-{cite}`Friedman2000`), a theorem of Kechris and Macdonald on idealistic relations
-{cite:p}`KechrisMacdonald2016`, and results on Borel actions in the book of Becker and Kechris
-{cite:p}`BeckerKechris1996`. The theorem of Kechris and Macdonald also enters
-{prf:ref}`cor-cc-coset-bijection`, in the form given to it by Bergfalk, Lupini, and
-Panagiotopoulos {cite:p}`BergfalkLupiniPanagiotopoulos2024b`.
+relations induced by Borel actions of closed subgroups of $S_\infty$; they are the classes listed in
+{prf:ref}`thm-allison-spectrum`, and from $\boldsymbol\Pi^0_3$ on each of them occurs for the
+countable power of a direct sum of countably many groups of order $2$ (Theorem 5.8 of
+{cite}`HKL1998`). For non-Archimedean subgroups the list of {prf:ref}`thm-cc-classifiable-classes`
+is implicit in their results, with realisations in $\mathbb{Z}_2^{\mathbb{N}}$ (Theorem 1,
+Propositions 5.1–5.2, and Section 5 of {cite}`HKL1998`). The collapse of potential classes is
+Theorem 4.1(ii),(iii) of {cite}`HKL1998`. For positive limits {prf:ref}`thm-hkl-nonarchimedean`
+follows from it; the case $\lambda=0$ is in Proposition 6.9 of {cite}`LupiniJEMS2026`, where the
+whole statement is credited to them, and the proof given here is that of Proposition 6.6 of
+{cite}`LupiniPolishSubgroupsArXiv2026`. Allison asked which of these classes occur for a single
+group, and {prf:ref}`thm-allison-spectrum` comes from Allison's preprint {cite:p}`Allison2020`,
+which also has {prf:ref}`lem-cc-css-borel-target` (Corollary 2.10 of {cite}`Allison2020`).
+{prf:ref}`thm-cc-countable-structures` is Lupini's (Theorem 13 of {cite}`LupiniCorrigendum2026`).
+Its proof uses the relations $T(\alpha)$ of Friedman (p. 62 of {cite}`Friedman2000`), to which every
+Borel relation classifiable by countable structures reduces (Theorem 1.5 of {cite}`Friedman2000`), a
+theorem of Kechris and Macdonald on idealistic relations {cite:p}`KechrisMacdonald2016`, and results
+on Borel actions in the book of Becker and Kechris {cite:p}`BeckerKechris1996`. The theorem of
+Kechris and Macdonald also enters {prf:ref}`cor-cc-coset-bijection`, in the form given to it by
+Bergfalk, Lupini, and Panagiotopoulos {cite:p}`BergfalkLupiniPanagiotopoulos2024b`.
 
-Lupini classified the complexity classes of all Polish subgroups in an article posted on arXiv
-in 2022 and published in 2026 {cite:p}`LupiniJEMS2026`. Some of its statements are wrong or
-incomplete, and were corrected in a Corrigendum {cite:p}`LupiniCorrigendum2026`. The criterion
-for potentially $\boldsymbol\Sigma^0_2$ coset relations (Theorem 3.3(2) of
+Lupini classified the complexity classes of all Polish subgroups in an article posted on arXiv in
+2022 and published in 2026 {cite:p}`LupiniJEMS2026`. Some of its statements are wrong or
+incomplete, and were corrected in a Corrigendum {cite:p}`LupiniCorrigendum2026`, which also has
+the results on maps between coset spaces, from {prf:ref}`cor-cc-coset-bijection` to
+{prf:ref}`cor-cc-solecki-isomorphism` (Corollaries 4 and 7–9 of {cite}`LupiniCorrigendum2026`).
+The criterion for potentially $\boldsymbol\Sigma^0_2$ coset relations (Theorem 3.3(2) of
 {cite}`LupiniJEMS2026`) fails by {prf:ref}`ex-cc-bv`. The assertion that every
 $\boldsymbol\Sigma^0_3$ Polish subgroup is $D(\boldsymbol\Pi^0_2)$ (Lemma 6.5 of
-{cite}`LupiniJEMS2026`) fails by {prf:ref}`cor-cc-additive-counterexample`. The list of classes
-at successor ranks (Theorem 6.1(2b) of {cite}`LupiniJEMS2026`) lacks the additive class of
+{cite}`LupiniJEMS2026`) fails by {prf:ref}`cor-cc-additive-counterexample`. The list of classes at
+successor ranks (Theorem 6.1(2b) of {cite}`LupiniJEMS2026`) lacks the additive class of
 {prf:ref}`thm-cc-complexity`(2d). The same corrections apply to the restatements for abelian
-groups in a paper of 2024 (Theorem 4.18(2b) of {cite}`Lupini2024Heart`; Propositions 4.10 and
-4.12 of {cite}`Lupini2024Heart`), which also has the abelian case of
+groups in a paper of 2024 (Theorem 4.18(2b) of {cite}`Lupini2024Heart`; Propositions 4.10 and 4.12
+of {cite}`Lupini2024Heart`), which also has the abelian case of
 {prf:ref}`cor-cc-solecki-isomorphism`(1) (Theorem 4.17, p. 23 of {cite}`Lupini2024Heart`).
 {prf:ref}`rem-cc-rank-zero-products` supplies a qualification to Lemma 5.7 of
-{cite}`LupiniJEMS2026`, and the Banach tree spaces of Section 10 of {cite}`LupiniJEMS2026` need
-a second condition at limit stages.
+{cite}`LupiniJEMS2026`, and the Banach tree spaces of Section 10 of {cite}`LupiniJEMS2026` need a
+second condition at limit stages.
 
-The text follows the second arXiv version of the article
-{cite:p}`LupiniPolishSubgroupsArXiv2026`, which incorporates these corrections with proofs. New
-in it are the two-stage test of {prf:ref}`cor-cc-two-stage-test`, which settles an alternative
-that the Corrigendum left open, the computation of the Solecki subgroups of the sequence groups
-in [](#sec-cc-existence), the proof of the class of $S_{1+\lambda+n}$ in
-{prf:ref}`thm-cc-complexityp`(3) (Theorem 9.3(3) of {cite}`LupiniPolishSubgroupsArXiv2026`),
-which was only stated in Theorem 8.3(3) of {cite}`LupiniJEMS2026`, the realisations in
-$G^{\mathbb{N}}$ without the assumption that $G$ admits a compatible complete left-invariant
-metric (for this class of groups see also Malicki {cite:p}`Malicki2011`), and the Borel index
-(Subsection 1.6 of {cite}`LupiniPolishSubgroupsArXiv2026`). That the index measures the
-potential class of the coset relation is Theorem 3.3 of {cite}`LupiniPolishSubgroupsArXiv2026`.
-The fractional ordinals come from a preprint of LogicArtificialis on $C^*$-algebras (Sections
-2.1–2.2 of {cite}`LupiniDerivationLength2026`), where the Borel index is called the Borel class.
-The Corrigendum, the second arXiv version, and the preprints of Lupini and Allison have not been
+The text follows the second arXiv version of the article {cite:p}`LupiniPolishSubgroupsArXiv2026`,
+which incorporates these corrections with proofs. New in it are the two-stage test of
+{prf:ref}`cor-cc-two-stage-test`, which settles an alternative that the Corrigendum left open, the
+proof by finite truncations of the computation of the Solecki subgroups of the sequence groups in
+[](#sec-cc-existence), which is already in Proposition 8.7 of {cite}`LupiniJEMS2026` for the groups
+that the classification uses, the proof of the class of $S_{1+\lambda+n}$ in
+{prf:ref}`thm-cc-complexityp`(3) (Theorem 9.3(3) of {cite}`LupiniPolishSubgroupsArXiv2026`), which
+was only stated in Theorem 8.3(3) of {cite}`LupiniJEMS2026`, the realisations in $G^{\mathbb{N}}$
+without the assumption that $G$ admits a compatible complete left-invariant metric (for this class
+of groups see also Malicki {cite:p}`Malicki2011`), and the Borel index (Subsection 1.6 of
+{cite}`LupiniPolishSubgroupsArXiv2026`). That the index measures the potential class of the coset
+relation is Theorem 3.3 of {cite}`LupiniPolishSubgroupsArXiv2026`. The fractional ordinals come from
+a preprint of LogicArtificialis on $C^*$-algebras (Sections 2.1–2.2 of
+{cite}`LupiniDerivationLength2026`), where the Borel index is called the Borel class. The
+Corrigendum, the second arXiv version, and the preprints of Lupini and Allison have not been
 refereed.
 
-Farah and Solecki asked whether every uncountable Polish group contains Polish subgroups of
-every prescribed rank, and noted that Hjorth's theorem gives a positive answer for abelian
-groups (Question 6.1, p. 540 of {cite}`FarahSolecki2006`). Hjorth, who worked from a preprint of
-their paper, presented the theorem as a partial answer and conjectured that there is an
-uncountable Polish group all of whose abelian subgroups are discrete (Introduction and
-Conjecture 4.1 of {cite}`Hjorth2006`). For further applications to subgroups see also Subsection
-8.6 of {cite}`LupiniOperatorImages2026`.
+Farah and Solecki asked whether every uncountable Polish group contains Polish subgroups of every
+prescribed rank, and noted that Hjorth's theorem gives a positive answer for abelian groups
+(Question 6.1, p. 540 of {cite}`FarahSolecki2006`). Hjorth, who worked from a preprint of their
+paper, presented the theorem as a partial answer and conjectured that there is an uncountable Polish
+group all of whose abelian subgroups are discrete (Introduction and Conjecture 4.1 of
+{cite}`Hjorth2006`). Ding and Gao proved the conjecture in 2007 and extended Hjorth's theorem to
+uncountable solvable groups (Theorems 1.3, 1.4, and 1.6, pp. 888–889 of {cite}`DingGao2007`). For
+further applications to subgroups see also Subsection 8.6 of {cite}`LupiniOperatorImages2026`.

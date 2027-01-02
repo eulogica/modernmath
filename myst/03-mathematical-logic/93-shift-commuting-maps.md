@@ -928,36 +928,61 @@ For the map of {prf:ref}`thm-union-not-hypersmooth` and the fair measure on Cant
 
 % history
 
-The questions behind this page are older than its results. Dougherty, Jackson, and Kechris asked in 1994 whether the extension of a
-hypersmooth relation by a Borel endomorphism at unequal iterates is hypersmooth (Section 8, pp. 214–215 of {cite}`DJK1994`), and Kechris and
-Louveau asked in 1997 whether the union of an increasing sequence of hypersmooth relations is hypersmooth (Problem 1.2, p. 219 of
-{cite}`KechrisLouveau1997`). Kechris's book states the first question for both extensions (Problem 7.39, p. 72 of {cite}`Kechris2024`). The
-main tool of this page, the theorem on Borel colourings of the infinite sets of natural numbers, was proved by Galvin and Prikry in 1973
-(Theorem 2, p. 195 of {cite}`GalvinPrikry1973`).
+The questions behind this page are older than its results. Dougherty, Jackson, and Kechris asked
+in 1994 whether the extension of a hypersmooth relation by a Borel endomorphism at unequal
+iterates is hypersmooth (Section 8, pp. 214–215 of {cite}`DJK1994`), and Kechris and Louveau asked
+in 1997 whether the union of an increasing sequence of hypersmooth relations is hypersmooth
+(Problem 1.2, p. 219 of {cite}`KechrisLouveau1997`). Kechris's book states the first question for
+both extensions (Problem 7.39, p. 72 of {cite}`Kechris2024`). The main tool of this page, the
+theorem on Borel colourings of the infinite sets of natural numbers, was proved by Galvin and
+Prikry in 1973 (Theorem 2, p. 195 of {cite}`GalvinPrikry1973`). It implies that the graph that
+joins each strictly increasing sequence of natural numbers to its shift has no Borel colouring
+with finitely many colours. Kechris, Solecki, and Todorcevic prove this in their paper of 1999.
+They write that it seems to be a folklore result, and that the earliest explicit proof that they
+found is in a paper of Nešetřil and Rödl of 1985 {cite:p}`NesetrilRodl1985` (Example 3.2, p. 10 of
+{cite}`KechrisSoleckiTodorcevic1999`).
 
-The answers date from December 2026, and they are contained in preprints that have not been refereed. Wang found two commuting maps, on a
-space of arrays made from infinite sets of natural numbers, that generate a relation which is not hypersmooth (Theorem 1.1 of
-{cite}`Wang2026`). Independently, Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky introduced the map $A$ (Examples 3.3 and 8.1, pp. 6 and 19
-of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`) and considered families of commuting internal Borel maps of the space of infinite sets
-(Sections 5 and 8 of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`). They show that $A$ and the shift commute freely, in the sense of
-{prf:ref}`prop-internal-shift-commuting-maps`(5), and they state the form of all internal maps that commute freely with the shift
-(Proposition 8.2 and Example 8.3, p. 19 of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`). By a theorem of theirs, two freely commuting
-internal Borel maps generate a relation that is not hypersmooth (Corollary 5.6, p. 14 of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`).
-If one of the two maps is the shift, this is the part of {prf:ref}`thm-shift-commuting-maps`(1) that concerns unequal iterates. The proofs
-in both preprints use the Galvin–Prikry theorem, and those of Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky also use a cohomology theory
-for Borel equivalence relations.
+Maps that commute with the shift were studied before, under the name of shift-invariant maps. Di
+Prisco and Todorcevic published canonical forms for them in 2006 {cite:p}`DiPriscoTodorcevic2006`.
+As Vidnyánszky reports in the slides of a talk of 2025, they proved that every Borel homomorphism
+of the graph of the shift into itself is given, on the infinite subsets of some infinite set, by a
+function of finite initial segments (p. 34 of {cite}`Vidnyanszky2025`). Todorcevic and Vidnyánszky
+used such maps in 2021 to pass from Borel sets to closed sets without a change of the Borel
+chromatic number (Theorem 1.4, p. 228 of {cite}`TodorcevicVidnyanszky2021`).
 
-The results of this page on equal iterates are due to Lupini, in a preprint of 25 December 2026 that has not been refereed
-{cite:p}`LupiniHypersmooth2026`. It contains the case of the map $A$ ({prf:ref}`cor-successor-jump-extensions`) (Theorem 1.4 of
-{cite}`LupiniHypersmooth2026`), {prf:ref}`thm-shift-commuting-maps` (Theorem 1.5 of {cite}`LupiniHypersmooth2026`),
-{prf:ref}`prop-shift-commuting-conull` (Proposition 1.6 of {cite}`LupiniHypersmooth2026`), and {prf:ref}`cor-subcube-dichotomy` (Corollary
-7.1 of {cite}`LupiniHypersmooth2026`), together with the lemmas on right inverses, on marks, on the normal form, and on greatest elements
-(Lemmas 6.1 to 6.4 of {cite}`LupiniHypersmooth2026`). The passage from a hypersmooth relation to sequences of parity bits is Wang's (Lemma
-2.1, p. 5 of {cite}`Wang2026`); compare {prf:ref}`lem-parity-potentials`.
+The answers date from December 2026, and they are contained in preprints that have not been
+refereed. Wang found two commuting maps, on a space of arrays made from infinite sets of natural
+numbers, that generate a relation which is not hypersmooth (Theorem 1.1 of {cite}`Wang2026`).
+Independently, Bursics, Imolay-Kocsis, Lyons, and Vidnyánszky introduced the map $A$ (Examples 3.3
+and 8.1, pp. 6 and 19 of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`) and considered families
+of commuting internal Borel maps of the space of infinite sets (Sections 5 and 8 of
+{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`). They show that $A$ and the shift commute freely,
+in the sense of {prf:ref}`prop-internal-shift-commuting-maps`(5), and they state, without a proof,
+the form of all internal maps that commute freely with the shift (Proposition 8.2 and Example 8.3,
+p. 19 of {cite}`BursicsImolayKocsisLyonsVidnyanszky2026`). By a theorem of theirs, two freely
+commuting internal Borel maps generate a relation that is not hypersmooth (Corollary 5.6, p. 14 of
+{cite}`BursicsImolayKocsisLyonsVidnyanszky2026`). If one of the two maps is the shift, this is the
+part of {prf:ref}`thm-shift-commuting-maps`(1) that concerns unequal iterates. The proofs in both
+preprints use the Galvin–Prikry theorem, and those of Bursics, Imolay-Kocsis, Lyons, and
+Vidnyánszky also use a cohomology theory for Borel equivalence relations.
 
-The preprint proves its theorem first for the map $A$ and then for general maps. The page has one proof for all of them. Two statements go a
-little beyond the preprint, with its arguments: the preprint shows that the map $A$ has fibres with the cardinality of the continuum, which
-is proved for all maps of {prf:ref}`thm-shift-commuting-maps` in {prf:ref}`lem-jump-sections`; and in the first case of
-{prf:ref}`cor-subcube-dichotomy` it states that both extensions are equal to $E_0$, but not that the map is an iterate of the shift on some
-cube. The same preprint contains another example of an increasing union of hypersmooth relations that is not hypersmooth, on Cantor space
-with a map that preserves the fair measure; compare [](#sec-increasing-unions-of-hypersmooth-equivalence-relations).
+The results of this page on equal iterates are due to Lupini, in a preprint of 25 December 2026
+that has not been refereed {cite:p}`LupiniHypersmooth2026`. It contains the case of the map $A$
+({prf:ref}`cor-successor-jump-extensions`) (Theorem 1.4 of {cite}`LupiniHypersmooth2026`),
+{prf:ref}`thm-shift-commuting-maps` (Theorem 1.5 of {cite}`LupiniHypersmooth2026`),
+{prf:ref}`prop-shift-commuting-conull` (Proposition 1.6 of {cite}`LupiniHypersmooth2026`), and
+{prf:ref}`cor-subcube-dichotomy` (Corollary 7.1 of {cite}`LupiniHypersmooth2026`), together with
+the lemmas on right inverses, on marks, on the normal form, and on greatest elements (Lemmas 6.1
+to 6.4 of {cite}`LupiniHypersmooth2026`). The passage from a hypersmooth relation to sequences of
+parity bits is Wang's (Lemma 2.1, p. 5 of {cite}`Wang2026`); compare
+{prf:ref}`lem-parity-potentials`.
+
+The preprint proves its theorem first for the map $A$ and then for general maps. The page has one
+proof for all of them. Two statements go a little beyond the preprint, with its arguments: the
+preprint shows that the map $A$ has fibres with the cardinality of the continuum, which is proved
+for all maps of {prf:ref}`thm-shift-commuting-maps` in {prf:ref}`lem-jump-sections`; and in the
+first case of {prf:ref}`cor-subcube-dichotomy` it states that both extensions are equal to $E_0$,
+but not that the map is an iterate of the shift on some cube. The same preprint contains another
+example of an increasing union of hypersmooth relations that is not hypersmooth, on Cantor space
+with a map that preserves the fair measure; compare
+[](#sec-increasing-unions-of-hypersmooth-equivalence-relations).

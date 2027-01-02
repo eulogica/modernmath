@@ -6,19 +6,23 @@ We construct a reduction from countable products of shift orbits to null differe
 
 \begin{definition}[Sequence and measure relations]\label{def:wang-benchmarks}
 \uses{def:ellp, def:ell-infinity, def:measure-equivalence, def:e-infinity, def:jump}
-\origin{\cite[Section~2.2]{WangBenchmark2026}}
+\origin{\cite[Notation~7.3.7, p.~167, Definition~8.3.1, p.~187, and pp.~194 and 198--200]{Gao2009};
+  \cite[pp.~52--53]{Kanovei2008} for all but measure equivalence;
+  \cite[\S2.2, pp.~6--7]{WangBenchmarkPreprint2026}; \cite[Section~2.2]{WangBenchmark2026}}
 On all real sequences let $E_{c_0}$ mean that the difference tends to zero, $E_{\ell^\infty}$ that it is bounded, and $E_{\ell^p}$ for real $1\leq p<\infty$ that the sum of the $p$th powers of its absolute values is finite. Write $M$ for mutual absolute continuity of Borel probability measures on Cantor space with the evaluation $\sigma$-algebra. Let $E_\infty$ denote the full shift orbit relation of the free group $F_2$ on $2^{F_2}$, including points with stabilisers. For a relation $E$, its jump $E^+$ compares the sets of classes enumerated by two sequences, as in Definition~\ref{def:jump}.
 \end{definition}
 
 \begin{theorem}[Shift orbits and null difference]\label{thm:wang-shift-null}
 \uses{def:wang-benchmarks, def:power}
-\origin{\cite[Theorem~1.1, positive assertion]{WangBenchmark2026}}
+\origin{\cite[Theorem~1.1, p.~2, with Theorem~5.1 and Corollary~5.2, pp.~19--20]{WangBenchmarkPreprint2026};
+  \cite[Theorem~1.1, positive assertion]{WangBenchmark2026}}
+\otherhypotheses{\cite[Lemma~8.5.3, pp.~198--199]{Gao2009} for $E_0$ in place of $E_\infty$}
 There is a Borel reduction of $E_\infty^{\mathbb N}$ to $E_{c_0}$ with values in $[0,1]^{\mathbb N}$.
 \end{theorem}
 
 \begin{proof}
 \uses{def:e-infinity, def:power, def:wang-benchmarks}
-\source{\cite[Section~5.1]{WangBenchmark2026}}
+\source{\cite[\S5.1, pp.~19--20]{WangBenchmarkPreprint2026}; \cite[Section~5.1]{WangBenchmark2026}}
 First consider one copy of the shift. Give each orbit the graph metric from the two generators and their inverses, and put the distance between orbits equal to infinity. A ball of radius $r$ is obtained by applying the finitely many words of length at most $r$. In particular the ball sizes have a uniform finite bound and testing whether a ball meets a given Borel set is Borel.
 
 For each $n\geq1$ colour the points with finitely many colours so that distinct points at distance at most $2n$ have different colours. To do so, enumerate the coordinates of the shift and give each point the shortest initial string distinguishing it from all its distinct neighbours within distance $2n$. This countable colouring is Borel by the finite word test. Process its colour classes in order, assigning each point the least new colour unused among its previously processed neighbours. The points processed at any one step are pairwise at distance greater than $2n$. Each step is Borel and the ball size bound gives a finite palette.
@@ -36,7 +40,15 @@ For a sequence of inputs apply this map in each row $i$, multiplying the row by 
 
 \begin{theorem}[Exponent threshold and jump obstructions]\label{thm:wang-measure-threshold}
 \uses{def:wang-benchmarks, def:borel-reduction}
-\source{\cite[Theorems~1.1--1.4]{WangBenchmark2026}}
+\origin{\cite[Theorems~1.1, 1.4, 1.5, and~1.6, pp.~2--3, with the proofs on
+  pp.~13--30]{WangBenchmarkPreprint2026}; \cite[Theorems~1.1--1.4]{WangBenchmark2026};
+  \cite[Theorem~1.1, pp.~1836--1840]{DoughertyHjorth1999} for $E_{\ell^p}\leq_BE_{\ell^2}$ if $p<2$;
+  \cite[Lemma~6.2.2, pp.~74--75]{Kanovei2008} for the reduction of $E_{\ell^2}$ to its restriction to
+  $[0,1]^{\mathbb N}$, and \cite[pp.~1463--1464]{KechrisSofronidis2001} for the reduction of this
+  restriction to $M$;
+  \cite[Corollary~10.5.3, p.~240]{Gao2009} for $E_{\ell^p}\nleq_BE_\infty$}
+\otherhypotheses{\cite[Theorem~6.12, p.~1779]{Thomas2015} for $E_\infty\nleq_BE_{\ell^2}$, and so for
+  $E_\infty\nleq_BE_{\ell^p}$ if $p\leq2$}
 For $1\leq p\leq\infty$ we have $E_{\ell^p}\leq_B M$ exactly when $p\leq2$. For every real $1\leq p<\infty$ $E_{\ell^p}$ and $E_\infty$ are incomparable. Furthermore,
 \[
  E_{c_0}\nleq_B M,\qquad
@@ -49,6 +61,7 @@ We use these comparisons without proof. The first obstruction concerns a single 
 
 \begin{corollary}[Two incomparable relations]\label{cor:wang-null-jump}
 \uses{def:wang-benchmarks}
+\origin{\cite[Theorem~3.1 and its proof, with Table~1, pp.~5 and~11--13]{WangBenchmarkPreprint2026}}
 Null difference and the jump of bounded difference are incomparable. For every $2<p\leq\infty$, measure equivalence and $E_{\ell^p}$ are also incomparable.
 \end{corollary}
 
@@ -61,7 +74,8 @@ For the first pair, $E_1$ is $K_\sigma$ by Definition~\ref{def:ell-infinity}, so
 
 \begin{theorem}[Operators and representations]\label{thm:wang-operators}
 \uses{def:representation-space, def:wang-benchmarks, def:borel-reduction}
-\source{\cite[Theorems~1.5 and~1.6]{WangBenchmark2026}}
+\origin{\cite[Theorems~1.7 and~1.8, p.~3, with the proofs on pp.~30--43]{WangBenchmarkPreprint2026};
+  \cite[Theorems~1.5 and~1.6]{WangBenchmark2026}}
 On complex $\ell^2$ let $U$ be unitary equivalence of all bounded linear operators, and $R_\Gamma$ unitary equivalence of all unitary representations of a countable discrete group $\Gamma$. Use the Borel structures of pointwise norm convergence on vectors, and for representations also pointwise in the group. With $F_\omega$ the free group on countably infinitely many generators,
 \[
  R_{\mathbb Z}\sim_B M <_B R_{F_\omega}\sim_B U .
@@ -72,8 +86,40 @@ We use the classification and strictness statements without proof. One reduction
 
 \history
 
-Ruijun Wang's unreviewed source \cite[Theorems~1.1--1.6]{WangBenchmark2026} gives the six comparisons. The proof with finite blocks follows the construction in Section 5.1. The exposition is by LogicArtificialis.
+Ruijun Wang's preprint of October 2026 \cite{WangBenchmarkPreprint2026}, which has not been refereed, gives
+the comparisons. Theorem~\ref{thm:wang-shift-null} is part of its Theorem 1.1,
+Theorem~\ref{thm:wang-measure-threshold} combines parts of its Theorems 1.1, 1.4, 1.5, and 1.6, and
+Theorem~\ref{thm:wang-operators} its Theorems 1.7 and 1.8 \cite[pp.~2--3]{WangBenchmarkPreprint2026}. Wang's
+repository contains these results with proofs in Lean \cite[Theorems~1.1--1.6]{WangBenchmark2026}. The proof
+with finite blocks follows the construction in Section 5.1 of the preprint
+\cite[pp.~19--20]{WangBenchmarkPreprint2026}.
+
+Several of these comparisons answer older questions. Kanovei asked whether $E_\infty$ reduces to $E_{c_0}$,
+to $E_{\ell^1}$, or to another $E_{\ell^p}$ \cite[Question~5.6.1, p.~70]{Kanovei2008}. Thomas proved that it
+does not reduce to $E_{\ell^2}$, and credits Kechris with the observation \cite[Theorem~6.12,
+p.~1779]{Thomas2015}. Gao records as open whether $E_{\ell^p}$ reduces to $M$ for $p>2$, and whether
+$E_{c_0}$ does \cite[pp.~200 and~349]{Gao2009}. For $p\leq2$ the reduction is older: Dougherty and Hjorth
+reduce $E_{\ell^p}$ to $E_{\ell^2}$ \cite[Theorem~1.1, p.~1836]{DoughertyHjorth1999}, and Kakutani's theorem
+on the equivalence of product measures \cite[\S10, Corollary~1, p.~222]{Kakutani1948} gives a reduction of
+square summable difference to $M$, as in the work of Kechris and Sofronidis
+\cite[pp.~1463--1464]{KechrisSofronidis2001}.
+
+That $R_{\mathbb Z}$ and $M$ are bireducible is a known consequence of the spectral theorem
+\cite[pp.~35--36]{Kechris2010}. Ding and Gao asked whether $U$ reduces to $M$ \cite[p.~735]{DingGao2014},
+and Thomas asked whether $R_{F_\omega}$ and $M$ are bireducible \cite[Question~8.2, p.~1784]{Thomas2015}.
+Theorem~\ref{thm:wang-operators} answers both questions in the negative. The exposition is by
+LogicArtificialis.
 
 % formalisation-note
 
-Wang's Lean files specify the \href{https://github.com/RayjunWang/Benchmark/blob/1bad77adaa0164b08451e193c76aef83cf4dfc89/Definitions/Def_BenchmarkRelations.lean#L35-L79}{relations and measurable structures}, prove the \href{https://github.com/RayjunWang/Benchmark/blob/1bad77adaa0164b08451e193c76aef83cf4dfc89/ShiftNullReduction.lean#L24-L35}{shift reductions}, and assemble the \href{https://github.com/RayjunWang/Benchmark/blob/1bad77adaa0164b08451e193c76aef83cf4dfc89/MainTheorems.lean#L10-L25}{six comparisons}. Mathlib defines \href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Measure/AbsolutelyContinuous.lean#L49-L50}{absolute continuity}. Tau Ceti defines \href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L214}{Borel reducibility}.
+Wang's Lean files specify the
+\href{https://github.com/RayjunWang/Benchmark/blob/1bad77adaa0164b08451e193c76aef83cf4dfc89/Definitions/Def_BenchmarkRelations.lean#L35-L79}{relations
+and measurable structures}, prove the
+\href{https://github.com/RayjunWang/Benchmark/blob/1bad77adaa0164b08451e193c76aef83cf4dfc89/ShiftNullReduction.lean#L24-L35}{shift
+reductions}, and assemble the
+\href{https://github.com/RayjunWang/Benchmark/blob/1bad77adaa0164b08451e193c76aef83cf4dfc89/MainTheorems.lean#L10-L25}{six
+comparisons}. Mathlib defines
+\href{https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/MeasureTheory/Measure/AbsolutelyContinuous.lean#L49-L50}{absolute
+continuity}. Tau Ceti defines
+\href{https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/SetTheory/Descriptive/BorelReducibility.lean#L213-L214}{Borel
+reducibility}.

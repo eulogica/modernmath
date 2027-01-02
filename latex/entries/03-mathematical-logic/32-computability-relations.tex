@@ -9,7 +9,16 @@ isomorphism.
 
 \begin{definition}[Turing and arithmetical equivalence]\label{def:turing-equivalence}
 \uses{def:countable-er}
-\source{\cite[Section~4.2]{JacksonKechrisLouveau2002}; \cite[Section~11.2.1]{Kechris2024}}
+\earliest{\cite[p.~289, with Section~11, pp.~311--312]{Post1944} for Turing equivalence, as the relation between two
+  decision problems of having the same degree of unsolvability, each being reducible to the other in the
+  sense of Turing}
+\earliest{\cite[p.~292]{Post1944} for recursive isomorphism of sets of positive integers}
+\origin{\cite[\S~1.2, p.~381]{KleenePost1954} for Turing equivalence; \cite[Definition~12, p.~106]{Myhill1955} for
+  recursive isomorphism of sets of natural numbers; \cite[Section~4.2, p.~67]{JacksonKechrisLouveau2002}}
+\othername{\cite[p.~289]{Post1944} and \cite[p.~381]{KleenePost1954}: \emph{having the same degree of unsolvability},
+  for Turing equivalent; \cite[p.~292]{Post1944}: \emph{abstractly the same}, and
+  \cite[p.~106]{Myhill1955}: \emph{isomorphic}, for recursively isomorphic sets;
+  \cite[p.~67]{JacksonKechrisLouveau2002}: \emph{arithmetic} equivalence}
 For $x,y\in2^{\mathbb{N}}$, $x\equiv_Ty$ if $x$ is recursive in $y$ and $y$ is
 recursive in $x$, and $x\equiv_Ay$ if $x$ is arithmetical in $y$ and $y$ is
 arithmetical in $x$. These are countable Borel equivalence relations;
@@ -23,14 +32,15 @@ same way.
 
 \begin{theorem}\label{thm:turing-not-hyperfinite}
 \uses{def:turing-equivalence, def:hyperfinite, def:amenable-er}
-\source{\cite[Section~1]{JacksonKechrisLouveau2002};
-  \cite[Section~3, Theorem~4, and its Corollary]{SlamanSteel1988};
-  \cite[Section~4.2]{JacksonKechrisLouveau2002};
-  \cite[Section~3.7]{JacksonKechrisLouveau2002}}
+\earliest{\cite[Lemma~2, Theorem~4, and its Corollary, pp.~51--53]{SlamanSteel1988} for the first two sentences}
+\earliest{\cite[Theorem~4.2, pp.~190--191]{Kechris1991} for the statement that
+  $\equiv_T$ is not amenable}
+\earliest{\cite[Section~3.7, p.~62]{JacksonKechrisLouveau2002} for the statement that
+  $\equiv_T$ and $\equiv_A$ are not treeable}
 Turing equivalence is not hyperfinite. More generally, if all sets
 of reals are Lebesgue measurable, then no equivalence relation on
 $2^{\mathbb{N}}$ containing recursive isomorphism $\equiv^r_2$, in particular not
-$\equiv_T$, is the union of countably many equivalence relations with finite
+$\equiv_T$, is the union of an increasing sequence of equivalence relations with finite
 classes. Turing equivalence is neither amenable nor treeable: the orbit
 equivalence relation of the shift action of $F_2$ on $2^{F_2}$ is Borel isomorphic
 to a subequivalence relation of $\equiv_T$, and this rules out treeability; the
@@ -39,9 +49,14 @@ same holds for $\equiv_A$.
 
 \begin{remark}[Is Turing equivalence universal?]\label{rem:turing-universal}
 \uses{def:turing-equivalence, def:e-infinity}
+\origin{\cite[p.~86]{DoughertyKechris2000} for the consequence of Martin's conjecture
+  that $\equiv_T$ is not universal; \cite[Section~4.4]{LutzSiskind2025} for the last
+  sentence}
+\othermeaning{\cite[Conjecture~1.1, p.~494]{MarksSlamanSteel2016}: \emph{Martin's conjecture} is stated for all
+  functions, under the axiom of determinacy, and has a second part, on the order of the functions $f$ with
+  $x\leq_Tf(x)$ for all $x$ in a cone}
 \source{\cite[Problem~4.5]{JacksonKechrisLouveau2002}; \cite[Problem~11.5]{Kechris2024};
-  \cite[Section~7.5]{Kechris2024}; \cite[Section~11.2.1]{Kechris2024};
-  \cite[Section~11.2.7]{Kechris2024}}
+  \cite[Sections~7.5, 11.2.1, and~11.2.7]{Kechris2024}}
 Whether $\equiv_T$ is a universal countable Borel equivalence relation is open.
 \emph{Martin's conjecture} states that for every Borel homomorphism $f$ from
 $\equiv_T$ to $\equiv_T$, either $f$ is constant up to $\equiv_T$ on a cone, that
@@ -54,10 +69,18 @@ Borel quasi-order.
 
 \begin{theorem}\label{thm:computability-universal}
 \uses{def:turing-equivalence, def:e-infinity, def:logic-action}
-\source{\cite[Theorem~4.6]{JacksonKechrisLouveau2002}; \cite[Theorem~11.4]{Kechris2024};
-  \cite[Theorem~11.8]{Kechris2024}; \cite[Section~11.2.1 and Theorem~11.6]{Kechris2024};
-  \cite[Theorem~4.7]{JacksonKechrisLouveau2002}; \cite[Problem~11.7]{Kechris2024};
-  \cite[Theorem~11.9]{Kechris2024}}
+\earliest{\cite[Theorem~2.5, pp.~505--506]{MarksSlamanSteel2016} for item (1), a
+  theorem of Slaman and Steel}
+\earliest{\cite[Theorem~3.1]{Marks2018} for item (2)}
+\earliest{\cite[Theorem~4.1, pp.~88--92]{DoughertyKechris2000} for item (3) with
+  $X=\mathbb{N}$}
+\earliest{\cite[Theorem~3.1, pp.~192--198]{AndrettaCamerloHjorth2001} for item (3) with
+  $X=5$}
+\earliest{\cite[Theorem~3.6 and Corollary~3.1, pp.~31--34]{Marks2017} for item (3) with
+  $X=3$, together with the correction of the proof in the author's errata}
+\origin{\cite[Proposition~3.8, pp.~200--201]{AndrettaCamerloHjorth2001} for
+  permutations and equivalence relations in item (4)}
+\source{\cite[Problem~11.7 and Theorem~11.9]{Kechris2024}}
 The following countable Borel equivalence relations are universal.
 \begin{enumerate}
 \item Arithmetical equivalence $\equiv_A$.
@@ -73,31 +96,36 @@ The following countable Borel equivalence relations are universal.
 
 \history
 
-Turing reducibility and its degrees come from papers of Turing \cite{Turing1939} and Post
-\cite{Post1944}. Their link with countable Borel equivalence relations was made by way of Martin's
-conjecture, a statement on the functions on degrees that was printed in a list of problems in 1978
-and grew out of a question of Sacks on Post's problem \cite[Section~1]{MarksSlamanSteel2016}. Work
-on it led Slaman and Steel, in 1988, to the theorem that Turing equivalence is not hyperfinite
-\cite[Section~3, Theorem~4, and its Corollary]{SlamanSteel1988}. Kechris brought the methods of
-amenability to a question of theirs on linear orders of the degrees in 1991 \cite{Kechris1991};
-that Turing equivalence is not amenable is due to Kechris.
+Turing reducibility and its degrees come from papers of Turing \cite[Section~4, pp.~172--173]{Turing1939}
+and Post \cite[p.~289]{Post1944}; Kleene and Post studied the partial order of all degrees in 1954
+\cite{KleenePost1954}. Recursive isomorphism of sets of natural numbers is in Post's paper of 1944
+\cite[p.~292]{Post1944}, and in Myhill's paper of 1955 on creative sets \cite{Myhill1955}. The link of the
+degrees with countable Borel equivalence relations was made by way of Martin's conjecture, a statement on
+the functions on degrees that was printed in a list of problems in 1978 and grew out of a question of Sacks
+on Post's problem \cite[Section~1]{MarksSlamanSteel2016}. Work on it led Slaman and Steel, in 1988, to the
+theorem that Turing equivalence is not hyperfinite \cite[Section~3, Theorem~4, and its
+Corollary]{SlamanSteel1988}. Kechris brought the methods of amenability to a question of theirs on linear
+orders of the degrees in 1991, and proved there that Turing equivalence is not amenable
+\cite[Theorem~4.2]{Kechris1991}.
 
-The question which of the equivalence relations of computability theory are universal was surveyed
-by Dougherty and Kechris in 2000 \cite{DoughertyKechris2000}, and by Jackson, Kechris, and Louveau
-in 2002 \cite[Sections~3.7 and~4.2]{JacksonKechrisLouveau2002}, who state the problem for Turing
-equivalence. Kechris conjectured that it is universal, which contradicts Martin's conjecture. The
-universality of arithmetical equivalence is an older theorem of Slaman and Steel; its proof was
-published in 2016, in a joint paper with Marks \cite{MarksSlamanSteel2016}. For recursive
-isomorphism, Dougherty and Kechris proved universality on sequences of natural numbers, Andretta,
-Camerlo, and Hjorth reduced the number of values to five in 2001 \cite{AndrettaCamerloHjorth2001},
-and Marks to three in 2017 \cite[Theorem~1.7]{Marks2017}. Marks conjectures that with two values it
-is not universal, and shows that no measure can detect this
-\cite[Theorem~1.8 and Conjecture~1.9]{Marks2017}. The case of countable structures is due to
-Camerlo \cite{Camerlo2002}, and that of polynomial-time Turing equivalence to Marks
-\cite{Marks2018}. In 2025 Lutz and Siskind proved a part of Martin's conjecture for
-order-preserving functions, and deduced that Turing reducibility is not universal among the
-countable Borel quasi-orders \cite[Section~4.4]{LutzSiskind2025}.
+The question which of the equivalence relations of computability theory are universal was surveyed by
+Dougherty and Kechris in 2000 \cite{DoughertyKechris2000}, and by Jackson, Kechris, and Louveau in 2002
+\cite[Sections~3.7 and~4.2]{JacksonKechrisLouveau2002}, who state the problem for Turing equivalence.
+Kechris asked whether it is universal, and Dougherty and Kechris stated in 2000 the conjecture that it is,
+which contradicts Martin's conjecture \cite[pp.~85--86]{DoughertyKechris2000}. The universality of
+arithmetical equivalence is an older theorem of Slaman and Steel; its proof was published in 2016, in a
+joint paper with Marks \cite{MarksSlamanSteel2016}. For recursive isomorphism, Dougherty and Kechris proved
+universality on sequences of natural numbers, Andretta, Camerlo, and Hjorth reduced the number of values to
+five in 2001 \cite{AndrettaCamerloHjorth2001}, and Marks to three in 2017 \cite[Theorem~1.6]{Marks2017}; the
+proof omits a case, which the errata on the web page of the author supply. Marks conjectures that with two
+values it is not universal, and shows that no measure can detect this \cite[Theorem~1.7 and
+Conjecture~1.2]{Marks2017}. The case of permutations and equivalence relations is in the paper of Andretta,
+Camerlo, and Hjorth \cite[Proposition~3.8]{AndrettaCamerloHjorth2001}. Kechris credits that of trees,
+groups, Boolean algebras, fields, and linear orders to Camerlo (\cite{Camerlo2002}; see \cite[Theorem~11.9,
+p.~112]{Kechris2024}), and that of polynomial-time Turing equivalence to Marks
+\cite[Theorem~1.1]{Marks2018}. In 2025 Lutz and Siskind proved a part of Martin's conjecture for
+order-preserving functions, and deduced that Turing reducibility is not universal among the countable Borel
+quasi-orders \cite[Section~4.4]{LutzSiskind2025}.
 
-The text follows the paper of Jackson, Kechris, and Louveau \cite{JacksonKechrisLouveau2002} and
-Kechris's book, where the state of these problems is described
-\cite[Sections~7.5, 11.2.1, and~11.2.7]{Kechris2024}.
+The text follows the paper of Jackson, Kechris, and Louveau \cite{JacksonKechrisLouveau2002} and Kechris's
+book, where the state of these problems is described \cite[Sections~7.5, 11.2.1, and~11.2.7]{Kechris2024}.

@@ -8,8 +8,13 @@ irreducible representations cannot be classified by countable structures.
 
 \begin{definition}[Spaces of representations]\label{def:representation-space}
 \uses{def:g-space, ex:polish-groups}
-\source{\cite[Definition~5.1]{Hjorth2000}; \cite[Lemma~5.2]{Hjorth2000};
-  \cite[Definition~5.4]{Hjorth2000}}
+\earliest{\cite[pp.~5--7]{Dixmier1960Structures} for the representations of a
+  separable $C^*$-algebra on $H$, and so for those of $G$, which are the
+  non-degenerate representations of the $C^*$-algebra of $G$}
+\origin{\cite[Definitions~5.1 and~5.4 and Lemma~5.2, pp.~75--76]{Hjorth2000};
+  \cite[pp.~207 and~210]{Kechris2010}}
+\othername{\cite[p.~207]{Kechris2010}: \emph{isomorphic} representations, for
+  unitarily equivalent ones}
 Let $U_\infty$ be the unitary group of an infinite-dimensional separable Hilbert
 space $H$, a Polish group (Example~\ref{ex:polish-groups}). For a countable group
 $G$, $\mathrm{Rep}(G,U_\infty)$ is the set of homomorphisms $\rho\colon G\to U_\infty$,
@@ -23,8 +28,12 @@ operators $\rho(g)$.
 
 \begin{lemma}\label{lem:free-group-representations}
 \uses{def:representation-space, def:local-orbit}
-\source{\cite[Notation~5.5]{Hjorth2000}; \cite[Lemma~5.6]{Hjorth2000};
-  \cite[Lemma~5.7]{Hjorth2000}; \cite[Lemma~5.8]{Hjorth2000}}
+\earliest{\cite[Lemmas~5.6 to~5.8, pp.~76--80]{Hjorth2000}}
+\origin{\cite[Proposition~H.7, p.~211, and p.~216 with pp.~8--9]{Kechris2010} for items (1)
+  and (2), for the free group on any number of generators from two to countably many;
+  \cite[Lemma~2.1, pp.~462--463]{KerrLiPichot2010} for item (3), for every faithful
+  representation of a separable $C^*$-algebra whose image contains no compact operator
+  but $0$}
 Let $F_\infty$ be the free group on countably many generators.
 \begin{enumerate}
 \item Comeagre many $\rho\in\mathrm{Rep}(F_\infty,U_\infty)$ are irreducible.
@@ -37,7 +46,10 @@ Let $F_\infty$ be the free group on countably many generators.
 
 \begin{theorem}[Irreducible representations of the free group]\label{thm:irreducible-representations}
 \uses{lem:free-group-representations, thm:generic-turbulence-equivalences, thm:hjorth-turbulence}
-\source{\cite[Theorem~5.9]{Hjorth2000}}
+\earliest{\cite[Theorem~5.9, p.~80]{Hjorth2000}}
+\origin{\cite[Theorem~H.9, pp.~213--215]{Kechris2010} for every countable group that
+  is not abelian-by-finite; \cite[Theorem~3.1, p.~466]{KerrLiPichot2010} for every
+  second countable locally compact group that is not of type~I}
 Unitary equivalence of irreducible representations of $F_\infty$ does not admit
 classification by countable structures.
 \end{theorem}
@@ -54,7 +66,9 @@ irreducible representations, and Theorem~\ref{thm:hjorth-turbulence} applies.
 
 \begin{remark}\label{rem:representations-abelian-by-finite}
 \uses{thm:irreducible-representations, thm:unitary-conjugacy-turbulent}
-\source{\cite[Theorem~1.6]{Hjorth2000}; \cite[Section~1.1]{Hjorth2000}}
+\origin{\cite[Theorem~H.9, pp.~213--216]{Kechris2010} for the groups that are not abelian-by-finite}
+\source{\cite[Section~1.1 and Theorem~1.6]{Hjorth2000}; \cite[Theorem~1.1, p.~1761]{Thomas2015}, from theorems of
+  Glimm and Thoma, for the groups that are abelian-by-finite, where the relation is even smooth}
 More generally, the
 irreducible representations of a countable group $G$, up to unitary equivalence,
 admit classification by countable structures if and only if $G$ is
@@ -68,16 +82,23 @@ by countable structures (Theorem~\ref{thm:unitary-conjugacy-turbulent}).
 Hjorth calls the representation theory of infinite groups the area in which the division into smooth and
 non-smooth classification problems received perhaps its first clear formulation
 \cite[Section~1.1]{Hjorth2000}. The quotient Borel structure on the set of irreducible representations up to
-unitary equivalence is named after Mackey, who studied it in 1957 \cite{Mackey1957}. Theorems of Glimm of
-1961 on $C^*$-algebras \cite{Glimm1961} and of Thoma of 1968 on discrete groups \cite{Thoma1968} together
-show that unitary equivalence of the irreducible representations of a countable group is smooth exactly when
-the group is abelian-by-finite; Thomas states them in this form \cite[Theorem~1.1]{Thomas2015}.
+unitary equivalence is named after Mackey, who introduced it in 1957 (\cite{Mackey1957}; see
+\cite[p.~51]{Effros1965}). In 1960 Dixmier gave the representations of a separable $C^*$-algebra on a fixed
+separable Hilbert space the topology of pointwise convergence, and showed that they and the irreducible ones
+among them form Polish spaces, on which the unitary group acts by homeomorphisms with unitary equivalence as
+its orbit equivalence relation \cite[pp.~5--9]{Dixmier1960Structures}. Theorems of Glimm of 1961 on
+$C^*$-algebras \cite{Glimm1961} and of Thoma on discrete groups together show that unitary equivalence of
+the irreducible representations of a countable group is smooth exactly when the group is abelian-by-finite;
+Thomas states them in this form \cite[Theorem~1.1]{Thomas2015}. Thoma's theorem is that a discrete
+group is of type~I if and only if it is abelian-by-finite; Thoma proved it for countable groups in 1964
+\cite[Satz~6, p.~132]{Thoma1964}, and for all discrete groups in 1968 \cite[p.~190]{Thoma1968}.
 
 Building on Thoma's work, Hjorth proved that for all other countable groups classification by countable
 structures fails too, since the unitary group acts turbulently on an invariant set of irreducible
 representations. This is the general theorem of Remark~\ref{rem:representations-abelian-by-finite}. The
 proof was in a typed note of 1997, and the book of 2000 states the theorem and proves it for the
-free group $F_\infty$ \cite[Theorems~1.6 and~5.9]{Hjorth2000}. Conjugacy of unitary operators, the case of
+free group $F_\infty$ \cite[Theorems~1.6 and~5.9]{Hjorth2000}. Kechris's book of 2010 contains a proof
+of the general theorem \cite[Theorem~H.9]{Kechris2010}. Conjugacy of unitary operators, the case of
 all representations of $\mathbb{Z}$, was treated by Kechris and Sofronidis \cite{KechrisSofronidis2001}.
 
 Later work passed from groups to $C^*$-algebras. Kerr, Li, and Pichot gave in 2010 criteria for the
