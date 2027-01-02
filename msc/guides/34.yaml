@@ -61,7 +61,7 @@
   topics: planar systems, phase portraits, oscillations, and conjugacy
   description: >-
     The qualitative theory of ordinary differential equations: saddles, nodes, foci, and
-    centres, linear flows, and conservative systems.
+    centres, linear flows, conservative systems, and limit cycles.
   about:
     - >-
       The rest point of a
@@ -75,7 +75,12 @@
       level curves of the energy in the phase plane, and the period of an oscillation is an
       integral.
     - >-
-      This sub-area is also for limit cycles, oscillation, periodic solutions, normal forms,
+      A bounded solution in the plane that does not come near an equilibrium is periodic or
+      spirals towards a periodic solution. This is the
+      [Poincaré–Bendixson theorem](34-ordinary-differential-equations/09-poincare-bendixson-theorem).
+      It gives the limit cycle of the van der Pol equation.
+    - >-
+      This sub-area is also for oscillation, periodic solutions, normal forms,
       bifurcation, chaotic systems, averaging, and invariant manifolds.
 34Dxx:
   title: Stability theory for ordinary differential equations

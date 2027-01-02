@@ -20,7 +20,8 @@ in it. Permanent tags assigned in this area begin with Z2.
   Green's functions, and problems on graphs.
 * [34Cxx Qualitative theory for ordinary differential equations](https://modernmath.com/msc/34Cxx/):
   linear systems in the plane, their types, the classification of hyperbolic linear flows
-  up to conjugacy, and conservative systems with one degree of freedom.
+  up to conjugacy, conservative systems with one degree of freedom, limit sets in the plane,
+  and limit cycles.
 * [34Dxx Stability theory for ordinary differential equations](https://modernmath.com/msc/34Dxx/):
   stable and unstable equilibria, basins of attraction, Lyapunov functions, and stability
   by linearisation.
