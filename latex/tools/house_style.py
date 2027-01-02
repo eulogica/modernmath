@@ -25,6 +25,8 @@ For every entry, in both versions, this script checks that
   below, with the reason;
 * comma: a list of three or more surnames, in the text or in the History, has the serial comma
   ("Rules for content", 4): "Gao, Jackson, and Seward". Other lists are for the reader to check.
+  The lists that msc/tools/mathlib.py writes quote the titles of MSC2020 as they are, and
+  are left out.
 
 Entries of PENDING are reported and do not fail the check: those written before 22 December
 2026 in pull requests that were open then. Take an entry off the list when it is brought in line.
@@ -45,6 +47,7 @@ import status  # noqa: E402
 PENDING = set()
 NOTE = "\n% formalisation-note\n"
 HISTORY = {"tex": "\n\\history\n", "myst": "\n% history\n"}
+GENERATED = re.compile(r"^% begin mathlib\b.*?^% end mathlib\b", re.S | re.M)   # msc/tools/mathlib.py
 SITE = re.compile(r"https?://(?:www\.)?modernmath\.com(?:/|$)")
 CITE_TEX = re.compile(r"\\[cC]ite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
 CITE_MYST = re.compile(r"\{cite(?::[a-z]+)?\}`([^`]*)`")
@@ -293,7 +296,7 @@ def check(stem, names):
     for m in () if seed else WORKS.finditer(text):   # these introductions point to the list of Mathlib
         words = " ".join(text[max(0, m.start() - 40):m.end() + 25].replace("\u200b", "").split())
         add("work", tex_rel, text, m.start(), words)
-    for rel, whole in ((tex_rel, words_of(tex)), (myst_rel, myst)):
+    for rel, whole in ((tex_rel, words_of(blank(GENERATED, tex))), (myst_rel, blank(GENERATED, myst))):
         for at, words in people.commas(whole):
             add("comma", rel, whole, at, words)
     front = re.search(r"\A---\n(.*?)\n---\n", myst, re.S)

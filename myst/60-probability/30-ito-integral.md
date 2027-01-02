@@ -776,11 +776,14 @@ variation, and so they are $0$. As in (2) we get $b=0$ almost everywhere.
 
 % history
 
-The integral of a fixed function with respect to the path of a Brownian motion is older than that of a random function. Paley, Wiener,
-and Zygmund defined it in 1933: for functions of bounded variation by integration by parts, and for square-integrable functions by means
-of series of orthogonal functions, and they showed that the integrals have normal distributions (pp. 651–654 of
-{cite}`PaleyWienerZygmund1933`). In the notes to his book Doob says that such integrals were first discussed by Wiener in 1923, in an
-indirect form (p. 635 of {cite}`Doob1953`).
+The integral of a fixed function with respect to the path of a Brownian motion is older than that of a random function. In the notes to
+his book Doob says that such integrals were first discussed by Wiener in 1923, in an indirect form (p. 635 of {cite}`Doob1953`). In that
+paper Wiener considers the numbers $\int_0^1K_i(x)f(x)\,dx$ for the paths $f$ and square-integrable functions $K_1,\dots,K_n$. By
+integration by parts they are the integrals of the functions $\int_x^1K_i(u)\,du$ with respect to $f$, and he shows that they are
+distributed like independent normal variables with the same variance if these functions are orthonormal (§11, pp. 168–170 of
+{cite}`Wiener1923Differential`). Paley, Wiener, and Zygmund defined the integral in 1933: for functions of bounded variation by
+integration by parts, and for square-integrable functions by means of series of orthogonal functions, and they showed that the integrals
+have normal distributions (pp. 651–654 of {cite}`PaleyWienerZygmund1933`).
 
 Itô's note of 1944 introduces the integral of random functions (pp. 519–524 of {cite}`Ito1944Integral`). It says that the case of fixed
 functions was treated before by Paley and Wiener. There is no filtration in it; instead the values of the integrand and of the Brownian

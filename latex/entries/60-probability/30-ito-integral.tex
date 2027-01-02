@@ -509,9 +509,10 @@ $\theta=1$.
 \begin{theorem}[Integrals of deterministic functions]\label{thm:ito-integral-of-deterministic-functions}
 \uses{thm:ito-integral-of-square-integrable-processes, def:gaussian-process, def:independent-increments, def:riemann-stieltjes-integral,
   def:variation-of-a-function}
-\earliest{\cite[pp.~651--654]{PaleyWienerZygmund1933} (the integral of a square-integrable function on $[0,1]$, its distribution, and item (3) as the
-definition for functions of bounded variation)}
-\origin{\cite[pp.~426--428]{Doob1953} (the isometry, for processes with orthogonal increments); \cite[Example~11.1.9, p.~215]{Pascucci2024} (the distribution of $X_t$)}
+\earliest{\cite[\S11, pp.~168--170]{Wiener1923Differential} (the joint distribution of the integrals of finitely many orthonormal functions of the form
+$\int_x^1K(u)\,du$ with a square-integrable function $K$, written as integrals of the path multiplied by $K$)}
+\origin{\cite[pp.~651--654]{PaleyWienerZygmund1933} (the integral of a square-integrable function on $[0,1]$, its distribution, and item (3) as the
+definition for functions of bounded variation); \cite[pp.~426--428]{Doob1953} (the isometry, for processes with orthogonal increments); \cite[Example~11.1.9, p.~215]{Pascucci2024} (the distribution of $X_t$)}
 Let $h\colon[0,\infty)\to\mathbb{R}$ be a Borel function with $\int_0^Th(s)^2\,ds<\infty$ for every $T\geq0$, and let $X_t=\int_0^th(s)\,dB_s$.
 \begin{enumerate}
 \item $X$ is a centred Gaussian process with $\operatorname{Cov}(X_s,X_t)=\int_0^{\min(s,t)}h(r)^2\,dr$. For $s\leq t$ the increment $X_t-X_s$ is independent of
@@ -702,10 +703,13 @@ $X_t-X_0-\int_0^t\sigma_s\,dB_s=\int_0^tb_s\,ds$ are continuous local martingale
 \end{proof}
 
 \history
-The integral of a fixed function with respect to the path of a Brownian motion is older than that of a random function. Paley, Wiener, and Zygmund defined it in 1933: for
-functions of bounded variation by integration by parts, and for square-integrable functions by means of series of orthogonal functions, and they showed that the
-integrals have normal distributions \cite[pp.~651--654]{PaleyWienerZygmund1933}. In the notes to his book Doob says that such integrals were first discussed
-by Wiener in 1923, in an indirect form \cite[p.~635]{Doob1953}.
+The integral of a fixed function with respect to the path of a Brownian motion is older than that of a random function. In the notes to his book Doob says that such
+integrals were first discussed by Wiener in 1923, in an indirect form \cite[p.~635]{Doob1953}. In that paper Wiener considers the numbers
+$\int_0^1K_i(x)f(x)\,dx$ for the paths $f$ and square-integrable functions $K_1,\dots,K_n$. By integration by parts they are the integrals of the functions
+$\int_x^1K_i(u)\,du$ with respect to $f$, and he shows that they are distributed like independent normal variables with the same variance if these functions are
+orthonormal \cite[\S11, pp.~168--170]{Wiener1923Differential}. Paley, Wiener, and Zygmund defined the integral in 1933: for functions of bounded variation by
+integration by parts, and for square-integrable functions by means of series of orthogonal functions, and they showed that the integrals have normal
+distributions \cite[pp.~651--654]{PaleyWienerZygmund1933}.
 
 It\^o's note of 1944 introduces the integral of random functions \cite[pp.~519--524]{Ito1944Integral}. It says that the case of fixed functions was treated before by Paley and
 Wiener. There is no filtration in it; instead the values of the integrand and of the Brownian motion up to a time are required to be independent of the later
