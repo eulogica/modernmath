@@ -636,8 +636,10 @@ points of a circle is in the book of Beardon (Section 4.4, pp. 75–78 of {cite}
 % formalisation-note
 
 The library Tau Ceti has the cross-ratio of four elements of a field in the file `TauCeti/Algebra/Field/CrossRatio.lean`, and the
-cross-ratio of four points of $\mathbb{P}^1(K)$ in the file `TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean` (both by the
-Tau Ceti contributors). The second file contains the formula with determinants, the invariance under invertible matrices, and the
-classification of four different points. Its number for the points $a$, $b$, $c$, and $d$ is the number $(b,a;c,d)$ of this page. Pencils
-of lines and perspectivities, harmonic points, the complete quadrangle, involutions, von Staudt's theorem, and the criterion for four
-points of a circle were not found in Mathlib or in Tau Ceti.
+cross-ratio of four points of $\mathbb{P}^1(K)$ in the file `TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean` (both by the Tau Ceti
+contributors). The second file contains the formula with determinants, the invariance under invertible matrices, and the classification of
+four different points. Its number for the points $a$, $b$, $c$, and $d$ is the number $(b,a;c,d)$ of this page. A third file,
+`CrossRatio/Basic.lean` in the folder `TauCeti/Topology/Compactification/OnePoint`, treats the points of $K\cup\{\infty\}$, with $\infty$
+as a possible value. There the number is $(c,a;b,d)$, and the file also has the bijection of {prf:ref}`prop-cross-ratio-formulas`(1) and
+the values after an exchange of two points. Pencils of lines and perspectivities, harmonic points, the complete quadrangle, involutions,
+von Staudt's theorem, and the criterion for four points of a circle were not found in Mathlib or in Tau Ceti.

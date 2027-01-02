@@ -2438,6 +2438,14 @@ def:cross-ratio:
       infinity at b and 1 at c. For repeated points the value is set to a fixed element of K, so the
       value infinity does not occur. Projective lines in other vector spaces are not there.
     checked: 2027-01-02
+  - decl: [OnePoint.crossRatio]
+    match: partial
+    source: tauceti
+    note: >-
+      The projective line is K with one more point infinity, and the value may be infinity. Here a, b and c
+      are taken to 0, 1 and infinity, so crossRatio a b c d is the cross-ratio (c, a; b, d) of the page.
+      Projective lines of other vector spaces are not there.
+    checked: 2027-01-02
 
 prop:cross-ratio-formulas:
   - decl: [Projectivization.crossRatio_mk, Projectivization.crossRatio_zero_infty_one, TauCeti.crossRatio_def]
@@ -2448,7 +2456,19 @@ prop:cross-ratio-formulas:
       c and d different, with the points a and b in the other order.
       crossRatio_zero_infty_one is the normal form in item (2) for the
       points [1,0], [0,1], [1,1] and [1,x]. TauCeti.crossRatio is defined by the first formula in item (4).
-      The bijection in item (1) is not there.
+      The bijection in item (1) is in the next link.
+    checked: 2027-01-02
+  - decl:
+      - OnePoint.crossRatio_bijective
+      - OnePoint.crossRatio_coe
+      - OnePoint.crossRatio_coe_coe_coe_infty
+      - OnePoint.crossRatio_coe_coe_infty_coe
+    match: partial
+    source: tauceti
+    note: >-
+      For K with the point infinity, and with crossRatio a b c d equal to (c, a; b, d) on the page.
+      crossRatio_bijective is the bijection in item (1). The other three are the two formulas in the first
+      display of item (4), and the formula for (∞, b; c, d). The last two formulas of item (4) are not stated.
     checked: 2027-01-02
 
 thm:cross-ratio-invariance:
@@ -2459,6 +2479,16 @@ thm:cross-ratio-invariance:
       crossRatio_smul is item (1) for an invertible matrix acting on the projective line of K², with a
       and b different and c and d different. crossRatio_eq_crossRatio_iff is item (2) for four different points of
       this line. Items (3) and (4) are not there.
+    checked: 2027-01-02
+  - decl:
+      - OnePoint.crossRatio_smul
+      - OnePoint.crossRatio_eq_crossRatio_iff
+    match: partial
+    source: tauceti
+    note: >-
+      For K with the point infinity, where PGL(2, K) acts by fractional linear maps. crossRatio_smul is item
+      (1) for all points, and crossRatio_eq_crossRatio_iff is item (2) for four different points. Items (3)
+      and (4) are not stated.
     checked: 2027-01-02
 
 prop:cross-ratio-permutations:
@@ -2476,6 +2506,20 @@ prop:cross-ratio-permutations:
       The points are elements of K, and the point infinity is not considered. These are items (1)
       and (2) and the value λ/(λ−1) of item (3). The number of the orders that belong to
       each value, and the cases in item (4) in which values are equal, are not there.
+    checked: 2027-01-02
+  - decl:
+      - OnePoint.crossRatio_swap_first_second
+      - OnePoint.crossRatio_swap_third_fourth
+      - OnePoint.crossRatio_swap_second_third
+      - OnePoint.crossRatio_swap_first_fourth
+      - OnePoint.crossRatio_swap_first_third
+      - OnePoint.crossRatio_swap_second_fourth
+    match: partial
+    source: tauceti
+    note: >-
+      The value after each exchange of two points, where one of the points may be infinity. The points are in
+      another order than on the page, since crossRatio a b c d is the cross-ratio (c, a; b, d). The number of
+      the orders that belong to each value, and the cases in item (4), are not there.
     checked: 2027-01-02
 
 def:dual-projective-space:
@@ -2553,4 +2597,48 @@ thm:parametrisation-of-a-conic:
       For the degree 2 on the projective line these are parts of item (2): the map that takes [s, t] to the point with the coordinates
       s^2, st, t^2 is injective over every field, and over the complex numbers its image is given by quadratic equations. The
       normal form of a conic in item (1), and items (3) to (5), are not there.
+    checked: 2027-01-02
+
+thm:self-polar-simplices:
+  - decl: [LinearMap.BilinForm.exists_orthogonal_basis]
+    match: partial
+    note: >-
+      A symmetric bilinear form has an orthogonal basis if 2 is invertible. For a nondegenerate form this is
+      the existence of a self-polar simplex in item (2), in the words of linear algebra. The extension of
+      given points, and items (1) and (3), are not stated.
+    checked: 2027-01-02
+
+thm:null-polarities:
+  - decl:
+      - LinearMap.BilinForm.IsAlt.even_finrank
+      - LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_J
+    match: partial
+    source: tauceti
+    note: >-
+      A nondegenerate alternating form exists only on spaces of even dimension, and it has the standard matrix
+      in a suitable basis. These are the statements on forms behind the last part of item (1) and behind item
+      (2). Polarities, and item (3) on null lines, are not there.
+    checked: 2027-01-02
+
+thm:linear-subspaces-of-quadrics:
+  - decl:
+      - QuadraticMap.IsTotallyIsotropic.le_orthogonal_polarBilin
+      - QuadraticMap.IsTotallyIsotropic.two_mul_finrank_le_finrank
+      - QuadraticForm.finrank_eq_wittIndex_of_maximal
+    match: partial
+    source: tauceti
+    note: >-
+      The linear subspaces on which Q is zero are contained in their orthogonal subspaces and have at most
+      half the dimension of V, as in item (1). All maximal ones have the same dimension, the Witt index, as in
+      item (2), for a field in which 2 is invertible. Items (3) and (4) are not stated in this form.
+    checked: 2027-01-02
+
+thm:rulings-of-a-quadric-surface:
+  - decl: [QuadraticMap.IsTotallyIsotropic.formClass_eq_nsmul_hyperbolicClass]
+    match: partial
+    source: tauceti
+    note: >-
+      A nondegenerate form with a totally isotropic subspace of half the dimension is a sum of hyperbolic
+      planes. In dimension 4 this gives item (1), since the determinant is such a form. The determinant
+      itself, and items (2) to (4) on the two families of lines, are not there.
     checked: 2027-01-02

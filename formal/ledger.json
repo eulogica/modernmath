@@ -133983,7 +133983,8 @@
   "line": 1332,
   "labels": [
    "thm:diagonalisation-of-quadratic-forms",
-   "thm:orthogonal-bases"
+   "thm:orthogonal-bases",
+   "thm:self-polar-simplices"
   ],
   "sha256": null,
   "group": 2,
@@ -205481,7 +205482,21 @@
   "kind": "theorem",
   "line": 89,
   "labels": [
-   "thm:classification-of-quadratic-forms"
+   "thm:classification-of-quadratic-forms",
+   "thm:projective-classification-of-quadrics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
+  "decl": "QuadraticForm.equivalent_weightedSumSquares",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
+  "kind": "theorem",
+  "line": 175,
+  "labels": [
+   "thm:projective-classification-of-quadrics"
   ],
   "sha256": null,
   "group": 2,
@@ -205494,7 +205509,8 @@
   "kind": "theorem",
   "line": 52,
   "labels": [
-   "thm:classification-of-quadratic-forms"
+   "thm:classification-of-quadratic-forms",
+   "thm:projective-classification-of-quadrics"
   ],
   "sha256": null,
   "group": 2,
@@ -205757,7 +205773,8 @@
   "kind": "lemma",
   "line": 121,
   "labels": [
-   "thm:classification-of-quadratic-forms"
+   "thm:classification-of-quadratic-forms",
+   "thm:projective-classification-of-quadrics"
   ],
   "sha256": null,
   "group": 2,
@@ -230735,7 +230752,8 @@
   "kind": "theorem",
   "line": 416,
   "labels": [
-   "prop:dual-annihilator-rules"
+   "prop:dual-annihilator-rules",
+   "thm:projective-duality"
   ],
   "sha256": null,
   "group": 2,
@@ -232890,6 +232908,19 @@
   "review": "Mathlib"
  },
  {
+  "decl": "Subspace.dualAnnihilator_dualAnnihilator_eq_map",
+  "source": "mathlib",
+  "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+  "kind": "theorem",
+  "line": 1055,
+  "labels": [
+   "thm:projective-duality"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Mathlib"
+ },
+ {
   "decl": "Subspace.dualAnnihilator_dualCoannihilator_eq",
   "source": "mathlib",
   "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
@@ -232909,7 +232940,8 @@
   "kind": "theorem",
   "line": 873,
   "labels": [
-   "prop:dual-annihilator-rules"
+   "prop:dual-annihilator-rules",
+   "thm:projective-duality"
   ],
   "sha256": null,
   "group": 2,
@@ -232974,7 +233006,8 @@
   "kind": "theorem",
   "line": 572,
   "labels": [
-   "thm:duality-subspaces-quotients"
+   "thm:duality-subspaces-quotients",
+   "thm:projective-duality"
   ],
   "sha256": null,
   "group": 2,
@@ -233000,7 +233033,8 @@
   "kind": "def",
   "line": 1046,
   "labels": [
-   "thm:finite-codimension-duality"
+   "thm:finite-codimension-duality",
+   "thm:projective-duality"
   ],
   "sha256": null,
   "group": 2,
@@ -314959,7 +314993,21 @@
   "kind": "theorem",
   "line": 365,
   "labels": [
-   "thm:alternating-bilinear-forms"
+   "thm:alternating-bilinear-forms",
+   "thm:null-polarities"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_J",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean",
+  "kind": "theorem",
+  "line": 357,
+  "labels": [
+   "thm:null-polarities"
   ],
   "sha256": null,
   "group": 2,
@@ -329560,6 +329608,175 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "OnePoint.crossRatio",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "def",
+  "line": 91,
+  "labels": [
+   "def:cross-ratio"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_bijective",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 168,
+  "labels": [
+   "prop:cross-ratio-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 263,
+  "labels": [
+   "prop:cross-ratio-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_coe_coe_coe_infty",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 276,
+  "labels": [
+   "prop:cross-ratio-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_coe_coe_infty_coe",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 287,
+  "labels": [
+   "prop:cross-ratio-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_eq_crossRatio_iff",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 426,
+  "labels": [
+   "thm:cross-ratio-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_smul",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 133,
+  "labels": [
+   "thm:cross-ratio-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_swap_first_fourth",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 385,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_swap_first_second",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 355,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_swap_first_third",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 395,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_swap_second_fourth",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 408,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_swap_second_third",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 372,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "OnePoint.crossRatio_swap_third_fourth",
+  "source": "tauceti",
+  "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+  "kind": "theorem",
+  "line": 363,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "OnePoint.dotProduct_sphereCoords_self",
   "source": "tauceti",
   "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
@@ -332140,6 +332357,84 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "Projectivization.crossRatio",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+  "kind": "def",
+  "line": 78,
+  "labels": [
+   "def:cross-ratio"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.crossRatio_eq_crossRatio_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 229,
+  "labels": [
+   "thm:cross-ratio-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.crossRatio_mk",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 112,
+  "labels": [
+   "prop:cross-ratio-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.crossRatio_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 128,
+  "labels": [
+   "thm:cross-ratio-invariance"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.crossRatio_zero_infty_one",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 174,
+  "labels": [
+   "prop:cross-ratio-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "Projectivization.desargues",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Desargues.lean",
+  "kind": "theorem",
+  "line": 164,
+  "labels": [
+   "thm:desargues"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "Projectivization.exists_norm_eq_one_mk_eq",
   "source": "tauceti",
   "file": "TauCeti/Topology/Algebra/Projectivization.lean",
@@ -332445,6 +332740,7 @@
   "kind": "theorem",
   "line": 475,
   "labels": [
+   "thm:parametrisation-of-a-conic",
    "thm:veronese-embedding"
   ],
   "sha256": null,
@@ -332562,6 +332858,7 @@
   "kind": "theorem",
   "line": 395,
   "labels": [
+   "thm:parametrisation-of-a-conic",
    "thm:veronese-embedding"
   ],
   "sha256": null,
@@ -332660,6 +332957,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "QuadraticForm.finrank_eq_wittIndex_of_maximal",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Witt/TotallyIsotropic.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "thm:linear-subspaces-of-quadrics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "QuadraticForm.freeBaseChange",
   "source": "tauceti",
   "file": "TauCeti/LinearAlgebra/QuadraticForm/FreeBaseChange.lean",
@@ -332693,6 +333003,19 @@
   "line": 84,
   "labels": [
    "thm:tensor-product-of-bilinear-and-quadratic-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticForm.not_anisotropic_of_isAlgClosed",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Complex.lean",
+  "kind": "theorem",
+  "line": 79,
+  "labels": [
+   "prop:quadrics-and-lines"
   ],
   "sha256": null,
   "group": 2,
@@ -332771,6 +333094,45 @@
   "line": 226,
   "labels": [
    "ex:tensor-products-of-forms"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticMap.IsTotallyIsotropic.formClass_eq_nsmul_hyperbolicClass",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Witt/TotallyIsotropic.lean",
+  "kind": "theorem",
+  "line": 238,
+  "labels": [
+   "thm:rulings-of-a-quadric-surface"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticMap.IsTotallyIsotropic.le_orthogonal_polarBilin",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/TotallyIsotropic.lean",
+  "kind": "theorem",
+  "line": 246,
+  "labels": [
+   "thm:linear-subspaces-of-quadrics"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "QuadraticMap.IsTotallyIsotropic.two_mul_finrank_le_finrank",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/TotallyIsotropic.lean",
+  "kind": "theorem",
+  "line": 302,
+  "labels": [
+   "thm:linear-subspaces-of-quadrics"
   ],
   "sha256": null,
   "group": 2,
@@ -354991,6 +355353,7 @@
   "kind": "def",
   "line": 61,
   "labels": [
+   "def:dual-projective-space",
    "def:incidence-variety",
    "prop:orthogonality-and-vector-product"
   ],
@@ -355005,7 +355368,8 @@
   "kind": "theorem",
   "line": 146,
   "labels": [
-   "prop:orthogonality-and-vector-product"
+   "prop:orthogonality-and-vector-product",
+   "thm:projective-duality"
   ],
   "sha256": null,
   "group": 2,
@@ -355018,8 +355382,48 @@
   "kind": "theorem",
   "line": 114,
   "labels": [
+   "def:dual-projective-space",
    "def:incidence-variety",
    "prop:orthogonality-and-vector-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Hyperplane.mem_submodule_smul",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+  "kind": "theorem",
+  "line": 187,
+  "labels": [
+   "prop:dual-projective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Hyperplane.smul_mk",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+  "kind": "theorem",
+  "line": 170,
+  "labels": [
+   "prop:dual-projective-maps"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.Hyperplane.submodule",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+  "kind": "def",
+  "line": 109,
+  "labels": [
+   "def:dual-projective-space"
   ],
   "sha256": null,
   "group": 2,
@@ -355033,7 +355437,8 @@
   "line": 120,
   "labels": [
    "def:incidence-variety",
-   "prop:orthogonality-and-vector-product"
+   "prop:orthogonality-and-vector-product",
+   "thm:projective-duality"
   ],
   "sha256": null,
   "group": 2,
@@ -385853,6 +386258,19 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.anisotropic_binary_iff",
+  "source": "tauceti",
+  "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary.lean",
+  "kind": "theorem",
+  "line": 337,
+  "labels": [
+   "prop:quadrics-and-lines"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.antitone_dyadicCeilTime",
   "source": "tauceti",
   "file": "TauCeti/Probability/Process/StoppingApproximation.lean",
@@ -389816,6 +390234,110 @@
   "line": 127,
   "labels": [
    "ex:cross-product"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossRatio_def",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 59,
+  "labels": [
+   "prop:cross-ratio-formulas"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossRatio_reverse",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 78,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossRatio_swap_first_second",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 190,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossRatio_swap_first_third",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 215,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossRatio_swap_pairs",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 71,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossRatio_swap_second_third",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 201,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossRatio_swap_third_fourth",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 195,
+  "labels": [
+   "prop:cross-ratio-permutations"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.crossRatio_swap_within_pairs",
+  "source": "tauceti",
+  "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+  "kind": "theorem",
+  "line": 65,
+  "labels": [
+   "prop:cross-ratio-permutations"
   ],
   "sha256": null,
   "group": 2,

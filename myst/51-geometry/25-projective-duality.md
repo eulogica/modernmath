@@ -523,14 +523,20 @@ plane, and which preserves incidence, is a null system (Section 108, pp. 324–3
 
 Brauer proved this for projective spaces of arbitrary dimension over every field (Section 5, p. 252 of {cite}`Brauer1936`). He allowed
 correlations that are given by a linear map together with an automorphism of the field, and he showed that the ones of period $2$ belong to
-symmetric, to alternating, and to Hermitian forms (Section 6, pp. 253–254 of {cite}`Brauer1936`). Taylor proves the corresponding theorem
-over skew fields, and attributes it to Birkhoff and von Neumann, in a paper of 1936 (Theorem 7.1, pp. 53–54 of {cite}`Taylor1992`). The
-connection of polarities with bilinear forms is also in the book of Gruenberg and Weir (Section 5.5, p. 110 of {cite}`GruenbergWeir1977`).
+symmetric, to alternating, and to Hermitian forms (Section 6, pp. 253–254 of {cite}`Brauer1936`). In a paper of the same year Birkhoff and
+von Neumann considered the bijections of period $2$ that reverse the inclusions of the subspaces and for which no point lies in its polar.
+In a space of dimension at least $3$ over a skew field they obtained them from the Hermitian forms $h$ with $h(x,x)\neq0$ for every vector
+$x\neq0$ (Section 14, pp. 834–836, and Appendix, pp. 837–843 of {cite}`BirkhoffNeumann1936`). Taylor proves a theorem for all polarities
+over skew fields, and attributes it to them (Theorem 7.1, pp. 53–54 of {cite}`Taylor1992`). The connection of polarities with bilinear
+forms is also in the book of Gruenberg and Weir (Section 5.5, p. 110 of {cite}`GruenbergWeir1977`).
 
 % formalisation-note
 
 Mathlib contains the bijection $U\mapsto U^0$ from the subspaces of a finite-dimensional vector space to the subspaces of its dual space,
 in the file `Mathlib/LinearAlgebra/Dual/Lemmas.lean` (by Johan Commelin, Fabian Glöckle, and Kyle Miller). The library Tau Ceti has
 hyperplanes of $K^n$ as points of a projective space, with the action of the invertible matrices, in the file
-`TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean` (by the Tau Ceti contributors). Pencils of hyperplanes, the principle of duality,
-correlations, polarities, self-polar simplices, and null polarities of projective spaces were not found in Mathlib or in Tau Ceti.
+`TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean` (by the Tau Ceti contributors). Two files contain statements on the forms behind
+the polarities. Mathlib has the orthogonal bases of symmetric forms in the file `Basic.lean` of its folder
+`Mathlib/LinearAlgebra/QuadraticForm` (by Anne Baanen, Kexing Ying, and Eric Wieser). Tau Ceti has the symplectic bases of alternating
+forms in the file `SymplecticBasis.lean` of its folder `TauCeti/LinearAlgebra/BilinearForm`. Pencils of hyperplanes, the principle of
+duality, correlations, polarities, self-polar simplices, and null polarities of projective spaces were not found in Mathlib or in Tau Ceti.

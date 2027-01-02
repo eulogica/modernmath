@@ -126602,6 +126602,14 @@
     ]
    ]
   },
+  "QuadraticForm.equivalent_weightedSumSquares": {
+   "file": "Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean",
+   "module": "Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv",
+   "line": 175,
+   "end": 178,
+   "start": 175,
+   "kind": "theorem"
+  },
   "QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed": {
    "file": "Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean",
    "module": "Mathlib.LinearAlgebra.QuadraticForm.AlgClosed",
@@ -143507,6 +143515,14 @@
    "line": 28,
    "end": 29,
    "start": 28,
+   "kind": "theorem"
+  },
+  "Subspace.dualAnnihilator_dualAnnihilator_eq_map": {
+   "file": "Mathlib/LinearAlgebra/Dual/Lemmas.lean",
+   "module": "Mathlib.LinearAlgebra.Dual.Lemmas",
+   "line": 1055,
+   "end": 1063,
+   "start": 1055,
    "kind": "theorem"
   },
   "Subspace.dualAnnihilator_dualCoannihilator_eq": {

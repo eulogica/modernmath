@@ -27,7 +27,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 94 | 94 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22106 | 10071 | 0 | 32177 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22108 | 10108 | 0 | 32216 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -10259,7 +10259,7 @@ group.
 | `LinearMap.BilinForm.dualSubmodule_dualSubmodule_of_basis` | Mathlib | lemma | `Mathlib/LinearAlgebra/BilinearForm/DualLattice.lean`, line 140 | `thm:dual-basis-of-a-lattice` | Mathlib |  |
 | `LinearMap.BilinForm.dualSubmodule_flip_dualSubmodule_of_basis` | Mathlib | lemma | `Mathlib/LinearAlgebra/BilinearForm/DualLattice.lean`, line 131 | `thm:dual-basis-of-a-lattice` | Mathlib |  |
 | `LinearMap.BilinForm.dualSubmodule_span_of_basis` | Mathlib | lemma | `Mathlib/LinearAlgebra/BilinearForm/DualLattice.lean`, line 97 | `thm:dual-basis-of-a-lattice` | Mathlib |  |
-| `LinearMap.BilinForm.exists_orthogonal_basis` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/Basic.lean`, line 1332 | `thm:diagonalisation-of-quadratic-forms`, `thm:orthogonal-bases` | Mathlib |  |
+| `LinearMap.BilinForm.exists_orthogonal_basis` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/Basic.lean`, line 1332 | `thm:diagonalisation-of-quadratic-forms`, `thm:orthogonal-bases`, `thm:self-polar-simplices` | Mathlib |  |
 | `LinearMap.BilinForm.exteriorPower` | Mathlib | def | `Mathlib/LinearAlgebra/ExteriorPower/BilinForm.lean`, line 36 | `prop:bilinear-form-on-exterior-powers` | Mathlib |  |
 | `LinearMap.BilinForm.finrank_add_finrank_orthogonal` | Mathlib | theorem | `Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean`, line 234 | `thm:bilinear-orthogonal-complement` | Mathlib |  |
 | `LinearMap.BilinForm.finrank_add_finrank_orthogonal'` | Mathlib | theorem | `Mathlib/LinearAlgebra/BilinearForm/Orthogonal.lean`, line 223 | `thm:orthogonal-complements-of-sesquilinear-forms` | Mathlib |  |
@@ -15717,8 +15717,9 @@ group.
 | `QuadraticForm.dualProd` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/Dual.lean`, line 84 | `thm:form-on-a-module-and-its-dual` | Mathlib |  |
 | `QuadraticForm.dualProdProdIsometry` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/Dual.lean`, line 110 | `thm:form-on-a-module-and-its-dual` | Mathlib |  |
 | `QuadraticForm.equivalent_of_isAlgClosed` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean`, line 62 | `thm:classification-of-quadratic-forms` | Mathlib |  |
-| `QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/Real.lean`, line 89 | `thm:classification-of-quadratic-forms` | Mathlib |  |
-| `QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean`, line 52 | `thm:classification-of-quadratic-forms` | Mathlib |  |
+| `QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/Real.lean`, line 89 | `thm:classification-of-quadratic-forms`, `thm:projective-classification-of-quadrics` | Mathlib |  |
+| `QuadraticForm.equivalent_weightedSumSquares` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 175 | `thm:projective-classification-of-quadrics` | Mathlib |  |
+| `QuadraticForm.equivalent_weightedSumSquares_of_isAlgClosed` | Mathlib | theorem | `Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean`, line 52 | `thm:classification-of-quadratic-forms`, `thm:projective-classification-of-quadrics` | Mathlib |  |
 | `QuadraticForm.finrank_radical_of_equiv_weightedSumSquares` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Radical.lean`, line 197 | `thm:diagonalisation-of-quadratic-forms` | Mathlib |  |
 | `QuadraticForm.isometryEquivSumSquares` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/AlgClosed.lean`, line 33 | `thm:classification-of-quadratic-forms` | Mathlib |  |
 | `QuadraticForm.isometryEquivWeightedSumSquares` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 162 | `thm:diagonalisation-of-quadratic-forms`, `thm:sylvester-law-of-inertia` | Mathlib |  |
@@ -15738,7 +15739,7 @@ group.
 | `QuadraticMap` | Mathlib | structure | `Mathlib/LinearAlgebra/QuadraticForm/Basic.lean`, line 147 | `def:quadratic-form`, `def:quadratic-map` | Mathlib |  |
 | `QuadraticMap.Equivalent` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 49 | `def:quadratic-form`, `def:quadratic-map` | Mathlib |  |
 | `QuadraticMap.Equivalent.sigNeg_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Signature.lean`, line 132 | `thm:classification-of-quadratic-forms` | Mathlib |  |
-| `QuadraticMap.Equivalent.sigPos_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Signature.lean`, line 121 | `thm:classification-of-quadratic-forms` | Mathlib |  |
+| `QuadraticMap.Equivalent.sigPos_eq` | Mathlib | lemma | `Mathlib/LinearAlgebra/QuadraticForm/Signature.lean`, line 121 | `thm:classification-of-quadratic-forms`, `thm:projective-classification-of-quadrics` | Mathlib |  |
 | `QuadraticMap.Isometry` | Mathlib | structure | `Mathlib/LinearAlgebra/QuadraticForm/Isometry.lean`, line 36 | `def:quadratic-map` | Mathlib |  |
 | `QuadraticMap.Isometry.tmul` | Mathlib | def | `Mathlib/LinearAlgebra/QuadraticForm/TensorProduct/Isometries.lean`, line 66 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Mathlib |  |
 | `QuadraticMap.IsometryEquiv` | Mathlib | structure | `Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean`, line 42 | `def:quadratic-form`, `def:quadratic-map` | Mathlib |  |
@@ -17651,7 +17652,7 @@ group.
 | `Submodule.dualAnnihilator` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 326 | `def:dual-annihilator` | Mathlib |  |
 | `Submodule.dualAnnihilator_dualCoannihilator_dualAnnihilator` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 408 | `prop:dual-annihilator-rules` | Mathlib |  |
 | `Submodule.dualAnnihilator_gc` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 364 | `prop:dual-annihilator-rules` | Mathlib |  |
-| `Submodule.dualAnnihilator_sup_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 416 | `prop:dual-annihilator-rules` | Mathlib |  |
+| `Submodule.dualAnnihilator_sup_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 416 | `prop:dual-annihilator-rules`, `thm:projective-duality` | Mathlib |  |
 | `Submodule.dualCoannihilator` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 343 | `def:dual-annihilator` | Mathlib |  |
 | `Submodule.dualCoannihilator_dualAnnihilator_dualCoannihilator` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 412 | `prop:dual-annihilator-rules` | Mathlib |  |
 | `Submodule.dualCoannihilator_sup_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Defs.lean`, line 420 | `prop:dual-annihilator-rules` | Mathlib |  |
@@ -17815,15 +17816,16 @@ group.
 | `Subring.topologicalClosure` | Mathlib | def | `Mathlib/Topology/Algebra/Ring/Basic.lean`, line 494 | `prop:ring-ideals` | Mathlib |  |
 | `Subsemiring.IsPointed.nonneg` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Cone.lean`, line 25 | `thm:ring-positive-cone` | Mathlib |  |
 | `Subsemiring.IsSpanning.nonneg` | Mathlib | theorem | `Mathlib/Algebra/Order/Ring/Cone.lean`, line 28 | `thm:ring-positive-cone` | Mathlib |  |
+| `Subspace.dualAnnihilator_dualAnnihilator_eq_map` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 1055 | `thm:projective-duality` | Mathlib |  |
 | `Subspace.dualAnnihilator_dualCoannihilator_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 433 | `prop:dual-annihilator-rules` | Mathlib |  |
-| `Subspace.dualAnnihilator_inf_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 873 | `prop:dual-annihilator-rules` | Mathlib |  |
+| `Subspace.dualAnnihilator_inf_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 873 | `prop:dual-annihilator-rules`, `thm:projective-duality` | Mathlib |  |
 | `Subspace.dualAnnihilator_le_dualAnnihilator_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 465 | `prop:dual-annihilator-rules` | Mathlib |  |
 | `Subspace.dualCoannihilator_dualAnnihilator_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 999 | `thm:finite-codimension-duality` | Mathlib |  |
 | `Subspace.dualRestrict_surjective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 501 | `prop:extension-of-linear-functionals` | Mathlib |  |
 | `Subspace.finiteDimensional_quot_dualCoannihilator_iff` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 1007 | `thm:finite-codimension-duality` | Mathlib |  |
-| `Subspace.finrank_add_finrank_dualAnnihilator_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 572 | `thm:duality-subspaces-quotients` | Mathlib |  |
+| `Subspace.finrank_add_finrank_dualAnnihilator_eq` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 572 | `thm:duality-subspaces-quotients`, `thm:projective-duality` | Mathlib |  |
 | `Subspace.orderIsoFiniteCodimDim` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 1032 | `thm:finite-codimension-duality` | Mathlib |  |
-| `Subspace.orderIsoFiniteDimensional` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 1046 | `thm:finite-codimension-duality` | Mathlib |  |
+| `Subspace.orderIsoFiniteDimensional` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 1046 | `thm:finite-codimension-duality`, `thm:projective-duality` | Mathlib |  |
 | `Subspace.quotAnnihilatorEquiv` | Mathlib | def | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 509 | `thm:duality-subspaces-quotients` | Mathlib |  |
 | `Subspace.quotDualCoannihilatorToDual_bijective` | Mathlib | theorem | `Mathlib/LinearAlgebra/Dual/Lemmas.lean`, line 989 | `thm:finite-codimension-duality` | Mathlib |  |
 | `Subtype.dense_iff` | Mathlib | theorem | `Mathlib/Topology/Constructions.lean`, line 509 | `prop:subspace-closure` | Mathlib |  |
@@ -24081,7 +24083,8 @@ group.
 | `LinearIsometryEquiv.lpCongrLeft` | Tau Ceti | def | `TauCeti/Analysis/Normed/Lp/Reindex.lean`, line 540 | `prop:lp-sum-rearrangement` | Tau Ceti |  |
 | `LinearMap.BilinForm.IsAlt.baseChange` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/BaseChange.lean`, line 251 | `prop:rules-for-tensor-products-of-forms` | Tau Ceti |  |
 | `LinearMap.BilinForm.IsAlt.card_symplecticFamily` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis/Card.lean`, line 273 | `thm:orders-of-symplectic-groups` | Tau Ceti |  |
-| `LinearMap.BilinForm.IsAlt.even_finrank` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean`, line 365 | `thm:alternating-bilinear-forms` | Tau Ceti |  |
+| `LinearMap.BilinForm.IsAlt.even_finrank` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean`, line 365 | `thm:alternating-bilinear-forms`, `thm:null-polarities` | Tau Ceti |  |
+| `LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_J` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean`, line 357 | `thm:null-polarities` | Tau Ceti |  |
 | `LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_fromBlocks` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/ElementaryDivisors.lean`, line 276 | `thm:alternating-bilinear-forms` | Tau Ceti |  |
 | `LinearMap.BilinForm.IsAlt.finrank_ker_mod_two` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean`, line 373 | `thm:alternating-bilinear-forms` | Tau Ceti |  |
 | `LinearMap.BilinForm.IsAlt.tmul_isSymm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/BilinearForm/TensorProduct.lean`, line 90 | `prop:rules-for-tensor-products-of-forms` | Tau Ceti |  |
@@ -25194,6 +25197,19 @@ group.
 | `ODE.nonautonomousSolution_eq_integral` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 323 | `thm:evolution-family` | Tau Ceti |  |
 | `ODE.nonautonomousSolution_self` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 295 | `thm:evolution-family`, `thm:integral-curves-of-time-dependent-fields` | Tau Ceti |  |
 | `ODE.nonautonomousSolution_trans` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Nonautonomous.lean`, line 355 | `thm:evolution-family` | Tau Ceti |  |
+| `OnePoint.crossRatio` | Tau Ceti | def | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 91 | `def:cross-ratio` | Tau Ceti |  |
+| `OnePoint.crossRatio_bijective` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 168 | `prop:cross-ratio-formulas` | Tau Ceti |  |
+| `OnePoint.crossRatio_coe` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 263 | `prop:cross-ratio-formulas` | Tau Ceti |  |
+| `OnePoint.crossRatio_coe_coe_coe_infty` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 276 | `prop:cross-ratio-formulas` | Tau Ceti |  |
+| `OnePoint.crossRatio_coe_coe_infty_coe` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 287 | `prop:cross-ratio-formulas` | Tau Ceti |  |
+| `OnePoint.crossRatio_eq_crossRatio_iff` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 426 | `thm:cross-ratio-invariance` | Tau Ceti |  |
+| `OnePoint.crossRatio_smul` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 133 | `thm:cross-ratio-invariance` | Tau Ceti |  |
+| `OnePoint.crossRatio_swap_first_fourth` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 385 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `OnePoint.crossRatio_swap_first_second` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 355 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `OnePoint.crossRatio_swap_first_third` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 395 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `OnePoint.crossRatio_swap_second_fourth` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 408 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `OnePoint.crossRatio_swap_second_third` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 372 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `OnePoint.crossRatio_swap_third_fourth` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean`, line 363 | `prop:cross-ratio-permutations` | Tau Ceti |  |
 | `OnePoint.dotProduct_sphereCoords_self` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean`, line 116 | `thm:bloch-ball` | Tau Ceti |  |
 | `OnePoint.existsUnique_pgl_smul_zero_one_infty_eq` | Tau Ceti | theorem | `TauCeti/Topology/Compactification/OnePoint/MultipleTransitivity.lean`, line 115 | `ex:small-projective-spaces`, `thm:projective-linear-group-on-frames` | Tau Ceti |  |
 | `OnePoint.instIsMultiplyPretransitivePGL` | Tau Ceti | instance | `TauCeti/Topology/Compactification/OnePoint/MultipleTransitivity.lean`, line 151 | `thm:projective-linear-group-on-frames` | Tau Ceti |  |
@@ -25391,6 +25407,12 @@ group.
 | `Projectivization.affineChart_target` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 179 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.affineOpen` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 75 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.contMDiffAt_of_eventually_eq_mk` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Instances/Projectivization.lean`, line 193 | `prop:smooth-maps-sphere` | Tau Ceti |  |
+| `Projectivization.crossRatio` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean`, line 78 | `def:cross-ratio` | Tau Ceti |  |
+| `Projectivization.crossRatio_eq_crossRatio_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean`, line 229 | `thm:cross-ratio-invariance` | Tau Ceti |  |
+| `Projectivization.crossRatio_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean`, line 112 | `prop:cross-ratio-formulas` | Tau Ceti |  |
+| `Projectivization.crossRatio_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean`, line 128 | `thm:cross-ratio-invariance` | Tau Ceti |  |
+| `Projectivization.crossRatio_zero_infty_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean`, line 174 | `prop:cross-ratio-formulas` | Tau Ceti |  |
+| `Projectivization.desargues` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Desargues.lean`, line 164 | `thm:desargues` | Tau Ceti |  |
 | `Projectivization.exists_norm_eq_one_mk_eq` | Tau Ceti | theorem | `TauCeti/Topology/Algebra/Projectivization.lean`, line 328 | `prop:projective-space-smooth-structure` | Tau Ceti |  |
 | `Projectivization.finrank_submodule_sup_submodule` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Collinear.lean`, line 72 | `thm:veblen-young-axiom` | Tau Ceti |  |
 | `Projectivization.iUnion_affineOpen` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 96 | `prop:affine-charts` | Tau Ceti |  |
@@ -25414,7 +25436,7 @@ group.
 | `Projectivization.mk_mem_affineOpen_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/AffineChart.lean`, line 86 | `thm:projective-completion-of-an-affine-space` | Tau Ceti |  |
 | `Projectivization.preimage_veronese_complexProjectiveZeroLocus_veroneseLinearForm` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Veronese.lean`, line 516 | `cor:hypersurface-sections-as-hyperplane-sections` | Tau Ceti |  |
 | `Projectivization.preservesLines_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Collineation.lean`, line 45 | `thm:projective-subspaces-and-linear-subspaces` | Tau Ceti |  |
-| `Projectivization.range_veronese` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Veronese.lean`, line 475 | `thm:veronese-embedding` | Tau Ceti |  |
+| `Projectivization.range_veronese` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Veronese.lean`, line 475 | `thm:parametrisation-of-a-conic`, `thm:veronese-embedding` | Tau Ceti |  |
 | `Projectivization.rayTransitionProbability_eq_one_iff` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projectivization.lean`, line 119 | `prop:same-pure-state` | Tau Ceti |  |
 | `Projectivization.rayTransitionProbability_le_one` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projectivization.lean`, line 95 | `prop:same-pure-state` | Tau Ceti |  |
 | `Projectivization.rayTransitionProbability_mk` | Tau Ceti | theorem | `TauCeti/Analysis/InnerProductSpace/Projectivization.lean`, line 73 | `prop:same-pure-state` | Tau Ceti |  |
@@ -25423,7 +25445,7 @@ group.
 | `Projectivization.stabilizer_eq_center` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/MultipleTransitivity.lean`, line 85 | `thm:projective-linear-group-on-frames` | Tau Ceti |  |
 | `Projectivization.submodule_map` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Basic.lean`, line 319 | `prop:projective-maps` | Tau Ceti |  |
 | `Projectivization.veronese` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/Veronese.lean`, line 379 | `def:veronese-map` | Tau Ceti |  |
-| `Projectivization.veronese_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Veronese.lean`, line 395 | `thm:veronese-embedding` | Tau Ceti |  |
+| `Projectivization.veronese_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Veronese.lean`, line 395 | `thm:parametrisation-of-a-conic`, `thm:veronese-embedding` | Tau Ceti |  |
 | `ProperCone.leftIdeal` | Tau Ceti | def | `TauCeti/Analysis/CStarAlgebra/Hereditary/Basic.lean`, line 366 | `thm:hereditary-left-ideals` | Tau Ceti |  |
 | `QuadraticAlgebra.discr_eq_iff_isFundamentalDiscr` | Tau Ceti | theorem | `TauCeti/NumberTheory/QuadraticOrder/Field.lean`, line 67 | `thm:quadratic-fields` | Tau Ceti |  |
 | `QuadraticForm.IsometryEquiv.tmulProd` | Tau Ceti | def | `TauCeti/LinearAlgebra/QuadraticForm/TensorProduct.lean`, line 142 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
@@ -25431,15 +25453,20 @@ group.
 | `QuadraticForm.eq_freeBaseChange_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/FreeBaseChange.lean`, line 104 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
 | `QuadraticForm.equivalent_iff_finrank_eq_and_sigPos_eq_and_sigNeg_eq` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Real.lean`, line 277 | `thm:classification-of-quadratic-forms` | Tau Ceti |  |
 | `QuadraticForm.equivalent_iff_finrank_eq_of_isSepClosed` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/SepClosed.lean`, line 125 | `thm:classification-of-quadratic-forms` | Tau Ceti |  |
+| `QuadraticForm.finrank_eq_wittIndex_of_maximal` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Witt/TotallyIsotropic.lean`, line 190 | `thm:linear-subspaces-of-quadrics` | Tau Ceti |  |
 | `QuadraticForm.freeBaseChange` | Tau Ceti | def | `TauCeti/LinearAlgebra/QuadraticForm/FreeBaseChange.lean`, line 78 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
 | `QuadraticForm.freeBaseChange_comp` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/FreeBaseChange.lean`, line 178 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
 | `QuadraticForm.freeBaseChange_tmul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/FreeBaseChange.lean`, line 84 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
+| `QuadraticForm.not_anisotropic_of_isAlgClosed` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Complex.lean`, line 79 | `prop:quadrics-and-lines` | Tau Ceti |  |
 | `QuadraticForm.polarBilin_freeBaseChange` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/FreeBaseChange.lean`, line 163 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
 | `QuadraticForm.sigNeg_eq_one_of_discrim_pos` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean`, line 48 | `ex:quadratic-forms` | Tau Ceti |  |
 | `QuadraticForm.sigNeg_eq_two_of_discrim_neg` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean`, line 68 | `ex:quadratic-forms` | Tau Ceti |  |
 | `QuadraticForm.sigNeg_eq_zero_of_discrim_nonpos` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Binary/Signature.lean`, line 41 | `ex:quadratic-forms` | Tau Ceti |  |
 | `QuadraticForm.smul_tmul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/TensorProduct.lean`, line 62 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
 | `QuadraticForm.tmul_weightedSumSquares_equivalent` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/TensorProduct.lean`, line 226 | `ex:tensor-products-of-forms` | Tau Ceti |  |
+| `QuadraticMap.IsTotallyIsotropic.formClass_eq_nsmul_hyperbolicClass` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Witt/TotallyIsotropic.lean`, line 238 | `thm:rulings-of-a-quadric-surface` | Tau Ceti |  |
+| `QuadraticMap.IsTotallyIsotropic.le_orthogonal_polarBilin` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/TotallyIsotropic.lean`, line 246 | `thm:linear-subspaces-of-quadrics` | Tau Ceti |  |
+| `QuadraticMap.IsTotallyIsotropic.two_mul_finrank_le_finrank` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/TotallyIsotropic.lean`, line 302 | `thm:linear-subspaces-of-quadrics` | Tau Ceti |  |
 | `QuadraticMap.Isometry.baseChange` | Tau Ceti | def | `TauCeti/LinearAlgebra/QuadraticForm/BaseChange.lean`, line 86 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
 | `QuadraticMap.IsometryEquiv.freeBaseChange` | Tau Ceti | def | `TauCeti/LinearAlgebra/QuadraticForm/FreeBaseChange.lean`, line 275 | `thm:tensor-product-of-bilinear-and-quadratic-maps` | Tau Ceti |  |
 | `QuadraticMap.IsometryEquiv.orthogonalGroupCongr` | Tau Ceti | def | `TauCeti/LinearAlgebra/QuadraticForm/OrthogonalGroup/Basic.lean`, line 244 | `prop:isometry-groups-of-standard-forms` | Tau Ceti |  |
@@ -27139,10 +27166,13 @@ group.
 | `TauCeti.Hyperboloid.lorentzForm_self_pos` | Tau Ceti | theorem | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 151 | `prop:hyperboloid-model` | Tau Ceti |  |
 | `TauCeti.Hyperboloid.mem_tangent` | Tau Ceti | theorem | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 88 | `prop:hyperboloid-model` | Tau Ceti |  |
 | `TauCeti.Hyperboloid.tangent` | Tau Ceti | def | `TauCeti/Geometry/Hyperbolic/Hyperboloid/Tangent.lean`, line 80 | `prop:hyperboloid-model` | Tau Ceti |  |
-| `TauCeti.Hyperplane` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 61 | `def:incidence-variety`, `prop:orthogonality-and-vector-product` | Tau Ceti |  |
-| `TauCeti.Hyperplane.finrank_submodule_add_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 146 | `prop:orthogonality-and-vector-product` | Tau Ceti |  |
-| `TauCeti.Hyperplane.mem_submodule_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 114 | `def:incidence-variety`, `prop:orthogonality-and-vector-product` | Tau Ceti |  |
-| `TauCeti.Hyperplane.submodule_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 120 | `def:incidence-variety`, `prop:orthogonality-and-vector-product` | Tau Ceti |  |
+| `TauCeti.Hyperplane` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 61 | `def:dual-projective-space`, `def:incidence-variety`, `prop:orthogonality-and-vector-product` | Tau Ceti |  |
+| `TauCeti.Hyperplane.finrank_submodule_add_one` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 146 | `prop:orthogonality-and-vector-product`, `thm:projective-duality` | Tau Ceti |  |
+| `TauCeti.Hyperplane.mem_submodule_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 114 | `def:dual-projective-space`, `def:incidence-variety`, `prop:orthogonality-and-vector-product` | Tau Ceti |  |
+| `TauCeti.Hyperplane.mem_submodule_smul` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 187 | `prop:dual-projective-maps` | Tau Ceti |  |
+| `TauCeti.Hyperplane.smul_mk` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 170 | `prop:dual-projective-maps` | Tau Ceti |  |
+| `TauCeti.Hyperplane.submodule` | Tau Ceti | def | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 109 | `def:dual-projective-space` | Tau Ceti |  |
+| `TauCeti.Hyperplane.submodule_injective` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean`, line 120 | `def:incidence-variety`, `prop:orthogonality-and-vector-product`, `thm:projective-duality` | Tau Ceti |  |
 | `TauCeti.IdempotentMonoid.kZeroEquiv` | Tau Ceti | def | `TauCeti/Algebra/Category/ModuleCat/FiniteProjective/KZero/Idempotent.lean`, line 191 | `def:k0-of-a-ring` | Tau Ceti |  |
 | `TauCeti.IntegralLattice` | Tau Ceti | structure | `TauCeti/LinearAlgebra/IntegralLattice/Basic.lean`, line 58 | `def:dual-lattice` | Tau Ceti |  |
 | `TauCeti.IntegralLattice.DiscriminantGroup` | Tau Ceti | abbrev | `TauCeti/LinearAlgebra/IntegralLattice/Discriminant/Group.lean`, line 108 | `def:dual-lattice` | Tau Ceti |  |
@@ -29498,6 +29528,7 @@ group.
 | `TauCeti.analyticOnNhd_iff_continuousOn_and_differentiableAt_update` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean`, line 334 | `thm:osgood-lemma` | Tau Ceti |  |
 | `TauCeti.analyticOnNhd_iff_differentiableOn_of_finiteDimensional` | Tau Ceti | theorem | `TauCeti/Analysis/Complex/CauchyIntegralPolydisc.lean`, line 434 | `thm:osgood-lemma` | Tau Ceti |  |
 | `TauCeti.analyticSet_graph_iff_measurable` | Tau Ceti | theorem | `TauCeti/MeasureTheory/Constructions/Polish/Graph.lean`, line 189 | `thm:borel-graph` | Tau Ceti |  |
+| `TauCeti.anisotropic_binary_iff` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/QuadraticForm/Binary.lean`, line 337 | `prop:quadrics-and-lines` | Tau Ceti |  |
 | `TauCeti.antitone_dyadicCeilTime` | Tau Ceti | theorem | `TauCeti/Probability/Process/StoppingApproximation.lean`, line 133 | `lem:dyadic-approximation-of-stopping-times` | Tau Ceti |  |
 | `TauCeti.apply_add_eq_zero_of_le_div_sub_rpow_mul_rpow` | Tau Ceti | theorem | `TauCeti/Analysis/SpecificLimits/Stampacchia.lean`, line 99 | `lem:stampacchia-iteration` | Tau Ceti |  |
 | `TauCeti.apply_countHilbertBasis_eq_rightRegular` | Tau Ceti | theorem | `TauCeti/Analysis/VonNeumannAlgebra/Group/Basic.lean`, line 412 | `prop:canonical-trace-of-a-group-von-neumann-algebra` | Tau Ceti |  |
@@ -29800,6 +29831,14 @@ group.
 | `TauCeti.crossProductMatrix_apply` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 144 | `ex:cross-product` | Tau Ceti |  |
 | `TauCeti.crossProductMatrix_cross` | Tau Ceti | theorem | `TauCeti/LinearAlgebra/Matrix/CrossProduct.lean`, line 175 | `ex:cross-product` | Tau Ceti |  |
 | `TauCeti.crossProductMatrix_mem_so` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Orthogonal/CrossProduct.lean`, line 127 | `ex:cross-product` | Tau Ceti |  |
+| `TauCeti.crossRatio_def` | Tau Ceti | theorem | `TauCeti/Algebra/Field/CrossRatio.lean`, line 59 | `prop:cross-ratio-formulas` | Tau Ceti |  |
+| `TauCeti.crossRatio_reverse` | Tau Ceti | theorem | `TauCeti/Algebra/Field/CrossRatio.lean`, line 78 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `TauCeti.crossRatio_swap_first_second` | Tau Ceti | theorem | `TauCeti/Algebra/Field/CrossRatio.lean`, line 190 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `TauCeti.crossRatio_swap_first_third` | Tau Ceti | theorem | `TauCeti/Algebra/Field/CrossRatio.lean`, line 215 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `TauCeti.crossRatio_swap_pairs` | Tau Ceti | theorem | `TauCeti/Algebra/Field/CrossRatio.lean`, line 71 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `TauCeti.crossRatio_swap_second_third` | Tau Ceti | theorem | `TauCeti/Algebra/Field/CrossRatio.lean`, line 201 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `TauCeti.crossRatio_swap_third_fourth` | Tau Ceti | theorem | `TauCeti/Algebra/Field/CrossRatio.lean`, line 195 | `prop:cross-ratio-permutations` | Tau Ceti |  |
+| `TauCeti.crossRatio_swap_within_pairs` | Tau Ceti | theorem | `TauCeti/Algebra/Field/CrossRatio.lean`, line 65 | `prop:cross-ratio-permutations` | Tau Ceti |  |
 | `TauCeti.cuntzLE_iff_exists_star_mul_self_eq_and_mul_star_self_le` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Cuntz/Projection.lean`, line 91 | `prop:cuntz-subequivalence` | Tau Ceti |  |
 | `TauCeti.cuntzLE_iff_exists_tendsto` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean`, line 78 | `def:cuntz-subequivalence` | Tau Ceti |  |
 | `TauCeti.cuntzLE_star_mul_mul` | Tau Ceti | theorem | `TauCeti/Analysis/CStarAlgebra/Cuntz/Subequivalence.lean`, line 110 | `prop:cuntz-subequivalence` | Tau Ceti |  |

@@ -302,6 +302,8 @@ p^\kappa$ are called \emph{conjugate}. A \emph{null polarity} is a correlation f
 \earliest{\cite[Sections~4 and~6, pp.~251--254]{Brauer1936} (for bijections of points and hyperplanes that preserve incidence, where
   semilinear maps occur)}
 \origin{\cite[Section~5.5, p.~110]{GruenbergWeir1977}; \cite[Theorem~7.1, pp.~53--54]{Taylor1992} (over skew fields, for $n\geq2$)}
+\otherhypotheses{\cite[Section~14, pp.~834--836, and Appendix, pp.~837--843]{BirkhoffNeumann1936} (over skew fields and for $n\geq3$, for
+  polarities without absolute points, where Hermitian forms occur)}
 Let $n\geq1$. For a nondegenerate bilinear form $B$ on $V$ let $\kappa_B=\mathbb{P}(f)$, where $f(v)$ is the linear form $x\mapsto B(x,v)$.
 \begin{enumerate}
 \item The map $\kappa_B$ is a correlation, and $[v]^{\kappa_B}=\{[x]\in\mathbb{P}(V):B(x,v)=0\}$. Every correlation is equal to $\kappa_B$
@@ -513,14 +515,21 @@ plane, and which preserves incidence, is a null system \cite[Section~108, pp.~32
 
 Brauer proved this for projective spaces of arbitrary dimension over every field \cite[Section~5, p.~252]{Brauer1936}. He allowed
 correlations that are given by a linear map together with an automorphism of the field, and he showed that the ones of period $2$ belong to
-symmetric, to alternating, and to Hermitian forms \cite[Section~6, pp.~253--254]{Brauer1936}. Taylor proves the corresponding theorem over
-skew fields, and attributes it to Birkhoff and von Neumann, in a paper of 1936 \cite[Theorem~7.1, pp.~53--54]{Taylor1992}. The connection
-of polarities with bilinear forms is also in the book of Gruenberg and Weir \cite[Section~5.5, p.~110]{GruenbergWeir1977}.
+symmetric, to alternating, and to Hermitian forms \cite[Section~6, pp.~253--254]{Brauer1936}. In a paper of the same year Birkhoff and von
+Neumann considered the bijections of period $2$ that reverse the inclusions of the subspaces and for which no point lies in its polar. In a
+space of dimension at least $3$ over a skew field they obtained them from the Hermitian forms $h$ with $h(x,x)\neq0$ for every vector
+$x\neq0$ \cite[Section~14, pp.~834--836, and Appendix, pp.~837--843]{BirkhoffNeumann1936}. Taylor proves a theorem for all polarities over
+skew fields, and attributes it to them \cite[Theorem~7.1, pp.~53--54]{Taylor1992}. The connection of polarities with bilinear forms is also
+in the book of Gruenberg and Weir \cite[Section~5.5, p.~110]{GruenbergWeir1977}.
 
 % formalisation-note
 
 Mathlib contains the bijection $U\mapsto U^0$ from the subspaces of a finite-dimensional vector space to the subspaces of its dual space,
 in the file \nolinkurl{Mathlib/LinearAlgebra/Dual/Lemmas.lean} (by Johan Commelin, Fabian Glöckle, and Kyle Miller). The library Tau Ceti
 has hyperplanes of $K^n$ as points of a projective space, with the action of the invertible matrices, in the file
-\nolinkurl{TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean} (by the Tau Ceti contributors). Pencils of hyperplanes, the principle of
-duality, correlations, polarities, self-polar simplices, and null polarities of projective spaces were not found in Mathlib or in Tau Ceti.
+\nolinkurl{TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean} (by the Tau Ceti contributors). Two files contain statements on the
+forms behind the polarities. Mathlib has the orthogonal bases of symmetric forms in the file \nolinkurl{Basic.lean} of its folder
+\nolinkurl{Mathlib/LinearAlgebra/QuadraticForm} (by Anne Baanen, Kexing Ying, and Eric Wieser). Tau Ceti has the symplectic bases of
+alternating forms in the file \nolinkurl{SymplecticBasis.lean} of its folder \nolinkurl{TauCeti/LinearAlgebra/BilinearForm}. Pencils of
+hyperplanes, the principle of duality, correlations, polarities, self-polar simplices, and null polarities of projective spaces were not
+found in Mathlib or in Tau Ceti.

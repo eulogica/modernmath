@@ -14764,6 +14764,14 @@
    "start": 364,
    "kind": "theorem"
   },
+  "LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_J": {
+   "file": "TauCeti/LinearAlgebra/BilinearForm/SymplecticBasis.lean",
+   "module": "TauCeti.LinearAlgebra.BilinearForm.SymplecticBasis",
+   "line": 357,
+   "end": 362,
+   "start": 355,
+   "kind": "theorem"
+  },
   "LinearMap.BilinForm.IsAlt.exists_basis_toMatrix_eq_fromBlocks": {
    "file": "TauCeti/LinearAlgebra/BilinearForm/ElementaryDivisors.lean",
    "module": "TauCeti.LinearAlgebra.BilinearForm.ElementaryDivisors",
@@ -23666,6 +23674,110 @@
    "start": 352,
    "kind": "theorem"
   },
+  "OnePoint.crossRatio": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 91,
+   "end": 94,
+   "start": 86,
+   "kind": "def"
+  },
+  "OnePoint.crossRatio_bijective": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 168,
+   "end": 173,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_coe": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 263,
+   "end": 273,
+   "start": 262,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_coe_coe_coe_infty": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 276,
+   "end": 284,
+   "start": 275,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_coe_coe_infty_coe": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 287,
+   "end": 296,
+   "start": 286,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_eq_crossRatio_iff": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 426,
+   "end": 442,
+   "start": 423,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_smul": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 133,
+   "end": 141,
+   "start": 131,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_swap_first_fourth": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 385,
+   "end": 392,
+   "start": 384,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_swap_first_second": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 355,
+   "end": 360,
+   "start": 354,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_swap_first_third": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 395,
+   "end": 405,
+   "start": 394,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_swap_second_fourth": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 408,
+   "end": 413,
+   "start": 407,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_swap_second_third": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 372,
+   "end": 382,
+   "start": 371,
+   "kind": "theorem"
+  },
+  "OnePoint.crossRatio_swap_third_fourth": {
+   "file": "TauCeti/Topology/Compactification/OnePoint/CrossRatio/Basic.lean",
+   "module": "TauCeti.Topology.Compactification.OnePoint.CrossRatio.Basic",
+   "line": 363,
+   "end": 369,
+   "start": 362,
+   "kind": "theorem"
+  },
   "OnePoint.dotProduct_sphereCoords_self": {
    "file": "TauCeti/Geometry/Manifold/Instances/OnePoint/RoundSphere.lean",
    "module": "TauCeti.Geometry.Manifold.Instances.OnePoint.RoundSphere",
@@ -25242,6 +25354,54 @@
    "start": 188,
    "kind": "theorem"
   },
+  "Projectivization.crossRatio": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.CrossRatio",
+   "line": 78,
+   "end": 82,
+   "start": 71,
+   "kind": "def"
+  },
+  "Projectivization.crossRatio_eq_crossRatio_iff": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.CrossRatio",
+   "line": 229,
+   "end": 253,
+   "start": 226,
+   "kind": "theorem"
+  },
+  "Projectivization.crossRatio_mk": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.CrossRatio",
+   "line": 112,
+   "end": 123,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "Projectivization.crossRatio_smul": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.CrossRatio",
+   "line": 128,
+   "end": 133,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "Projectivization.crossRatio_zero_infty_one": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/CrossRatio.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.CrossRatio",
+   "line": 174,
+   "end": 180,
+   "start": 171,
+   "kind": "theorem"
+  },
+  "Projectivization.desargues": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Desargues.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Desargues",
+   "line": 164,
+   "end": 189,
+   "start": 159,
+   "kind": "theorem"
+  },
   "Projectivization.exists_norm_eq_one_mk_eq": {
    "file": "TauCeti/Topology/Algebra/Projectivization.lean",
    "module": "TauCeti.Topology.Algebra.Projectivization",
@@ -25562,6 +25722,14 @@
    "start": 123,
    "kind": "theorem"
   },
+  "QuadraticForm.finrank_eq_wittIndex_of_maximal": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Witt/TotallyIsotropic.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic",
+   "line": 190,
+   "end": 193,
+   "start": 188,
+   "kind": "theorem"
+  },
   "QuadraticForm.freeBaseChange": {
    "file": "TauCeti/LinearAlgebra/QuadraticForm/FreeBaseChange.lean",
    "module": "TauCeti.LinearAlgebra.QuadraticForm.FreeBaseChange",
@@ -25584,6 +25752,14 @@
    "line": 84,
    "end": 88,
    "start": 82,
+   "kind": "theorem"
+  },
+  "QuadraticForm.not_anisotropic_of_isAlgClosed": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Complex.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Complex",
+   "line": 79,
+   "end": 101,
+   "start": 77,
    "kind": "theorem"
   },
   "QuadraticForm.polarBilin_freeBaseChange": {
@@ -25632,6 +25808,30 @@
    "line": 226,
    "end": 236,
    "start": 224,
+   "kind": "theorem"
+  },
+  "QuadraticMap.IsTotallyIsotropic.formClass_eq_nsmul_hyperbolicClass": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Witt/TotallyIsotropic.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Witt.TotallyIsotropic",
+   "line": 238,
+   "end": 247,
+   "start": 236,
+   "kind": "theorem"
+  },
+  "QuadraticMap.IsTotallyIsotropic.le_orthogonal_polarBilin": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/TotallyIsotropic.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic",
+   "line": 246,
+   "end": 249,
+   "start": 245,
+   "kind": "theorem"
+  },
+  "QuadraticMap.IsTotallyIsotropic.two_mul_finrank_le_finrank": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/TotallyIsotropic.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.TotallyIsotropic",
+   "line": 302,
+   "end": 307,
+   "start": 300,
    "kind": "theorem"
   },
   "QuadraticMap.Isometry.baseChange": {
@@ -39258,6 +39458,30 @@
    "end": 117,
    "start": 112,
    "kind": "theorem"
+  },
+  "TauCeti.Hyperplane.mem_submodule_smul": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Hyperplane",
+   "line": 187,
+   "end": 190,
+   "start": 184,
+   "kind": "theorem"
+  },
+  "TauCeti.Hyperplane.smul_mk": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Hyperplane",
+   "line": 170,
+   "end": 174,
+   "start": 169,
+   "kind": "theorem"
+  },
+  "TauCeti.Hyperplane.submodule": {
+   "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
+   "module": "TauCeti.LinearAlgebra.Projectivization.Hyperplane",
+   "line": 109,
+   "end": 110,
+   "start": 107,
+   "kind": "def"
   },
   "TauCeti.Hyperplane.submodule_injective": {
    "file": "TauCeti/LinearAlgebra/Projectivization/Hyperplane.lean",
@@ -58116,6 +58340,14 @@
    "start": 187,
    "kind": "theorem"
   },
+  "TauCeti.anisotropic_binary_iff": {
+   "file": "TauCeti/LinearAlgebra/QuadraticForm/Binary.lean",
+   "module": "TauCeti.LinearAlgebra.QuadraticForm.Binary",
+   "line": 337,
+   "end": 356,
+   "start": 334,
+   "kind": "theorem"
+  },
   "TauCeti.antitone_dyadicCeilTime": {
    "file": "TauCeti/Probability/Process/StoppingApproximation.lean",
    "module": "TauCeti.Probability.Process.StoppingApproximation",
@@ -60530,6 +60762,70 @@
    "line": 127,
    "end": 128,
    "start": 126,
+   "kind": "theorem"
+  },
+  "TauCeti.crossRatio_def": {
+   "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+   "module": "TauCeti.Algebra.Field.CrossRatio",
+   "line": 59,
+   "end": 61,
+   "start": 58,
+   "kind": "theorem"
+  },
+  "TauCeti.crossRatio_reverse": {
+   "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+   "module": "TauCeti.Algebra.Field.CrossRatio",
+   "line": 78,
+   "end": 80,
+   "start": 77,
+   "kind": "theorem"
+  },
+  "TauCeti.crossRatio_swap_first_second": {
+   "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+   "module": "TauCeti.Algebra.Field.CrossRatio",
+   "line": 190,
+   "end": 192,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "TauCeti.crossRatio_swap_first_third": {
+   "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+   "module": "TauCeti.Algebra.Field.CrossRatio",
+   "line": 215,
+   "end": 226,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "TauCeti.crossRatio_swap_pairs": {
+   "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+   "module": "TauCeti.Algebra.Field.CrossRatio",
+   "line": 71,
+   "end": 75,
+   "start": 69,
+   "kind": "theorem"
+  },
+  "TauCeti.crossRatio_swap_second_third": {
+   "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+   "module": "TauCeti.Algebra.Field.CrossRatio",
+   "line": 201,
+   "end": 205,
+   "start": 199,
+   "kind": "theorem"
+  },
+  "TauCeti.crossRatio_swap_third_fourth": {
+   "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+   "module": "TauCeti.Algebra.Field.CrossRatio",
+   "line": 195,
+   "end": 197,
+   "start": 194,
+   "kind": "theorem"
+  },
+  "TauCeti.crossRatio_swap_within_pairs": {
+   "file": "TauCeti/Algebra/Field/CrossRatio.lean",
+   "module": "TauCeti.Algebra.Field.CrossRatio",
+   "line": 65,
+   "end": 67,
+   "start": 63,
    "kind": "theorem"
   },
   "TauCeti.cuntzLE_iff_exists_star_mul_self_eq_and_mul_star_self_le": {
