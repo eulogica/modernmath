@@ -314,8 +314,8 @@ $G$ that contain $N$ we have:
 
 :::{prf:proof}
 Images and preimages of subgroups are subgroups, and $\pi^{-1}(U)$ contains the kernel $N$ of $\pi$, by
-{prf:ref}`prop-homomorphism-properties`(3). Since $\pi$ is surjective, $\pi(\pi^{-1}(U))=U$ by
-{prf:ref}`prop-images-and-preimages`(3). Let $N\leq H\leq G$. Clearly $H\subseteq\pi^{-1}(\pi(H))$. If $\pi(g)=\pi(h)$ with $h\in H$, then
+{prf:ref}`prop-homomorphism-properties`(3). By {prf:ref}`prop-images-and-preimages`(3),
+$\pi(\pi^{-1}(U))=U$, because $\pi$ is surjective. Let $N\leq H\leq G$. Clearly $H\subseteq\pi^{-1}(\pi(H))$. If $\pi(g)=\pi(h)$ with $h\in H$, then
 $h^{-1}g\in N\subseteq H$, and so $g\in H$. Hence $\pi^{-1}(\pi(H))=H$, and the two maps are inverse to each other.
 
 (1) Images and preimages preserve inclusions. Let $H\subseteq K$. For $k,k'\in K$ we have $k^{-1}k'\in H$ if and only if
@@ -342,7 +342,8 @@ For example, the subgroups of $\mathbb{Z}$ that contain $6\mathbb{Z}$ are $\math
 $(g,h)\mapsto h$ and $(g,h)\mapsto g$ are surjective homomorphisms with the kernels $G\times\{1\}$ and $\{1\}\times H$. So the claims follow from
 {prf:ref}`prop-normal-subgroups`(4) and {prf:ref}`thm-homomorphism-theorem-groups`.
 
-(2) The element $mnm^{-1}n^{-1}$ is equal to $(mnm^{-1})n^{-1}\in N$ and to $m(nm^{-1}n^{-1})\in M$. So it is $1$, that is, $mn=nm$. Hence
+(2) The element $mnm^{-1}n^{-1}$ lies in $N$, because it is the product of $mnm^{-1}$ and $n^{-1}$. It also lies in $M$, because it is
+the product of $m$ and $nm^{-1}n^{-1}$. So it is $1$, that is, $mn=nm$. Hence
 $(mn)(m'n')=(mm')(nn')$ for $m,m'\in M$ and $n,n'\in N$, and the map is a homomorphism. Its image is $MN$, which is a subgroup by
 {prf:ref}`prop-normal-subgroups`(3). If $mn=1$, then $m=n^{-1}\in M\cap N$, and so $m=n=1$. So the map is injective by
 {prf:ref}`prop-homomorphism-properties`(4).
@@ -377,8 +378,8 @@ $\sigma\mapsto a^{(1-\operatorname{sgn}\sigma)/2}$ with an element $a\in A$ such
    only one. Together with $\{1\}$ and $S_3$ there are six subgroups.
 1. The subgroup $A_3$ has index $2$, so it is normal. It is the kernel of the sign, and so $S_3/A_3\cong\{1,-1\}$. The subgroup
    $\{1,(1\,2)\}$ is not normal, because $(1\,3)(1\,2)(1\,3)^{-1}=(2\,3)$. In the same way the other two subgroups of order $2$ are not normal.
-1. Let $H=\{1,(1\,2)\}$ and $K=\{1,(1\,3)\}$. Then $HK=\{1,(1\,2),(1\,3),(1\,3\,2)\}$ has $4=2\cdot2$ elements, in agreement with
-   {prf:ref}`thm-isomorphism-theorems-groups`(3). It is not a subgroup, because $4$ does not divide $6$. And $KH$ is different from $HK$,
+1. Let $H=\{1,(1\,2)\}$ and $K=\{1,(1\,3)\}$. The elements of $HK$ are $1$, $(1\,2)$, $(1\,3)$, and $(1\,3\,2)$. Their number is $4=2\cdot2$, in agreement with
+   {prf:ref}`thm-isomorphism-theorems-groups`(3). The set $HK$ is not a subgroup, because $4$ does not divide $6$. And $KH$ is different from $HK$,
    since it contains $(1\,3)(1\,2)=(1\,2\,3)$.
 :::
 
