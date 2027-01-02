@@ -1,5 +1,5 @@
 ---
-description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: its sub-areas and subjects, and the theory of Bézier curves and B-spline curves with proofs."
+description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: its sub-areas and subjects, Bézier and B-spline curves, quadrature, and numerical methods for differential equations."
 ---
 
 (sec-about-numerical-analysis)=
@@ -19,7 +19,7 @@ in it. Permanent tags assigned in this area begin with ZE.
   methods, and Markov chains.
 * [65Dxx Numerical approximation and computational geometry (primarily algorithms)](https://modernmath.com/msc/65Dxx/):
   interpolation, splines, smoothing, Bézier curves and B-spline curves in computer-aided
-  design, special functions, and numerical differentiation and integration.
+  design, special functions, numerical differentiation, and quadrature formulas.
 * [65Exx Numerical methods in complex analysis (potential theory, etc.)](https://modernmath.com/msc/65Exx/):
   numerical methods in complex analysis, potential theory, and conformal mapping.
 * [65Fxx Numerical linear algebra](https://modernmath.com/msc/65Fxx/): direct and
@@ -37,8 +37,8 @@ in it. Permanent tags assigned in this area begin with ZE.
   numerical methods for mathematical programming, optimization, and variational
   inequalities.
 * [65Lxx Numerical methods for ordinary differential equations](https://modernmath.com/msc/65Lxx/):
-  initial and boundary value problems, stiff equations, multistep and Runge–Kutta
-  methods, finite elements, stability, and error bounds.
+  one-step methods, Runge–Kutta methods, multistep methods, stability, stiff equations,
+  boundary value problems, finite elements, and error bounds.
 * [65Mxx Numerical methods for partial differential equations, initial value and time-dependent initial-boundary value problems](https://modernmath.com/msc/65Mxx/):
   finite differences, volumes, and elements, spectral methods, stability, error bounds,
   and adaptive and multigrid methods.
@@ -60,6 +60,9 @@ in it. Permanent tags assigned in this area begin with ZE.
 
 The theory of splines as functions of one variable, with interpolation and estimates of the error,
 is in the area [Approximations and expansions](#sec-about-approximations-and-expansions).
+The trapezoidal rule is there too ([](#sec-trapezoidal-rule)). The theorems on the existence and uniqueness of the
+solutions of differential equations are in the area
+[Ordinary differential equations](#sec-about-ordinary-differential-equations).
 
 **Conventions.** Curves are maps from an interval of the real line to $\mathbb{R}^d$, and
 the numbers are exact: rounding errors are considered only where a page says so.
@@ -77,6 +80,9 @@ According to Buss, automobile designers were the first to develop Bézier curves
 them at Citroën, and Bézier at Renault in the 1960s (p. 155 of {cite}`Buss2003`). The pages on Bézier curves and
 on B-spline curves follow the books of Buss and Agoston on computer graphics {cite:p}`Buss2003`,
 {cite:p}`Agoston2005`. Their histories give the details.
+
+The pages on quadrature and on differential equations follow in part the textbooks of Atkinson and of Quarteroni, Sacco,
+and Saleri {cite:p}`Atkinson1989`, {cite:p}`QuarteroniSaccoSaleri2000`.
 
 % formalisation-note
 

@@ -122499,6 +122499,14 @@
    "start": 143,
    "kind": "theorem"
   },
+  "Polynomial.Chebyshev.integral_eq_sumZeroes": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/ChebyshevGauss.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.ChebyshevGauss",
+   "line": 109,
+   "end": 130,
+   "start": 106,
+   "kind": "theorem"
+  },
   "Polynomial.Chebyshev.integral_eval_T_real_mul_eval_T_real_measureT_of_ne": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev/Orthogonality.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Orthogonality",
@@ -168849,6 +168857,14 @@
    "line": 80,
    "end": 95,
    "start": 78,
+   "kind": "theorem"
+  },
+  "discrete_gronwall_prod_general": {
+   "file": "Mathlib/Analysis/ODE/DiscreteGronwall.lean",
+   "module": "Mathlib.Analysis.ODE.DiscreteGronwall",
+   "line": 51,
+   "end": 70,
+   "start": 49,
    "kind": "theorem"
   },
   "disjoin_le": {

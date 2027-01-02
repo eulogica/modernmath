@@ -55,3 +55,461 @@ lem:descartes-rule-of-signs:
       multiplicities, and the sign changes are those of the list of the coefficients without the
       zeros. The list begins with the leading coefficient, which does not change their number.
     checked: 2026-12-29
+
+# 05-gaussian-quadrature
+prop:interpolatory-quadrature:
+  - decl: Lagrange.integral_eval_eq_sum_mul_integral_basis
+    source: tauceti
+    match: partial
+    note: >-
+      One direction of (1), for the Lebesgue measure on an interval and polynomials with real
+      coefficients: the interpolatory formula with n nodes is exact for the polynomials of degree
+      less than n. The converse, other measures, (2), and (3) are not part of the declaration.
+    checked: 2027-01-02
+
+def:newton-cotes-formulas:
+  - decl: TauCeti.simpsonRule
+    source: tauceti
+    match: partial
+    note: >-
+      The composite Simpson rule S_N(f) of (2), for real-valued f. The midpoint rule and the
+      Newton–Cotes formulas of (1) are not part of the declaration.
+    checked: 2027-01-02
+
+prop:newton-cotes-formulas:
+  - decl: Lagrange.integral_eval_eq_sum_mul_integral_basis
+    source: tauceti
+    match: partial
+    note: >-
+      For the nodes a + (i/m)(b − a) with 0 ≤ i ≤ m this is the first half of (2): the formula is
+      exact for the polynomials of degree at most m with real coefficients. The numbers cᵢ and the
+      better degree for even m are not part of the declaration.
+    checked: 2027-01-02
+  - decl: TauCeti.integral_eq_simpsonRule_of_natDegree_le
+    source: tauceti
+    match: partial
+    note: >-
+      The case m = 2 of (2): Simpson's rule, also with N parts, is exact for the polynomials of
+      degree at most 3 with real coefficients. The other formulas are not part of the declaration.
+    checked: 2027-01-02
+
+thm:error-of-the-midpoint-and-simpson-rules:
+  - decl: TauCeti.exists_integral_sub_simpsonRule_eq
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2), with the constant 1/180 and half of the length h, and also for a = b. The
+      midpoint rule (1) is not part of the declaration.
+    checked: 2027-01-02
+  - decl: TauCeti.norm_sub_sub_smul_apply_add_half_le_of_lipschitzOnWith
+    source: tauceti
+    match: partial
+    note: >-
+      For a primitive w of f this is the bound M(b − a)³/24 for the error of the midpoint rule with
+      N = 1, where M is a Lipschitz constant of f', for example the maximum of |f''|. The equation
+      in (1) with the value f''(η) is not part of the declaration.
+    checked: 2027-01-02
+  - decl: [TauCeti.integral_sub_sum_eq_integral_peanoKernel, TauCeti.exists_integral_sub_sum_eq_of_peanoKernel_sign]
+    source: tauceti
+    match: related
+    note: >-
+      The error of an arbitrary quadrature formula on an interval as an integral of a derivative
+      times the Peano kernel, and the form with one value of the derivative for a kernel that does
+      not change its sign. That the kernels of the two rules have this property is not stated.
+    checked: 2027-01-02
+
+thm:convergence-of-gaussian-quadrature:
+  - decl: Polynomial.Chebyshev.tendsto_integral_rootMeasure_T
+    source: tauceti
+    match: partial
+    note: >-
+      The case of (2) for the weight (1 − x²)^(−1/2) on [−1, 1]: the mean value of f at the zeros of
+      the Chebyshev polynomial Tₙ, which is Gₙ(f)/π by Theorem~\ref{thm:gauss-chebyshev-quadrature},
+      tends to the integral of f divided by π. The estimates (1) and (3) are not covered.
+    checked: 2027-01-02
+  - decl: MeasureTheory.ProbabilityMeasure.tendsto_of_tendsto_integral_pow
+    source: tauceti
+    match: related
+    note: >-
+      Probability measures on ℝ whose moments converge to those of a probability measure on a
+      compact set converge weakly to it. Quadrature formulas are not mentioned.
+    checked: 2027-01-02
+
+thm:gauss-chebyshev-quadrature:
+  - decl: Polynomial.Chebyshev.integral_eq_sumZeroes
+    match: partial
+    note: >-
+      The formula for the integral, for polynomials of degree less than 2n with real coefficients.
+      That it is the Gaussian quadrature formula of the weight is not part of the declaration.
+    checked: 2027-01-02
+  - decl: Polynomial.Chebyshev.integral_eval_rootMeasure_T
+    source: tauceti
+    match: partial
+    note: >-
+      The same formula, divided by π, with the sum as the mean value of f at the zeros of the
+      Chebyshev polynomial Tₙ.
+    checked: 2027-01-02
+
+# 06-one-step-methods
+def:one-step-method:
+  - decl: [TauCeti.meshNode, TauCeti.oneStepSeq, TauCeti.oneStepDefect]
+    source: tauceti
+    match: definition
+    note: >-
+      The grid is given by its first point and a sequence of real steps, which need not be positive.
+      The increment function is defined for all real times and steps. The third declaration is h
+      times the local truncation error of the definition.
+    checked: 2027-01-02
+
+prop:consistency-criterion:
+  - decl: TauCeti.exists_forall_norm_oneStepDefect_le_of_consistent
+    source: tauceti
+    match: partial
+    note: >-
+      One direction: if F(t, x(t), h) is continuous in (t, h) and equal to f(t, x(t)) for h = 0,
+      then the method is consistent for the solution x. The continuity is assumed for t₀ ≤ t ≤ T
+      and 0 ≤ h ≤ h₀, and not only for t ≤ T − h; the increment function F(t, y, min(h, T − t))
+      satisfies this. The converse is not part of the declaration.
+    checked: 2027-01-02
+
+lem:discrete-gronwall-steps:
+  - decl: TauCeti.le_gronwallBound_add_of_le_one_add_mul_add
+    source: tauceti
+    match: partial
+    note: >-
+      The step from n to n + 1 in the proof, with one more error term. The induction over n is
+      part of the theorem on the stability of one-step methods.
+    checked: 2027-01-02
+  - decl: [discrete_gronwall_prod_general, discrete_gronwall]
+    match: related
+    note: >-
+      Other bounds for the same kind of recursion. The first declaration bounds the solutions of
+      u(n+1) ≤ c(n) u(n) + b(n) with nonnegative c by the solution of the recursion with equality,
+      written with products of the c(k). The second one is: if u(n+1) ≤ (1 + c(n)) u(n) + b(n) with
+      nonnegative u(0), b, and c, then u(n) is at most the sum of u(0) and of the b(k), times the
+      exponential of the sum of the c(k).
+    checked: 2027-01-02
+
+thm:convergence-of-one-step-methods:
+  - decl: [TauCeti.norm_sub_le_gronwallBound_of_oneStep, TauCeti.norm_sub_oneStepSeq_le, TauCeti.exists_forall_norm_sub_oneStepSeq_le_of_forall_norm_oneStepDefect_le, TauCeti.norm_oneStepSeq_sub_oneStepSeq_le]
+    source: tauceti
+    match: general
+    note: >-
+      The first declaration contains (1) and (2), for a normed space that need not be complete.
+      The second one is the bound for a method of order at least p in (3). The third one is the
+      convergence of a consistent method with the exact start value. The last one bounds the
+      distance of the points for two start values by e^(L(tₙ − t₀)) times the distance of the start
+      values, and so the convergence holds for start values that tend to x(t₀).
+    checked: 2027-01-02
+
+cor:convergence-near-a-solution:
+  - decl: TauCeti.norm_sub_le_gronwallBound_of_oneStep_of_lipschitzOnWith
+    source: tauceti
+    match: partial
+    note: >-
+      The bound, if the increment function is Lipschitz on the balls of radius r around the values
+      of the solution. There the increment function is defined everywhere. The last claim, for
+      small steps, is not part of the declaration.
+    checked: 2027-01-02
+
+prop:rounding-errors-in-one-step-methods:
+  - decl: TauCeti.norm_sub_le_gronwallBound_of_oneStep
+    source: tauceti
+    match: partial
+    note: >-
+      The bound, if the declaration is used for the increment function F(t, y, h) + rₙ/h at the
+      time t = tₙ, where rₙ is the rounding error of the step n: then the points yₙ are exact, and
+      the solution x satisfies the recursion up to h(Chᵖ + ε/h). The best step is not considered.
+    checked: 2027-01-02
+  - decl: TauCeti.norm_sub_le_gronwallBound_of_perturbed_oneStep_of_defect_le
+    source: tauceti
+    match: related
+    note: >-
+      A weaker bound under the same hypotheses: the rounding errors of the first n steps are added
+      to the error of the start value.
+    checked: 2027-01-02
+
+thm:euler-method:
+  - decl: [TauCeti.exists_forall_explicitEuler_error_le, TauCeti.explicitEuler_defect_le, TauCeti.explicitEuler_error_le]
+    source: tauceti
+    match: general
+    note: >-
+      The first declaration is (1). The other two are (2), with a Lipschitz constant M of x' in
+      place of a bound for x'' (if ‖x''‖ ≤ M, then M is such a constant by the mean value
+      inequality), and with an arbitrary start value. The space need not be complete.
+    checked: 2027-01-02
+
+thm:peano-existence:
+  - decl: TauCeti.eulerPolygon_mem_closedBall
+    source: tauceti
+    match: partial
+    note: >-
+      This is (1), for a right-hand side that is bounded by M on the cylinder and need not be
+      continuous, in an arbitrary real normed space.
+    checked: 2027-01-02
+  - decl: TauCeti.exists_eulerPolygon_uniform_limit
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a right-hand side that is Lipschitz in the state, in an arbitrary Banach space:
+      the Euler polygons converge uniformly to a solution. The theorem for a continuous right-hand
+      side was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+prop:implicit-euler-and-trapezoidal-methods:
+  - decl: [TauCeti.norm_sub_sub_smul_le_of_lipschitzOnWith, TauCeti.norm_sub_sub_smul_add_le_of_lipschitzOnWith]
+    source: tauceti
+    match: related
+    note: >-
+      The estimates Mh²/2 and Mh³/12 for a solution inserted into the two equations, with a
+      Lipschitz constant M of x' and of x''. The solvability of the equations, the Lipschitz
+      constants, and the factors 1/(1 − hL) and 1/(1 − hL/2) are not part of these declarations.
+    checked: 2027-01-02
+
+# 07-runge-kutta-methods
+def:runge-kutta-method:
+  - decl: [TauCeti.ButcherTableau, TauCeti.ButcherTableau.IsExplicit, TauCeti.ButcherTableau.IsStage, TauCeti.ButcherTableau.increment]
+    source: tauceti
+    match: definition
+    note: >-
+      The stages of the declaration are the slopes f(t + cᵢh, Xᵢ) and not the points Xᵢ. The
+      increment function is defined with the family of stages if there is exactly one, and it is 0
+      if there is none or more than one. The right-hand side is defined on all of ℝ × E.
+    checked: 2027-01-02
+
+prop:runge-kutta-stages:
+  - decl: [TauCeti.ButcherTableau.existsUnique_isStage_of_isExplicit, TauCeti.ButcherTableau.lipschitzWith_increment_of_isExplicit, TauCeti.ButcherTableau.explicitLipschitzConst_le_of_sum_abs_le]
+    source: tauceti
+    match: partial
+    note: >-
+      This is (2), for explicit methods. The last declaration shows that the Lipschitz constant is
+      at most βL(1 + haL + … + (haL)^(s−1)), which is not larger than the one of this page. Implicit
+      methods are not covered.
+    checked: 2027-01-02
+  - decl: [TauCeti.ButcherTableau.increment_zero_right, TauCeti.ButcherTableau.continuous_increment_of_isExplicit, TauCeti.ButcherTableau.forall_increment_zero_right_eq_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      This is a part of (3): the value of the increment function for h = 0, its continuity for
+      explicit methods, and the condition that the sum of the bᵢ is 1, for all points instead of
+      one solution.
+    checked: 2027-01-02
+
+def:order-of-a-runge-kutta-method:
+  - decl: TauCeti.ButcherTableau.HasLocalOrder
+    source: tauceti
+    match: definition
+    note: >-
+      The declaration considers fields on ℝᵈ that are defined everywhere, steps of both signs, and
+      every family of stages that is continuous at h = 0. Under the row sum condition the property
+      is the same as on this page by Theorem~\ref{thm:order-and-rooted-trees}.
+    checked: 2027-01-02
+
+prop:bounds-for-the-order-of-runge-kutta-methods:
+  - decl: TauCeti.ButcherTableau.hasLocalOrder_one_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The case p = 1 of (1), also with the converse: the order is at least 1 if and only if the sum
+      of the bᵢ is 1. The other equations and the bounds 2s and s for the order were not found in
+      Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:reduction-to-autonomous-equations:
+  - decl: TauCeti.ButcherTableau.hasLocalOrder_iff_hasAutonomousOrder
+    source: tauceti
+    match: partial
+    note: This is (2), for fields on ℝᵈ that are defined everywhere.
+    checked: 2027-01-02
+
+def:rooted-trees-and-elementary-weights:
+  - decl: [TauCeti.ButcherTree, TauCeti.ButcherTree.node, TauCeti.ButcherTree.order, TauCeti.ButcherTree.order_node, TauCeti.ButcherTree.density, TauCeti.ButcherTree.density_node, TauCeti.ButcherTree.symmetry, TauCeti.ButcherTree.symmetry_node, TauCeti.OrderedTree.stageWeight, TauCeti.ButcherTree.stageWeight_out_node, TauCeti.ButcherTree.weight, TauCeti.ButcherTree.weight_node]
+    source: tauceti
+    match: definition
+    note: >-
+      Rooted trees are classes of ordered trees, and the declaration node forms [τ₁, …, τₘ] from a
+      multiset of rooted trees. The numbers are defined with an ordered representative. The
+      declarations whose names end in _node are the recursions of this page.
+    checked: 2027-01-02
+
+lem:symmetry-of-higher-derivatives:
+  - decl: ContDiffAt.iteratedFDeriv_comp_perm_of_le
+    source: tauceti
+    match: general
+    note: >-
+      For a map that is of class Cⁿ at one point, and for normed spaces over ℝ or ℂ. The derivative
+      is the declaration iteratedFDeriv, whose value at v₁, …, vₘ is that of Dᵐf(y) in the lemma.
+    checked: 2027-01-02
+
+cor:runge-kutta-order-conditions:
+  - decl: TauCeti.ButcherTableau.hasLocalOrder_one_iff
+    source: tauceti
+    match: partial
+    note: >-
+      The case p = 1, without the row sum condition, for the order in the sense of the library
+      (see the link of Definition~\ref{def:order-of-a-runge-kutta-method}). The conditions for the
+      orders 2 to 4 were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:convergence-of-runge-kutta-methods:
+  - decl: TauCeti.ButcherTableau.norm_sub_oneStepSeq_increment_le_of_isExplicit
+    source: tauceti
+    match: partial
+    note: >-
+      The error bound for explicit methods and a right-hand side that is Lipschitz in the state
+      with one constant. The bound for the local truncation errors is a hypothesis. Implicit
+      methods, and right-hand sides of class Cᵖ on an open set, are not covered.
+    checked: 2027-01-02
+  - decl: [TauCeti.exists_forall_norm_sub_oneStepSeq_le_of_consistent, TauCeti.norm_oneStepSeq_sub_oneStepSeq_le]
+    source: tauceti
+    match: partial
+    note: >-
+      These give (1) for explicit methods. The conditions of the first declaration on the increment
+      function hold by the links of Proposition~\ref{prop:runge-kutta-stages}, and the second
+      declaration allows start values that tend to x(t₀). Implicit methods are not covered.
+    checked: 2027-01-02
+
+prop:explicit-methods-with-two-stages:
+  - decl: TauCeti.ButcherTableau.heun
+    source: tauceti
+    match: partial
+    note: The declaration is Heun's method in (2). Its order is not part of the declaration.
+    checked: 2027-01-02
+
+thm:simplifying-assumptions:
+  - decl: [TauCeti.ButcherTableau.SimplifyingB, TauCeti.ButcherTableau.SimplifyingC]
+    source: tauceti
+    match: related
+    note: >-
+      The declarations define the conditions B and C. The condition D and the theorem were not
+      found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:collocation-methods:
+  - decl: [TauCeti.collocationTableau, TauCeti.simplifyingB_collocationTableau, TauCeti.simplifyingC_collocationTableau, TauCeti.ButcherTableau.eq_collocationTableau_iff]
+    source: tauceti
+    match: partial
+    note: >-
+      The definition of the collocation method, and (2). The collocation polynomial in (1) and the
+      order in (3) are not part of these declarations.
+    checked: 2027-01-02
+
+cor:gauss-radau-lobatto-methods:
+  - decl: [TauCeti.Examples.ButcherTableau.implicitMidpoint, TauCeti.Examples.ButcherTableau.implicitEuler, TauCeti.Examples.ButcherTableau.radauIIA, TauCeti.Examples.ButcherTableau.trapezoid]
+    source: tauceti
+    match: partial
+    note: >-
+      The coefficients of four methods in the last part: the Gauss method with one stage, the Radau
+      IIA methods with one and with two stages, and the Lobatto IIIA method with two stages. The
+      orders, and that these are collocation methods, are not part of the declarations.
+    checked: 2027-01-02
+
+# 08-linear-multistep-methods
+def:linear-multistep-method:
+  - decl: [TauCeti.LinearMultistepMethod, TauCeti.LinearMultistepMethod.residual, TauCeti.LinearMultistepMethod.rho, TauCeti.LinearMultistepMethod.sigma, TauCeti.LinearMultistepMethod.IsExplicit]
+    source: tauceti
+    match: definition
+    note: >-
+      The declaration residual is the difference of the two sides of the equation, so the points of
+      the method are the sequences for which it is 0. It is not required that the coefficient αₖ is
+      1 or that k ≥ 1.
+    checked: 2027-01-02
+
+def:order-of-a-multistep-method:
+  - decl: [TauCeti.LinearMultistepMethod.defect, TauCeti.LinearMultistepMethod.OrderConditions, TauCeti.LinearMultistepMethod.IsConsistent]
+    source: tauceti
+    match: related
+    note: >-
+      The declaration defect has f(s, x(s)) in place of x'(s), so it is ℒₕx(t) for a solution x of
+      x' = f(t, x). In the library the order is defined by the equations for the coefficients, and
+      on this page by the size of ℒₕx(t).
+    checked: 2027-01-02
+
+thm:order-conditions-for-multistep-methods:
+  - decl: [TauCeti.LinearMultistepMethod.orderConditions_iff_forall_natDegree_le, TauCeti.LinearMultistepMethod.norm_defect_le, TauCeti.LinearMultistepMethod.isConsistent_iff_orderConditions_one]
+    source: tauceti
+    match: partial
+    note: >-
+      The equivalence of (2) and (3) with step 1, the bound for ℒₕx(t) with the same constant K,
+      and the equivalence of ρ(1) = 0, ρ'(1) = σ(1) with the equations (2) for p = 1. The condition
+      with the logarithm, the definition of the order by smooth functions, and the formula with the
+      error constant are not covered.
+    checked: 2027-01-02
+
+# 09-absolute-stability
+def:stability-function-and-region:
+  - decl: TauCeti.ButcherTableau.anStabilityFunction
+    source: tauceti
+    match: partial
+    note: >-
+      The declaration is the function K(Z) for the equation x' = λ(t)x, with a separate number for
+      each stage. If all these numbers are equal to z, it is R(z), and it is 1 if det(1 − zA) = 0.
+      The region of absolute stability was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+prop:numerical-solutions-of-the-test-equation:
+  - decl: [TauCeti.ButcherTableau.one_sub_mul_diagonal_inv_mulVec_apply, TauCeti.ButcherTableau.anStabilityFunction_eq_of_forall_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For equal numbers zᵢ = z these are a part of (1), for the start value 1: if det(1 − zA) ≠ 0,
+      then there are stages, and the next value is R(z) for all stages. The uniqueness of the
+      stages, the powers of R(z), the bounded solutions, and (2) are not part of the declarations.
+    checked: 2027-01-02
+
+prop:form-of-the-stability-function:
+  - decl: Matrix.det_add_replicateCol_mul_replicateRow
+    match: partial
+    note: >-
+      The matrix determinant lemma: det(B + uvᵀ) = det(B)(1 + vᵀB⁻¹u), if det(B) is invertible. For
+      B = 1 − zA, u = z𝟏, and v = b this is the formula in (1). The degrees of the polynomials,
+      (2), and (3) are not covered.
+    checked: 2027-01-02
+
+thm:implicit-euler-and-midpoint-for-dissipative-equations:
+  - decl: TauCeti.ButcherTableau.isStage_unique
+    source: tauceti
+    match: partial
+    note: >-
+      The uniqueness of the next values, as the case of methods with one stage and an invertible
+      matrix: for the implicit Euler method if hm < 1, and for the implicit midpoint method if
+      hm < 2. The existence, the estimates, and the error bound are not part of the declaration.
+    checked: 2027-01-02
+  - decl: [TauCeti.ButcherTableau.norm_sub_le_of_isAlgebraicallyStable, TauCeti.Examples.ButcherTableau.implicitEuler_isAlgebraicallyStable, TauCeti.Examples.ButcherTableau.implicitMidpoint_isAlgebraicallyStable]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate in (3), and for m ≤ 0 the estimate in (1) with the constant 1 in place of
+      1/(1 − hm): both methods are algebraically stable, and a step of such a method does not
+      increase the distance for a dissipative right-hand side.
+    checked: 2027-01-02
+
+def:b-stability-and-algebraic-stability:
+  - decl: [TauCeti.ButcherTableau.algStabMatrix, TauCeti.ButcherTableau.IsAlgebraicallyStable, TauCeti.ButcherTableau.IsBNStable]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (2). The third one is BN-stability in (1) only for the space ℂ,
+      with right-hand sides that need not be continuous. B-stability for autonomous equations is
+      not defined there.
+    checked: 2027-01-02
+
+thm:algebraic-stability:
+  - decl: [TauCeti.ButcherTableau.norm_add_weighted_sum_sq, TauCeti.ButcherTableau.norm_sub_le_of_isAlgebraicallyStable, TauCeti.ButcherTableau.isANStable_of_isAlgebraicallyStable, TauCeti.ButcherTableau.isBNStable_iff_isAlgebraicallyStable]
+    source: tauceti
+    match: partial
+    note: >-
+      These are (1), the BN-stability and the bound for R(z) in (2), and (3) under a stronger
+      hypothesis, since BN-stability in the library also refers to right-hand sides that are not
+      continuous. The claim on A-stability for positive weights is not covered.
+    checked: 2027-01-02
+
+thm:stability-of-gauss-and-radau-methods:
+  - decl: [TauCeti.Examples.ButcherTableau.implicitMidpoint_algStabMatrix, TauCeti.Examples.ButcherTableau.implicitMidpoint_isAlgebraicallyStable, TauCeti.Examples.ButcherTableau.implicitEuler_isAlgebraicallyStable, TauCeti.Examples.ButcherTableau.radauIIA_isAlgebraicallyStable]
+    source: tauceti
+    match: partial
+    note: >-
+      The algebraic stability of the Gauss method with one stage, with M = 0, and of the Radau IIA
+      methods with one and with two stages. More stages, the determinants, A-stability, and
+      L-stability are not covered.
+    checked: 2027-01-02
