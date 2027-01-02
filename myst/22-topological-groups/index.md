@@ -29,7 +29,8 @@ keep it.
   representations and analysis, over the real, complex, and local fields and over adèle
   rings, discrete subgroups, and infinite-dimensional Lie groups.
 * [22Fxx Noncompact transformation groups](https://modernmath.com/msc/22Fxx/): properly
-  discontinuous actions.
+  discontinuous actions, and the homeomorphism group of the pseudo-arc with its topological
+  generators, the stabilisers of points, and their normal subgroups.
 
 The area [Group theory and generalizations](#sec-about-group-theory) treats
 [automorphism groups of countable structures](#sec-automorphism-groups) and

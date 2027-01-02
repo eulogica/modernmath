@@ -1185,6 +1185,12 @@ function separating the two right uniformities.
 7. The additive group of $L^p([0,1];\mathbb{R})$ for $0<p<1$, which has no
    nontrivial compact subgroup ({prf:ref}`cor-wlp-ea` and
    {prf:ref}`prop-wlp-no-compact`).
+8. The stabiliser of a point $p$ in the homeomorphism group of the pseudo-arc, and its closed
+   normal subgroup of the homeomorphisms that map every subcontinuum containing $p$ onto itself
+   ({prf:ref}`thm-point-stabilisers-pseudo-arc-extremely-amenable`). These groups have no
+   nontrivial unitary representations
+   ({prf:ref}`thm-unitary-representations-pseudo-arc-groups`) and are not Roelcke precompact
+   ({prf:ref}`prop-pseudo-arc-groups-not-roelcke-precompact`).
 
 By {prf:ref}`cor-lc-not-ea`, none of these groups is locally compact.
 :::
@@ -1240,3 +1246,13 @@ Hilbert–Schmidt metric {cite:p}`GromovMilman1983`. {prf:ref}`thm-lupini-trace-
 trace norm, and the rest of [](#sec-ind-trace-ea) are due to Codenotti, Geiß, and Lupini. They
 are from a preprint of 2026, which has not been refereed {cite:p}`LupiniInductive2026`; its
 version of 13 September 2026 lists Codenotti and Lupini as its authors.
+
+Uspenskij asked in 2009 whether the stabiliser of a point of the pseudo-arc is extremely amenable
+(Question 1.3, pp. 5–6 of {cite}`Uspenskij2009`). A preprint of Codenotti and Lupini posted on
+Zenodo in 2026, which has not been refereed, answers this positively (Theorem B of
+{cite}`CodenottiLupiniMinimal2026`). The proof first treats the subgroup of the homeomorphisms that
+map every subcontinuum containing the point onto itself. For this subgroup it uses finite models
+with a spectral gap in place of concentration of measure or a Ramsey theorem. The quotient of the
+stabiliser by this subgroup is isomorphic to the group of increasing homeomorphisms of the
+interval, to which {prf:ref}`thm-pestov-ea` applies. The proof is on
+[](#sec-universal-minimal-flow-of-the-homeomorphism-group-of-the-pseudo-arc).

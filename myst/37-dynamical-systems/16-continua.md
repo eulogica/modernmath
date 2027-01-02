@@ -2,7 +2,7 @@
 # Homeomorphism groups of continua
 
 For connected spaces the flow of all maximal chains is not minimal. For the
-interval, the circle, and the Lelek fan, the universal minimal flow of the
+interval, the circle, the pseudo-arc, and the Lelek fan, the universal minimal flow of the
 homeomorphism group can be realised as a flow of connected chains, while for
 manifolds of dimension at least two it is not metrizable. A *continuum* is a compact connected metrizable space;
 homeomorphism groups of compact metrizable spaces carry the compact-open
@@ -123,10 +123,11 @@ flow with meagre orbits shows that $M(G)$ is not metrizable.
 :::{prf:remark} The pseudo-arc
 :label: rem-pseudo-arc
 
-It has been asked whether the universal minimal flow of the homeomorphism group
-of the pseudo-arc $\mathbf{P}$ ({prf:ref}`def-pseudo-arc`) can be identified with $\mathbf{P}$, and whether it is metrizable. The subcontinua of $\mathbf{P}$
-containing a point $p$ form a maximal chain fixed by the stabiliser of $p$, so
-the argument of {prf:ref}`thm-uspenskij-chains` does not rule out the first. Since
+The universal minimal flow of the homeomorphism group of the pseudo-arc $\mathbf{P}$
+({prf:ref}`def-pseudo-arc`) is $\mathbf{P}$ itself
+({prf:ref}`thm-umf-homeomorphism-group-pseudo-arc`). In particular it is metrizable. The
+subcontinua of $\mathbf{P}$ containing a point $p$ form a maximal chain fixed by the stabiliser
+of $p$, so the argument of {prf:ref}`thm-uspenskij-chains` does not apply to $\mathbf{P}$. Since
 $\mathbf{P}$ is hereditarily indecomposable, its space of connected maximal
 chains is isomorphic to $\mathbf{P}$ itself.
 :::
@@ -161,4 +162,7 @@ maximal chains form a minimal flow for closed manifolds of dimension at least tw
 Hilbert cube {cite:p}`Gutman2008`. {prf:ref}`thm-gtz`, with the argument of {prf:ref}`rem-gtz`,
 answers the first question {cite:p}`GutmanTsankovZucker2021`. The question on the pseudo-arc was
 still open when the papers on the Lelek fan and on manifolds were written
-{cite:p}`BartosovaKwiatkowska2019, GutmanTsankovZucker2021`.
+{cite:p}`BartosovaKwiatkowska2019, GutmanTsankovZucker2021`. A preprint of Codenotti and Lupini
+posted on Zenodo in 2026, which has not been refereed, answers it positively (Theorem A of
+{cite}`CodenottiLupiniMinimal2026`). The proof is on
+[](#sec-universal-minimal-flow-of-the-homeomorphism-group-of-the-pseudo-arc).
