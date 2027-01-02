@@ -16,7 +16,7 @@ processes with continuous paths in $\mathbb{R}^d$ belong to elliptic differentia
 It also contains the definitions ({prf:ref}`def-feller-semigroup`); the kernels of a Feller semigroup
 ({prf:ref}`prop-kernels-of-feller-semigroups`); the continuity in the norm ({prf:ref}`thm-strong-continuity-of-feller-semigroups`); the
 generators of the uniform motion, of the Poisson process, and of Brownian motion ({prf:ref}`ex-generators-of-feller-processes`); cores of
-generators ({prf:ref}`prop-cores-of-generators`); and the zero-one law of Blumenthal ({prf:ref}`cor-blumenthal-zero-one-law`).
+generators ({prf:ref}`prop-cores-of-generators`); and Blumenthal's zero-one law ({prf:ref}`cor-blumenthal-zero-one-law`).
 
 **Conventions.** The letter $S$ stands for a nonempty locally compact Hausdorff space with a countable base, with its Borel sets. The
 Banach space $C_0(S)$ consists of the continuous functions $f\colon S\to\mathbb{R}$ that vanish at infinity, with the norm
@@ -622,11 +622,31 @@ due to Watanabe in 1968. Kinney showed in 1953 that every Feller process has a v
 The strong Markov property of Feller processes was proved independently by Dynkin and Yushkevich in 1956 and by Blumenthal in 1957, after
 special cases of Doob, Hunt, and Ray, and Blumenthal's paper also contains his zero-one law. A version of
 {prf:ref}`thm-continuous-feller-processes` is in a paper of Dynkin of 1956 (p. 869 of {cite}`Kallenberg2021`). Of these papers we have
-read two for this page. Hunt proves the strong Markov property for the Brownian motion and for processes with stationary independent
-increments (Theorem 2.5, p. 297, and Section 3.1, p. 300 of {cite}`Hunt1956`). Dynkin and Yushkevich define strong Markov processes, and
-give an example of a Markov process with continuous paths that is not one of them (pp. 135–136 of {cite}`DynkinYushkevich1956`). They
-prove that a right-continuous Markov process with values in a metric space is strongly Markov if its transition operators map the bounded
-continuous functions to continuous functions (Theorem 2, p. 136, and pp. 138–139 of {cite}`DynkinYushkevich1956`).
+read four for this page: that of Hunt, that of Dynkin and Yushkevich, that of Blumenthal, and that of Dynkin of 1956 on infinitesimal
+operators.
+
+Hunt proves the strong Markov property for the Brownian motion and for processes with stationary independent increments (Theorem 2.5,
+p. 297, and Section 3.1, p. 300 of {cite}`Hunt1956`). Dynkin and Yushkevich define strong Markov processes, and give an example of a
+Markov process with continuous paths that is not one of them (pp. 135–136 of {cite}`DynkinYushkevich1956`). They prove that a
+right-continuous Markov process with values in a metric space is strongly Markov if its transition operators map the bounded continuous
+functions to continuous functions (Theorem 2, p. 136, and pp. 138–139 of {cite}`DynkinYushkevich1956`). Blumenthal proves the same under
+the same condition on the transition operators, for every filtration $(\mathcal{F}_t)$ with respect to which the process is a Markov
+process and for the stopping times of $(\mathcal{F}_{t+})$ (Theorem 1.1, pp. 55–57 of {cite}`Blumenthal1957`), and deduces the zero-one
+law (p. 57 of {cite}`Blumenthal1957`). A Feller transition function $p$ on $S$ satisfies the condition. The measures $p_t(x)$ are
+probability measures, and for such measures the convergence of the integrals of all functions in $C_0(S)$ implies the convergence of the
+integrals of all bounded continuous functions. So the proofs of Blumenthal contain
+{prf:ref}`thm-strong-markov-property-of-feller-processes` and {prf:ref}`cor-blumenthal-zero-one-law`.
+
+In the paper of Dynkin a Feller process is a Markov process in a metric space whose transition operators map the bounded continuous
+functions to such functions (p. 40 of {cite}`Dynkin1956Infinitesimal`). The paper proves {prf:ref}`thm-dynkin-formula`(2) for
+right-continuous strong Markov processes (Theorem 2, pp. 38–39 of {cite}`Dynkin1956Infinitesimal`). It defines an operator by the limit in
+{prf:ref}`thm-characteristic-operator`(2), with all small neighbourhoods of the point in the place of the balls. For a right-continuous
+Feller process this operator extends the generator, and the two are equal if the space is compact (Theorems 4 and 5, pp. 41–42 of
+{cite}`Dynkin1956Infinitesimal`). If the paths are continuous, then the operator is local, and in coordinates that belong to its domain
+together with their products it is an elliptic differential operator of order at most $2$ (pp. 42–44 of
+{cite}`Dynkin1956Infinitesimal`). This corresponds to the implication from (a) to (b) in {prf:ref}`thm-continuous-feller-processes` and to
+the form of $A$. The implication from (b) to (a) is not in the paper. Some of its results had been published before without detailed proofs
+(p. 35 of {cite}`Dynkin1956Infinitesimal`).
 
 The text follows Kallenberg (Chapter 17 of {cite}`Kallenberg2021`). The proofs of {prf:ref}`thm-strong-continuity-of-feller-semigroups`(1)
 and of the implication from (b) to (a) in {prf:ref}`thm-continuous-feller-processes` are different. Kallenberg gets the strong continuity

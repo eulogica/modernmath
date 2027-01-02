@@ -225,7 +225,10 @@ Turjányi. His version of
 Ruzsa (Section 4 of {cite}`Tointon2020`). Ruzsa's covering lemma is from a paper of 1999, according to Zhao
 (Section 7.4 of {cite}`Zhao2023`). In this paper it is a step in the proof of a theorem on finite subsets of
 commutative groups in which the orders of the elements are bounded. It is not stated as a lemma, and the two sets there are $A+A-A$ and
-$-A$ in additive notation (p. 324 of {cite}`Ruzsa1999`). We have not seen the other papers of Ruzsa.
+$-A$ in additive notation (p. 324 of {cite}`Ruzsa1999`). We have also read the survey of Ruzsa of 1996, which treats sets in commutative
+groups. There a bound for $A+A$ gives bounds for all sums $A+\dots+A$ ((2.5), p. 284 of {cite}`Ruzsa1996`), and the covering lemma does not
+occur. For this bound and for the triangle inequality the survey refers to papers of Ruzsa of 1989 and 1978
+(Theorem 2.4, p. 284, and Theorem 4.2, p. 287 of {cite}`Ruzsa1996`). We have not seen these two papers, nor the one with Turjányi.
 
 The notion of an approximate group is due to Tao, who introduced it in the paper on product sets of 2008
 (Definition 3.8 of {cite}`Tao2008`). There he also requires that the translates of $A$ are given by elements of a symmetric subset of $A^2$, and he
