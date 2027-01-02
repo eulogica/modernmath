@@ -109,6 +109,11 @@ $\int u\,\partial_i\varphi\,dx=-\int U_i\varphi\,dx$.
 $\partial_i(\varrho_\varepsilon*u)(x)=\int(\partial_i\varrho_\varepsilon)(x-y)\,u(y)\,dy=\int\varrho_\varepsilon(x-y)\,\partial_iu(y)\,dy$.
 :::
 
+A locally integrable function $u$ on $\Omega$ defines the distribution $\varphi\mapsto\int_\Omega u\varphi\,dx$, and $g$ is the $i$-th weak derivative of $u$ if and only if the distribution of $g$ is the $i$-th derivative of the distribution of $u$
+({prf:ref}`prop-operations-distributions`(4)). A distribution on a connected open set whose first derivatives are all equal to $0$ is a constant function ({prf:ref}`thm-vanishing-derivatives-distributions`). So if $\Omega$ is connected, a weakly differentiable function on $\Omega$ with
+weak gradient $0$ is equal to a constant almost everywhere. If $\Omega$ is an open interval and $x_0\in\Omega$, a locally integrable function $u$ has the weak derivative $g$ if and only if there is $c\in\mathbb{R}$ with $u(x)=c+\int_{x_0}^xg(t)\,dt$ for almost every $x$
+({prf:ref}`prop-distributions-interval`(2)).
+
 :::{prf:example} A kink, a jump, and a pole
 :label: ex-weak-derivatives
 

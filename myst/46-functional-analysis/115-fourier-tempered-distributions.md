@@ -251,6 +251,10 @@ The *Dirac distribution* $\delta(\varphi)=\varphi(0)$ is tempered, and it is not
 $\widehat\delta$ is the constant function $(2\pi)^{-n/2}$, and by {prf:ref}`thm-fourier-tempered` the constant function $1$ has the Fourier transform $(2\pi)^{n/2}\,\delta$. Hence the Fourier transform of the polynomial $x^\alpha$ is $(2\pi)^{n/2}\,i^{|\alpha|}\,\partial^\alpha\delta$.
 :::
 
+The tempered distributions are, by restriction to the test functions, those distributions $u$ on $\mathbb{R}^n$ for which there are $N$ and $C$ with $|u(\varphi)|\le C\,p_N(\varphi)$ for all test functions $\varphi$ ({prf:ref}`prop-tempered-as-distributions`). So a tempered distribution has a support ({prf:ref}`def-support-distribution`), and
+the results of [](#sec-supports-of-distributions) apply to it. A tempered distribution whose Fourier transform has its support in $\{0\}$ is a polynomial ({prf:ref}`thm-tempered-spectrum-point`). Every tempered distribution is a finite sum of derivatives of continuous functions that grow at most like a
+polynomial ({prf:ref}`thm-structure-tempered`). These two theorems are proved on [](#sec-structure-tempered-distributions).
+
 ## Fourier multipliers
 
 :::{prf:definition} Fourier multiplier
