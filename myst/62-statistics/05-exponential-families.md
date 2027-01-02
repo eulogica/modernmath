@@ -2,7 +2,7 @@
 # Exponential families
 
 An exponential family is a statistical model in which the logarithm of the density is the sum of a linear function of the parameter, whose coefficients are statistics, of a function
-of the data, and of a function of the parameter. The Bernoulli, Poisson, gamma, and normal distributions form exponential families. For such models sufficiency, completeness, and maximum
+of the data, and of a function of the parameter. The Bernoulli, gamma, normal, and Poisson distributions form exponential families. For such models sufficiency, completeness, and maximum
 likelihood estimation have simple answers.
 
 For example, a coin with the probability $p\in(0,1)$ of heads gives the distribution $P(\{1\})=p$ and $P(\{0\})=1-p$. With $\theta=\log\frac p{1-p}$ and $A(\theta)=\log(1+e^\theta)$ we have
