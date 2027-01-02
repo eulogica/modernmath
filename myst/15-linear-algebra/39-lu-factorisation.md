@@ -26,16 +26,16 @@ This page contains the following statements.
 * {prf:ref}`thm-gaussian-elimination-and-the-lu-factorisation`: Gaussian elimination computes the factors, and the number of
   operations.
 * {prf:ref}`thm-lu-factorisation-with-pivoting`: partial pivoting.
-* {prf:ref}`thm-cholesky-factorisation` and {prf:ref}`prop-ldl-factorisation`: the factorisation of Cholesky, and the
+* {prf:ref}`thm-cholesky-factorisation` and {prf:ref}`prop-ldl-factorisation`: the Cholesky factorisation, and the
   signs of the eigenvalues of a Hermitian matrix.
 * {prf:ref}`thm-elimination-for-diagonally-dominant-matrices`: diagonally dominant matrices.
 * {prf:ref}`thm-lu-factorisation-of-band-matrices` and {prf:ref}`prop-envelope-of-a-matrix`: band matrices, and the zeros of
-  the factor of Cholesky.
+  the Cholesky factor.
 * {prf:ref}`lem-rounding-in-an-elimination-formula` and {prf:ref}`thm-backward-error-of-substitution`: rounding errors in the
   solution of a triangular system.
 * {prf:ref}`thm-backward-error-of-gaussian-elimination` and {prf:ref}`thm-growth-factor`: rounding errors in Gaussian
   elimination, and the growth factor.
-* {prf:ref}`thm-backward-error-of-the-cholesky-factorisation`: rounding errors in the factorisation of Cholesky.
+* {prf:ref}`thm-backward-error-of-the-cholesky-factorisation`: rounding errors in the Cholesky factorisation.
 * {prf:ref}`ex-elimination-with-a-small-pivot`: a small pivot.
 
 **Conventions.** $K$ is a field, and $\mathbb{F}$ is $\mathbb{R}$ or $\mathbb{C}$. For $A=(a_{ij})\in M_n(K)$ and $1\leq k\leq n$ let
@@ -226,8 +226,8 @@ Let $A\in M_n(\mathbb{F})$ be *strictly diagonally dominant by columns*, that is
 
 1. All $\det A_k$ are different from $0$, and each matrix $(a_{ij}^{(k)})_{i,j\geq k}$ of the elimination is strictly diagonally dominant by
    columns. So $\sum_{i>k}|l_{ik}|<1$ for all $k$, and partial pivoting does not exchange rows.
-1. For $1\leq k\leq j\leq n$ we have $\sum_{i\geq k}|a_{ij}^{(k)}|\leq\sum_{i=1}^n|a_{ij}|<2|a_{jj}|$. So no number that appears in the elimination
-   has an absolute value greater than $2\max_{i,j}|a_{ij}|$.
+1. For $1\leq k\leq j\leq n$ we have $\sum_{i\geq k}|a_{ij}^{(k)}|\leq\sum_{i=1}^n|a_{ij}|<2|a_{jj}|$. So no number
+   $a_{ij}^{(k)}$ with $i,j\geq k$ has an absolute value greater than $2\max_{i,j}|a_{ij}|$.
 1. If $|a_{ii}|>\sum_{j\neq i}|a_{ij}|$ for all $i$, then also $\det A_k\neq0$ for all $k$, the matrices $(a_{ij}^{(k)})_{i,j\geq k}$ have the same
    property, and $|a_{ij}^{(k)}|\leq2\max_{i,j}|a_{ij}|$.
 :::
@@ -453,7 +453,7 @@ $$
 
 Then $Ax=b$, and the condition number $\kappa_\infty(A)=4/(1-\varepsilon)$ is small if $\varepsilon$ is small. Let $\varepsilon$ be so small that
 the rounding of $1-1/\varepsilon$ to $-1/\varepsilon$, of $2-1/\varepsilon$ to $-1/\varepsilon$, of $1-\varepsilon$ to $1$, and of
-$1-2\varepsilon$ to $1$ is permitted in the standard model. For this $2\varepsilon/(1-2\varepsilon)\leq u$ is sufficient. We round these
+$1-2\varepsilon$ to $1$ is permitted in the standard model. For this it is sufficient that $\varepsilon<\frac12$ and $2\varepsilon/(1-2\varepsilon)\leq u$. We round these
 numbers in this way, and all other operations are exact.
 
 1. *Without pivoting* the multiplier is $1/\varepsilon$, and
@@ -501,7 +501,7 @@ Mathlib contains the factorisation $S=LDL^*$ of a positive definite matrix, in t
 exchanges of rows, in `Mathlib/LinearAlgebra/Matrix/Echelon/Decomposition.lean`. The LU
 factorisation was not found in Mathlib at this commit. It is in the file
 `TauCeti/LinearAlgebra/Matrix/LU.lean` of Tau Ceti (by the Tau Ceti contributors), with the
-characterisation of existence and uniqueness. The factorisation of Cholesky is in the directory
+characterisation of existence and uniqueness. The Cholesky factorisation is in the directory
 `TauCeti/LinearAlgebra/Matrix/Cholesky` for real matrices, and in
 `TauCeti/Analysis/Matrix/LDL.lean` for real and complex ones. No declaration was found for partial
 pivoting, the numbers of operations, band matrices, or the bounds for rounding errors in

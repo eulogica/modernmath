@@ -473,7 +473,7 @@ Let $n\geq1$ and $h=1/(n+1)$.
 
    The second matrix is an M-matrix for every $h$. For $n\geq2$ the first one is an M-matrix if and only if $\beta h\leq2\varepsilon$, because otherwise it is not
    a Z-matrix. In fact, for a Z-matrix of this kind all sums of rows are nonnegative, the first one is positive, and the entries at $(i,i-1)$ are
-   not $0$. So {prf:ref}`cor-diagonally-dominant-m-matrices`(1) applies. Let $A$ be one of these M-matrices, and let $w_i=ih$. Then
+   not $0$. So {prf:ref}`cor-diagonally-dominant-m-matrices`(1) applies. Let $n\geq2$, let $A$ be one of these M-matrices, and let $w_i=ih$. Then
    $(Aw)_i=\beta$ for $i<n$ and $(Aw)_n\geq\beta$. So $\|A^{-1}\|_\infty\leq1/\beta$, and this bound does not depend on $\varepsilon$ and $h$.
 1. For the grid of the points $(ih,jh)$ with $1\leq i,j\leq n$ let $A\in M_{n^2}(\mathbb{R})$ be the matrix with
 
