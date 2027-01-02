@@ -25,8 +25,8 @@
   title: General convexity
   topics: convex sets, convex functions, and Brunn–Minkowski
   description: >-
-    General convexity: convex sets and hulls, the theorems of Carathéodory, Radon, and Helly,
-    convex functions, convex cones, Farkas's lemma, and the Brunn–Minkowski inequality.
+    General convexity: convex sets, convex hulls, and Helly's theorem; convex functions;
+    convex cones; Farkas's lemma; and the Brunn–Minkowski inequality.
   about:
     - >-
       Intersections of [convex sets](52-convex-and-discrete-geometry/01-convex-sets) are
