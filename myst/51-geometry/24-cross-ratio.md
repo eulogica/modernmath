@@ -609,15 +609,15 @@ as the quotient of the ratios in which two of them divide the segment between th
 number for the points $A$, $B$, $C$, and $D$ is the number $(A,B;C,D)$ of this page. He computed the values for all orders of the points,
 and he showed that the number for the points in which a line meets four lines through a point does not depend on the line. He also noted
 that it is $-1$ for harmonic points (Sections 182 to 184, 189, and 198, pp. 243–263 of {cite}`Moebius1827`). Agoston reports that Chasles
-found the cross-ratio independently, and that the English name is due to Clifford, in 1878 (p. 130 of {cite}`Agoston2005`).
+found the cross-ratio independently, and that the English name is due to Clifford, in 1878 (p. 130 of {cite}`Agoston2005Mathematics`).
 
 Von Staudt avoided measurement in his book of 1847. He defined harmonic points by the complete quadrangle, proved that the fourth point
 does not depend on the quadrangle, and called a relation between two lines projective if it takes harmonic points to harmonic points (Nos.
 93, 96, and 103, pp. 43–49 of {cite}`Staudt1847`). He then stated that such a relation of a line to itself that fixes three points fixes
 every point (No. 106, p. 51 of {cite}`Staudt1847`). This is the statement on real projective lines in {prf:ref}`thm-von-staudt-harmonic`.
-The form for other fields, with an automorphism of the field, is in the books of Artin and of Berger (Theorem 2.25, pp. 81–84 of
-{cite}`Artin1957`) (Proposition 6.4.10, pp. 129–130 of {cite}`BergerM1987`). Artin treats skew fields, where antiautomorphisms occur as
-well.
+The form for other fields, with an automorphism of the field, is in the books of Artin and of Berger (Theorem 2.25, pp. 84–85 of
+{cite}`Artin1957`) (Proposition 6.4.10, pp. 129–130 of {cite}`BergerM1987`). Artin treats the points of an affine line over a skew field,
+where antiautomorphisms occur as well.
 
 Veblen and Young use perspectivities. In their book a projectivity is defined as a composition of perspectivities, and the theorem that it
 is determined by the images of three points is derived from an axiom (Sections 22, 23, and 35, pp. 56–59 and 95 of
@@ -626,7 +626,7 @@ coordinates $\infty$, $0$, and $1$ (Section 56, pp. 159–161 of {cite}`VeblenYo
 definition of Berger (Definition 6.1.2, p. 123 of {cite}`BergerM1987`). They also treat involutions, and prove that every projectivity of a
 line is a product of two of them, if $1\neq-1$ in the field (Section 78, pp. 221–224 of {cite}`VeblenYoung1910`). The proof of
 {prf:ref}`thm-projectivities-and-perspectivities` is the usual one with the axis of the projectivity; compare the sketch of Cameron for
-planes that satisfy the theorem of Pappus (Section 2.3, pp. 24–26 of {cite}`Cameron1991`).
+planes that satisfy the theorem of Pappus (Section 2.3, pp. 24–26 of {cite}`Cameron2015`).
 
 The computation for the complete quadrangle is in the book of Gruenberg and Weir (Theorems 10 and 11, p. 40 of {cite}`GruenbergWeir1977`).
 Sernesi classifies sets of four points by a rational function of the cross-ratio that has the same value for the six numbers of

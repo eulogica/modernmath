@@ -933,7 +933,7 @@ Artin shows that all maximal isotropic subspaces have the same dimension, by mea
 (Theorems 3.9 and 3.10, pp. 121–122 of {cite}`Artin1957`). The proof on this page uses only dimensions. Harris describes the set of all
 projective subspaces of a given dimension on a nondegenerate quadric over an algebraically closed field, and the two families of lines of a
 surface (Lecture 22, pp. 283–294 of {cite}`Harris1992`). The numbers of points over finite fields are in the books of Cameron and of Taylor,
-together with the corresponding numbers for alternating and Hermitian forms (Section 6.5, pp. 86–88 of {cite}`Cameron1991`) (Theorem 11.5,
+together with the corresponding numbers for alternating and Hermitian forms (Section 6.5, pp. 86–88 of {cite}`Cameron2015`) (Theorem 11.5,
 pp. 140–141 of {cite}`Taylor1992`).
 
 % formalisation-note

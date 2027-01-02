@@ -633,7 +633,7 @@ the affine form of {prf:ref}`thm-pappus-and-commutativity`. Moulton described th
 simpler example than that of Hilbert. There the lines of positive slope are broken at the other axis, with an arbitrary factor different
 from $1$, and he showed that the theorems of Desargues and of Pappus fail (pp. 192–195 of {cite}`Moulton1902`). The form on this page is in
 the lecture notes of Moorhouse (p. 11 of {cite}`Moorhouse2007`). In the book of Cameron this is an exercise, and he reports that Veblen and
-Wedderburn constructed finite projective planes in which the theorem of Desargues fails (pp. 18 and 20 of {cite}`Cameron1991`).
+Wedderburn constructed finite projective planes in which the theorem of Desargues fails (pp. 18 and 20 of {cite}`Cameron2015`).
 
 The coordinates of a Desarguesian plane are constructed in Artin's book from the translations and dilatations of the affine plane. There
 the theorem of Pappus is shown to be equivalent to the commutative law, and it is deduced that finite Desarguesian planes are Pappian.
@@ -644,7 +644,7 @@ that a composition of two perspectivities between three lines through one point 
 {cite}`Hessenberg1905`). The proof of {prf:ref}`thm-hessenberg` was written for this page. It uses the theorem of Pappus three times in the
 general position and treats the remaining positions by duality. Another proof of item (2) of
 {prf:ref}`thm-coordinates-of-projective-planes`, which finds the theorem of Desargues by the group of collineations with a given centre and
-axis, is sketched by Cameron (Theorems 2.2 and 2.3, pp. 21–23 of {cite}`Cameron1991`).
+axis, is sketched by Cameron (Theorems 2.2 and 2.3, pp. 21–23 of {cite}`Cameron2015`).
 
 The calculations with vectors for {prf:ref}`thm-desargues`, {prf:ref}`thm-desargues-converse`, and {prf:ref}`thm-pappus` follow the book of
 Gruenberg and Weir (Sections 2.4 and 2.7, pp. 22–26 and 38–41 of {cite}`GruenbergWeir1977`). The theorem of Pappus is also in the textbook
