@@ -155,7 +155,7 @@ TOPIC = {
     "60Fxx": "math.PR", "60Gxx": "math.PR", "60Hxx": "math.PR",
     "60Jxx": "math.PR",
     "62Cxx": "math.ST", "62Exx": "math.ST", "62Fxx": "math.ST",
-    "65Dxx": "math.NA", "65Lxx": "math.NA",
+    "65Dxx": "math.NA", "65Fxx": "math.NA", "65Lxx": "math.NA",
     "68Qxx": "cs.CC", "68Rxx": "cs.DM",
     "90Cxx": "math.OC",
     "81Pxx": "quant-ph",

@@ -50161,6 +50161,14 @@
    "start": 117,
    "kind": "theorem"
   },
+  "Echelon.Decomposition": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Echelon/Decomposition.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Echelon.Decomposition",
+   "line": 48,
+   "end": 52,
+   "start": 41,
+   "kind": "structure"
+  },
   "Echelon.Decomposition.rank_eq": {
    "file": "Mathlib/LinearAlgebra/Matrix/Echelon/Decomposition.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Echelon.Decomposition",
@@ -70587,6 +70595,14 @@
    "start": 270,
    "kind": "theorem"
   },
+  "InnerProductSpace.gramSchmidtOrthonormalBasis_inv_isUpperTriangular": {
+   "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho",
+   "line": 364,
+   "end": 366,
+   "start": 361,
+   "kind": "theorem"
+  },
   "InnerProductSpace.gramSchmidt_def''": {
    "file": "Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean",
    "module": "Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho",
@@ -81642,6 +81658,22 @@
    "start": 83,
    "kind": "theorem"
   },
+  "LDL.isLowerTriangular_lower": {
+   "file": "Mathlib/Analysis/Matrix/LDL.lean",
+   "module": "Mathlib.Analysis.Matrix.LDL",
+   "line": 111,
+   "end": 112,
+   "start": 111,
+   "kind": "theorem"
+  },
+  "LDL.lower_conj_diag": {
+   "file": "Mathlib/Analysis/Matrix/LDL.lean",
+   "module": "Mathlib.Analysis.Matrix.LDL",
+   "line": 116,
+   "end": 120,
+   "start": 114,
+   "kind": "theorem"
+  },
   "LSeries": {
    "file": "Mathlib/NumberTheory/LSeries/Basic.lean",
    "module": "Mathlib.NumberTheory.LSeries.Basic",
@@ -83959,6 +83991,14 @@
    "end": 1031,
    "start": 1018,
    "kind": "def"
+  },
+  "LinearIsometryEquiv.reflections_generate_dim": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
+   "line": 228,
+   "end": 231,
+   "start": 224,
+   "kind": "theorem"
   },
   "LinearIsometryEquiv.symm_conjStarAlgEquiv_apply_apply": {
    "file": "Mathlib/Analysis/InnerProductSpace/Adjoint.lean",
@@ -88867,6 +88907,14 @@
    "start": 124,
    "kind": "def"
   },
+  "Matrix.Hessenberg.Similarity": {
+   "file": "Mathlib/LinearAlgebra/Matrix/Hessenberg/Similarity.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.Hessenberg.Similarity",
+   "line": 40,
+   "end": 50,
+   "start": 33,
+   "kind": "structure"
+  },
   "Matrix.Hessenberg.Similarity.charpoly_eq": {
    "file": "Mathlib/LinearAlgebra/Matrix/Hessenberg/Similarity.lean",
    "module": "Mathlib.LinearAlgebra.Matrix.Hessenberg.Similarity",
@@ -89433,6 +89481,14 @@
    "line": 202,
    "end": 214,
    "start": 201,
+   "kind": "theorem"
+  },
+  "Matrix.PosDef.mul_conjTranspose_self": {
+   "file": "Mathlib/LinearAlgebra/Matrix/PosDef.lean",
+   "module": "Mathlib.LinearAlgebra.Matrix.PosDef",
+   "line": 556,
+   "end": 560,
+   "start": 556,
    "kind": "theorem"
   },
   "Matrix.PosDef.smul": {
@@ -90666,6 +90722,14 @@
    "line": 143,
    "end": 144,
    "start": 141,
+   "kind": "theorem"
+  },
+  "Matrix.frobenius_norm_map_eq": {
+   "file": "Mathlib/Analysis/Matrix/Normed.lean",
+   "module": "Mathlib.Analysis.Matrix.Normed",
+   "line": 631,
+   "end": 633,
+   "start": 630,
    "kind": "theorem"
   },
   "Matrix.fromBlocks_eq_of_invertible₁₁": {
@@ -113407,6 +113471,14 @@
     ]
    ]
   },
+  "NormedRing.inverse_add_norm_diff_second_order": {
+   "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.Units",
+   "line": 176,
+   "end": 180,
+   "start": 175,
+   "kind": "theorem"
+  },
   "NormedRing.inverse_continuousAt": {
    "file": "Mathlib/Analysis/Normed/Ring/Units.lean",
    "module": "Mathlib.Analysis.Normed.Ring.Units",
@@ -122780,6 +122852,14 @@
    "start": 171,
    "kind": "theorem"
   },
+  "Polynomial.coeff_shiftedLegendre": {
+   "file": "Mathlib/RingTheory/Polynomial/ShiftedLegendre.lean",
+   "module": "Mathlib.RingTheory.Polynomial.ShiftedLegendre",
+   "line": 84,
+   "end": 88,
+   "start": 82,
+   "kind": "theorem"
+  },
   "Polynomial.content": {
    "file": "Mathlib/RingTheory/Polynomial/Content.lean",
    "module": "Mathlib.RingTheory.Polynomial.Content",
@@ -123124,6 +123204,14 @@
    "line": 354,
    "end": 377,
    "start": 354,
+   "kind": "theorem"
+  },
+  "Polynomial.factorial_mul_shiftedLegendre_eq": {
+   "file": "Mathlib/RingTheory/Polynomial/ShiftedLegendre.lean",
+   "module": "Mathlib.RingTheory.Polynomial.ShiftedLegendre",
+   "line": 46,
+   "end": 80,
+   "start": 43,
    "kind": "theorem"
   },
   "Polynomial.factorial_smul_hasseDeriv": {
@@ -123681,6 +123769,14 @@
    "end": 316,
    "start": 311,
    "kind": "theorem"
+  },
+  "Polynomial.shiftedLegendre": {
+   "file": "Mathlib/RingTheory/Polynomial/ShiftedLegendre.lean",
+   "module": "Mathlib.RingTheory.Polynomial.ShiftedLegendre",
+   "line": 40,
+   "end": 41,
+   "start": 37,
+   "kind": "def"
   },
   "Polynomial.signVariations": {
    "file": "Mathlib/Algebra/Polynomial/RuleOfSigns.lean",
@@ -147181,6 +147277,14 @@
    "start": 350,
    "kind": "instance"
   },
+  "Submodule.det_reflection": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Projection/FiniteDimensional.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional",
+   "line": 59,
+   "end": 72,
+   "start": 58,
+   "kind": "theorem"
+  },
   "Submodule.disjoint_ker_of_finrank_le": {
    "file": "Mathlib/LinearAlgebra/Dimension/RankNullity.lean",
    "module": "Mathlib.LinearAlgebra.Dimension.RankNullity",
@@ -148134,6 +148238,14 @@
    "line": 144,
    "end": 146,
    "start": 143,
+   "kind": "theorem"
+  },
+  "Submodule.reflection_orthogonalComplement_singleton_eq_neg": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Projection/Reflection.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Projection.Reflection",
+   "line": 154,
+   "end": 155,
+   "start": 153,
    "kind": "theorem"
   },
   "Submodule.reflection_orthogonal_apply": {

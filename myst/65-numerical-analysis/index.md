@@ -1,5 +1,5 @@
 ---
-description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: its sub-areas and subjects, Bézier and B-spline curves, quadrature, and numerical methods for differential equations."
+description: "Numerical analysis, the area 65-XX of MSC2020 in ModernMath: Bézier and B-spline curves, quadrature, condition numbers, the QR algorithm, and methods for differential equations."
 ---
 
 (sec-about-numerical-analysis)=
@@ -22,9 +22,10 @@ in it. Permanent tags assigned in this area begin with ZE.
   design, special functions, numerical differentiation, and quadrature formulas.
 * [65Exx Numerical methods in complex analysis (potential theory, etc.)](https://modernmath.com/msc/65Exx/):
   numerical methods in complex analysis, potential theory, and conformal mapping.
-* [65Fxx Numerical linear algebra](https://modernmath.com/msc/65Fxx/): direct and
-  iterative methods for linear systems, eigenvalues, orthogonalization, conditioning,
-  sparse and low-rank matrices, and matrix functions.
+* [65Fxx Numerical linear algebra](https://modernmath.com/msc/65Fxx/): condition
+  numbers and rounding errors, the power method and the QR algorithm for eigenvalues,
+  direct and iterative methods for linear systems, orthogonalization, sparse and low-rank
+  matrices, and matrix functions.
 * [65Gxx Error analysis and interval analysis](https://modernmath.com/msc/65Gxx/):
   roundoff errors, interval arithmetic, and algorithms that verify their results.
 * [65Hxx Nonlinear algebraic or transcendental equations](https://modernmath.com/msc/65Hxx/):

@@ -513,3 +513,307 @@ thm:stability-of-gauss-and-radau-methods:
       methods with one and with two stages. More stages, the determinants, A-stability, and
       L-stability are not covered.
     checked: 2027-01-02
+
+
+# 03-condition-number
+prop:comparison-of-matrix-norms:
+  - decl: Matrix.frobenius_norm_map_eq
+    match: partial
+    note: >-
+      The Frobenius norm does not change if a map that preserves the norm is applied to the entries. For the absolute value
+      this is ‖ |A| ‖_F = ‖A‖_F in (4).
+    checked: 2027-01-02
+  - decl: [Matrix.l2_opNorm_le_sqrt_mul_of_row_col_sum_le, Matrix.l2_opNorm_le_of_norm_apply_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the finite Schur test: if the sums of the absolute values in the rows are at most r and
+      those in the columns at most c, the Euclidean operator norm is at most √(r c). This is (1). The second is the first
+      claim of (4) for the Euclidean operator norm. The items (2) and (3) and the other claims of (4) are not part of
+      these declarations.
+    checked: 2027-01-02
+  - decl: [LinearMap.norm_toContinuousLinearMap_le_frobenius, LinearMap.frobenius_le_sqrt_finrank_mul_norm_toContinuousLinearMap]
+    source: tauceti
+    match: partial
+    note: >-
+      For a linear map A from E to F between finite-dimensional inner product spaces, ‖A‖ ≤ ‖A‖_F ≤ √(dim E) ‖A‖. In (2)
+      the rank stands in the place of the dimension of E, which is the number of columns.
+    checked: 2027-01-02
+  - decl: Matrix.linfty_opNorm_map_eq
+    source: tauceti
+    match: partial
+    note: >-
+      The same for the operator norm of the maximum norms. For the absolute value this is ‖ |A| ‖_∞ = ‖A‖_∞ in (4), and for
+      the transpose it is the claim on ‖·‖₁.
+    checked: 2027-01-02
+
+def:condition-number:
+  - decl: [TauCeti.conditionNumber, TauCeti.conditionNumber_def]
+    source: tauceti
+    match: definition
+    note: >-
+      The condition number ‖a‖ ‖a⁻¹‖ of an element of a normed ring, which is 0 if a is not invertible. For the ring of
+      matrices, or of linear maps, with an operator norm this is the condition number of this page.
+    checked: 2027-01-02
+
+prop:properties-of-the-condition-number:
+  - decl: TauCeti.one_le_conditionNumber
+    source: tauceti
+    match: partial
+    note: >-
+      An invertible element of a normed ring with ‖1‖ = 1 has condition number at least 1. This is the first claim of (1).
+      The other claims are not part of the declaration.
+    checked: 2027-01-02
+  - decl: [LinearMap.minimalStretch_def, LinearMap.isLeast_minimalStretch, LinearMap.minimalStretch_mul_norm_symm,
+      LinearMap.minimalStretch_eq_norm_iff, Matrix.l2_opNorm_eq_singularValues_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      For the Euclidean norm, as for all maps between finite-dimensional inner product spaces: the least singular value s_n(A)
+      is the minimum of ‖A x‖ for ‖x‖ = 1, and s_n(A) ‖A⁻¹‖ = 1 if A is invertible. The norm of A is s_1(A). So
+      κ₂(A) = s_1(A)/s_n(A) is the quotient in (2). Further s_n(A) = ‖A‖ only if A is 0 or a multiple of an isometry, which
+      is the case κ₂(A) = 1 in (3). Other norms, the other claims of (3), and (4) are not treated.
+    checked: 2027-01-02
+
+thm:distance-to-the-singular-matrices:
+  - decl: [ContinuousLinearMap.isLeast_norm_of_not_isUnit_add, ContinuousLinearMap.isGLB_norm_of_not_isUnit_add]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the formula for the minimum, for an invertible linear map A of a normed space of finite
+      dimension over ℝ or ℂ that is not 0: the least norm of Δ for which A + Δ is not invertible is ‖A⁻¹‖⁻¹. The second says
+      that this number is the infimum for every Banach space that is not 0. That the minimum is attained by a map of rank 1
+      is not stated.
+    checked: 2027-01-02
+
+thm:perturbation-of-linear-systems:
+  - decl: [ContinuousLinearMap.norm_sub_le_of_perturbed_system, ContinuousLinearMap.norm_sub_div_norm_le_of_perturbed_system]
+    source: tauceti
+    match: partial
+    note: >-
+      The estimate in (1) and the first estimate in (2), for a continuous linear map A of a normed space that is invertible
+      and a solution y of the perturbed system. That A + E is invertible and the sharpness in (3) are not part of these
+      declarations.
+    checked: 2027-01-02
+  - decl: NormedRing.isUnit_add_of_norm_inv_mul_lt_one
+    source: tauceti
+    match: partial
+    note: >-
+      If A is a unit of a normed ring in which geometric series converge, and ‖A⁻¹E‖ < 1, then A + E is a unit. For the
+      matrices with an operator norm this is the invertibility of A + E.
+    checked: 2027-01-02
+
+thm:perturbation-of-the-inverse-matrix:
+  - decl: NormedRing.inverse_add_norm_diff_second_order
+    match: related
+    note: >-
+      In a complete normed ring, (x + t)⁻¹ - x⁻¹ + x⁻¹ t x⁻¹ is O(‖t‖²) for an invertible element x and t → 0. The proof of
+      (2) uses this expansion. The estimate in (1) and the limit in (2) are not stated there.
+    checked: 2027-01-02
+  - decl: [NormedRing.isUnit_add_of_norm_inv_mul_lt_one, NormedRing.norm_inverse_add_mul_sub_one_le]
+    source: tauceti
+    match: partial
+    note: >-
+      For a unit A of a normed ring in which geometric series converge, and ‖A⁻¹E‖ < 1: A + E is a unit, and
+      ‖(A + E)⁻¹A − 1‖ ≤ ‖A⁻¹E‖ / (1 − ‖A⁻¹E‖). Multiplication by A⁻¹ gives the first estimate in (1). The limit in (2) is
+      not stated.
+    checked: 2027-01-02
+
+thm:error-and-residual:
+  - decl: ContinuousLinearMap.isUnit_and_norm_inverse_sub_le
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2), for linear maps A and C of a normed space of finite dimension: if ‖1 - C A‖ < 1, then A and C are
+      invertible, and ‖A⁻¹b - y‖ ≤ ‖C(b - A y)‖ / (1 - ‖1 - C A‖). Item (1) is not part of the declaration.
+    checked: 2027-01-02
+
+def:skeel-condition-number:
+  - decl: [Matrix.skeelCond, Matrix.skeelCondMat]
+    source: tauceti
+    match: partial
+    note: >-
+      cond(A, x) and cond(A) for a real square matrix A, with the maximum norm of vectors and its operator norm. They are 0
+      if A is not invertible, and cond(A, 0) = 0. Complex matrices, which this page also allows, are not treated.
+    checked: 2027-01-02
+
+thm:componentwise-perturbation:
+  - decl: [Matrix.skeelCond_le_skeelCondMat, Matrix.skeelCondMat_le_conditionNumber, Matrix.skeelCond_diagonal_mul,
+      Matrix.skeelCondMat_diagonal_mul, Matrix.isLeast_conditionNumber_diagonal_mul, Matrix.norm_sub_le_of_componentwise]
+    source: tauceti
+    match: partial
+    note: >-
+      For real matrices: the first two declarations are the first two inequalities in (1), the next two are the invariance
+      under the multiplication of the rows by numbers that are not 0, the fifth is (2), and the last is the first estimate
+      in (3). The inequality cond(A) ≥ 1, the invertibility of A + E, and the last estimate in (3) are not part of these
+      declarations.
+    checked: 2027-01-02
+
+def:standard-model-of-rounded-arithmetic:
+  - decl: [TauCeti.HasRelativeError, TauCeti.roundingGamma]
+    source: tauceti
+    match: partial
+    note: >-
+      HasRelativeError u x y says that y = x (1 + δ) for a number δ with |δ| ≤ u. This is the condition that the model
+      imposes on the result of each operation. roundingGamma u n is the number γ_n = n u / (1 - n u). A computation that is
+      carried out in the model is not defined there. For trees of additions this is FreeAddMagma.HasStableEvaluation.
+    checked: 2027-01-02
+
+lem:products-of-rounding-factors:
+  - decl: [TauCeti.hasRelativeError_prod_zpow, TauCeti.roundingGamma_add_add_mul_le, TauCeti.natCast_mul_roundingGamma_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is (1), and the other two are the two inequalities in (2). Item (3) is not part of these
+      declarations.
+    checked: 2027-01-02
+  - decl: FreeAddMagma.exists_roundedEval_eq_sum_map_leaves_mul
+    source: tauceti
+    match: related
+    note: >-
+      A sum that is computed along a binary tree of additions with rounding, without products, is the exact sum of numbers
+      x_i (1 + ε_i) with |ε_i| ≤ γ_d, where d is the depth of the tree. Item (3) concerns sums of products.
+    checked: 2027-01-02
+
+ex:hilbert-matrix:
+  - decl: [Polynomial.shiftedLegendre, Polynomial.coeff_shiftedLegendre, Polynomial.factorial_mul_shiftedLegendre_eq]
+    match: partial
+    note: >-
+      The shifted Legendre polynomial is (-1)^k p_k, with the formula for the coefficients and the formula with the k-th
+      derivative. The Hilbert matrix and the integrals are not treated there.
+    checked: 2027-01-02
+
+# 04-power-iteration
+thm:convergence-of-the-power-method:
+  - decl: [Module.End.exists_norm_inv_pow_smul_pow_apply_sub_le, Module.End.exists_tendsto_inv_pow_smul_pow_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      For an endomorphism T of a finite-dimensional complex normed space with a semisimple eigenvalue λ ≠ 0 and a number r
+      with |μ| < r |λ| for all other eigenvalues μ, the vectors λ⁻ᵏ Tᵏ v converge to the component u of v in the eigenspace
+      with an error of at most C rᵏ, and u ≠ 0 exactly if v is not in the sum of the other generalised eigenspaces. The
+      theorem of this page has the factor k^(m−1) (ρ/|λ|)ᵏ and the bound for the numbers μ_k in addition.
+      The vectors are not normalised there, and the decomposition in (1) is not stated.
+    checked: 2027-01-02
+
+thm:power-method-for-normal-matrices:
+  - decl: [LinearMap.norm_starProjection_mul_norm_pow_apply_sub_le, ContinuousLinearMap.sq_norm_mul_norm_rayleigh_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Both are for a linear map T of a finite-dimensional inner product space over ℝ or ℂ with an orthonormal basis of
+      eigenvectors. The first is the inequality for the tangents, multiplied by the denominators. The second is the
+      inequality |ϱ(x) − λ| ≤ c sin² θ for the Rayleigh quotient ϱ(x), if c is a bound for the distances of λ from the other
+      eigenvalues. For c = |λ| + ρ this is the first bound for μ_k. The last inequality is not stated.
+    checked: 2027-01-02
+
+thm:inverse-iteration:
+  - decl: ContinuousLinearMap.sub_mul_norm_starProjection_mul_norm_inverse_apply_sub_le
+    source: tauceti
+    match: partial
+    note: >-
+      One step of inverse iteration for a map with an orthonormal basis of eigenvectors: the tangent is multiplied by at
+      most |λ − σ| / (δ − |λ − σ|), where σ is the shift and δ is at most the distance of λ from the other eigenvalues. The
+      factor of (2) is |λ − σ| / d, where d is the distance of σ from the other eigenvalues, and d ≥ δ − |λ − σ|. The items
+      (1) and (3) are not part of the declaration.
+    checked: 2027-01-02
+  - decl: [LinearMap.norm_starProjection_mul_norm_pow_apply_sub_le, Module.End.exists_norm_inv_pow_smul_pow_apply_sub_le]
+    source: tauceti
+    match: partial
+    note: >-
+      Inverse iteration is the power method for (A − μ)⁻¹, and these are theorems on the power method. For this map the first
+      declaration, with ρ = |λ − μ|/d, is (2), multiplied by the denominators of the tangents. The second gives the
+      convergence in (1) without the normalisation and with an error of at most C rᵏ for every r > |λ − μ|/d. The bound for
+      the Rayleigh quotients and (3) are not stated.
+    checked: 2027-01-02
+
+thm:rayleigh-quotient-iteration:
+  - decl: [ContinuousLinearMap.sq_norm_mul_norm_rayleigh_sub_le, LinearMap.sub_mul_norm_starProjection_mul_norm_sub_le_of_sub_smul_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the bound |μ_k − λ| ≤ D sin² θ_k for a map with an orthonormal basis of eigenvectors. The
+      second bounds the tangent after a step (T − σ) y = x by |λ − σ| / (δ − |λ − σ|) times the tangent before it. With
+      σ = μ_k the two give the step of the proof. The iteration and its order of convergence are not stated.
+    checked: 2027-01-02
+
+thm:subspace-iteration:
+  - decl: [Module.End.exists_projectionGap_map_pow_dominantSubspace_le, Module.End.exists_projectionGap_map_pow_le]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is item (1) with a bound C rᵏ: α > 0 separates the absolute values of the eigenvalues, the
+      dominant subspace belongs to those with |μ| ≥ α, and |μ| < r α is supposed for the others. So r > |λₚ₊₁/λₚ| is
+      possible in the place of the power of k.
+      The second bounds the distance by a constant times the product of the norms of the powers of the restriction to the
+      other invariant subspace and of the inverse of the restriction to the dominant one, as in the proof. That all S_k have
+      the dimension p, and the items (2), (3), and (4), are not part of these declarations.
+    checked: 2027-01-02
+  - decl: Submodule.projectionGap_eq_directedProjectionGap_of_finrank_eq
+    source: tauceti
+    match: related
+    note: >-
+      For two subspaces U and V of the same finite dimension ‖P_U − P_V‖ = ‖(1 − P_V) P_U‖. This is the first step of the
+      proof.
+    checked: 2027-01-02
+
+def:qr-algorithm:
+  - decl: [TauCeti.IsShiftedQRIteration, TauCeti.IsQRIteration]
+    source: tauceti
+    match: definition
+    note: >-
+      The first structure says that sequences of matrices B, Q, R belong to a QR algorithm for A with the shifts s, for an
+      arbitrary choice of the QR factorisations. The second is the case without shifts. Both are for matrices over a
+      commutative star ring (the second over a star semiring), with a finite index set.
+    checked: 2027-01-02
+
+prop:accumulated-factors-of-the-qr-algorithm:
+  - decl: [TauCeti.IsShiftedQRIteration.accumulatedQ_mem_unitary, TauCeti.IsShiftedQRIteration.eq_conjTranspose_mul_mul, TauCeti.IsShiftedQRIteration.accumulatedR_sub_smul_one_eq_mul, TauCeti.IsShiftedQRIteration.isUpperTriangular_accumulatedR, TauCeti.IsQRIteration.pow_eq_accumulatedQ_mul_accumulatedR]
+    source: tauceti
+    match: partial
+    note: >-
+      The first two declarations are (1), and the last three are (2). Item (3) on the last column is not part of them.
+    checked: 2027-01-02
+
+prop:reduction-to-hessenberg-form:
+  - decl: [Matrix.IsUpperHessenberg, Matrix.Hessenberg.Similarity, Matrix.Hessenberg.Similarity.charpoly_eq]
+    match: related
+    note: >-
+      The predicate for upper Hessenberg matrices, and a structure that consists of a permutation σ, a lower triangular matrix
+      L with a diagonal without zeros, and an upper Hessenberg matrix H with A_σ L = L H, where A_σ is A with permuted rows and
+      columns. Then A and H have the same characteristic polynomial. The transformation is not unitary, and the existence of H
+      is not stated.
+    checked: 2027-01-02
+
+prop:deflation:
+  - decl: [Matrix.charpoly_fromBlocks_zero₂₁, Matrix.det_add_replicateCol_mul_replicateRow]
+    match: related
+    note: >-
+      The characteristic polynomial of a block triangular matrix is the product of those of the diagonal blocks. This is used
+      in (1) and (2). The second declaration is the formula det(A + u vᵀ) = det A · (1 + vᵀ A⁻¹ u) for an invertible matrix A,
+      from which (1) also follows.
+    checked: 2027-01-02
+  - decl: Matrix.charpoly_add_vecMulVec_of_mulVec_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The formula in (1), over a commutative ring: if A u = λ u, then (t − λ) χ(t) for the matrix A + u yᵀ is
+      (t − λ − yᵀu) times the characteristic polynomial of A. Here y = c w̄, and yᵀu = c. That normal matrices remain normal,
+      and the items (2), (3), and (4), are not part of the declaration.
+    checked: 2027-01-02
+
+ex:ranking-of-pages:
+  - decl: Matrix.charpoly_add_vecMulVec_of_mulVec_eq_smul
+    source: tauceti
+    match: partial
+    note: >-
+      For the matrix α S, its eigenvector e with the eigenvalue α, and the row (1 − α) w, the declaration gives
+      (t − α) χ_G(t) = (t − 1) χ(t), where χ is the characteristic polynomial of α S. This is (3).
+    checked: 2027-01-02
+  - decl: Matrix.hasSum_pow_smul_of_mem_rowStochastic
+    source: tauceti
+    match: related
+    note: >-
+      For a real row stochastic matrix P and |c| < 1 the series of the matrices cᵏ Pᵏ converges to (1 − c P)⁻¹. So the row π
+      in (1) is (1 − α) w (1 − α S)⁻¹.
+    checked: 2027-01-02

@@ -288,6 +288,9 @@ stem	primary	secondary	note
 15-linear-algebra/34-eigenvalue-inequalities	15A42	15A18	eigenvalues (15A18)
 15-linear-algebra/36-singular-value-decomposition	15A18	15A23 65F55	matrix factorisations (15A23); low-rank approximation and singular value decomposition in numerical linear algebra (65F55)
 15-linear-algebra/37-moore-penrose-inverse	15A09	65F20	numerical solutions to overdetermined systems, pseudoinverses (65F20)
+15-linear-algebra/39-lu-factorisation	15A23	65F05 65G50	direct methods for linear systems (65F05); rounding errors (65G50)
+15-linear-algebra/40-qr-factorisation	15A23	65F25 65G50	orthogonalisation in numerical linear algebra (65F25); rounding errors (65G50)
+15-linear-algebra/41-m-matrices	15B48	65F10	iterative methods for linear systems (65F10)
 15-linear-algebra/05-bilinear-forms	15A63	11E39 15A21	normal forms of alternating forms (15A21)
 15-linear-algebra/30-sesquilinear-forms	15A63	11E39	Hermitian forms (11E39)
 15-linear-algebra/06-quadratic-forms	15A63	11E04 11E10	forms over ordered fields (11E10)
@@ -1319,6 +1322,8 @@ stem	primary	secondary	note
 65-numerical-analysis/07-runge-kutta-methods	65L06	65L05	Runge–Kutta methods; initial value problems (65L05)
 65-numerical-analysis/08-linear-multistep-methods	65L06	65L20 39A06	multistep methods; stability and convergence of numerical methods (65L20); linear difference equations (39A06)
 65-numerical-analysis/09-absolute-stability	65L04	65L20 65L06	stiff equations; stability and convergence of numerical methods (65L20); multistep and Runge–Kutta methods (65L06)
+65-numerical-analysis/03-condition-number	65F35	15A12 15A60	conditioning of matrices (15A12); norms of matrices (15A60)
+65-numerical-analysis/04-power-iteration	65F15	15A18	computation of eigenvalues and eigenvectors; eigenvalues of matrices (15A18)
 68-computer-science/01-quantum-query-models	68Q12	81P68	parallel and adaptive queries
 68-computer-science/02-quantum-query-complexity	68Q17	68Q12 81P68	worst-case query bounds
 68-computer-science/03-nondeterministic-polynomial-time	68Q15	68Q17 03D15	complete problems (68Q17); hierarchies of computability and definability (03D15)

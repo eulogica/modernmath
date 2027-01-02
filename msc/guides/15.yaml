@@ -35,7 +35,10 @@
       bases of a space have the same number of elements, its dimension. A linear map between
       spaces with finite bases is given by a
       [matrix](15-linear-algebra/13-matrices-of-linear-maps), and a system of linear equations
-      is solved by [Gaussian elimination](15-linear-algebra/14-gaussian-elimination).
+      is solved by [Gaussian elimination](15-linear-algebra/14-gaussian-elimination), which
+      writes the matrix as a product of two triangular matrices, its
+      [LU factorisation](15-linear-algebra/39-lu-factorisation). In the
+      [QR factorisation](15-linear-algebra/40-qr-factorisation) one factor is unitary.
     - >-
       The [determinant](15-linear-algebra/02-determinants) of a square matrix is a polynomial
       in its entries that decides whether the matrix is invertible. A linear map from a
@@ -125,7 +128,7 @@
           about: The algebra of a quadratic form.
 15Bxx:
   title: Special matrices
-  topics: positive definite, nonnegative, stochastic, and Hadamard matrices
+  topics: positive definite, nonnegative, stochastic, Hadamard, and M-matrices
   description: >-
     Special matrices: Hermitian, positive definite, permutation, stochastic, nonnegative,
     circulant, Hadamard, totally unimodular, and totally nonnegative.
@@ -138,7 +141,9 @@
       Neumann theorem these matrices are the convex combinations of the permutation matrices.
       The [Perron–Frobenius theorem](15-linear-algebra/35-perron-frobenius-theorem) says that
       every square matrix with nonnegative entries has an eigenvector with nonnegative entries
-      whose eigenvalue is the spectral radius.
+      whose eigenvalue is the spectral radius. An
+      [M-matrix](15-linear-algebra/41-m-matrices) has no positive entries outside the diagonal,
+      and its inverse has nonnegative entries.
     - >-
       In a [circulant matrix](15-linear-algebra/27-circulant-and-hadamard-matrices) every row
       is the row above it, moved cyclically by one place, and in a Hadamard matrix the entries
