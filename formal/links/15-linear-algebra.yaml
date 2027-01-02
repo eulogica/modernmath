@@ -6384,3 +6384,118 @@ thm:iterations-for-positive-definite-matrices:
       If all diagonal entries of a matrix over a normed field are different from 0 and the powers of the iteration matrix
       tend to 0, then |1 - ω| < 1. This is the consequence in (4).
     checked: 2027-01-02
+
+# 40-qr-factorisation
+def:qr-factorisation:
+  - decl: Matrix.IsReducedQR
+    source: tauceti
+    match: definition
+    note: >-
+      The reduced QR factorisation of a real or complex matrix with any finite set of rows and n columns. The factorisation with
+      a square unitary matrix is not a definition there, but the conclusion of Matrix.exists_unitary_mul_upperTrapezoidal.
+    checked: 2027-01-02
+
+thm:existence-and-uniqueness-of-the-qr-factorisation:
+  - decl: [Matrix.exists_unitary_mul_upperTrapezoidal, Matrix.exists_isReducedQR]
+    source: tauceti
+    match: partial
+    note: >-
+      The existence in (1): every real or complex m × n matrix is a unitary matrix times an upper trapezoidal one, and for
+      n ≤ m it has a reduced QR factorisation. That the diagonal entries can be nonnegative is not stated.
+    checked: 2027-01-02
+  - decl: [Matrix.existsUnique_isReducedQR, Matrix.IsReducedQR.eq_of_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The first sentence of (3): for rank n there is exactly one reduced QR factorisation with positive diagonal entries of R. The
+      second declaration is the uniqueness without the hypothesis on the rank. The description of the other factorisations
+      is not stated.
+    checked: 2027-01-02
+  - decl: [Matrix.IsReducedQR.det_ne_zero, Matrix.IsReducedQR.range_toEuclideanLin_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      A part of (2): for rank n the matrix R is invertible, and the columns of Q and of A span the same subspace. The
+      statement for the first k columns is not there.
+    checked: 2027-01-02
+
+prop:qr-factorisation-gram-schmidt-and-cholesky:
+  - decl: Matrix.IsReducedQR.transpose_eq_cholesky
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for real matrices: if the diagonal entries of R are positive, Rᵀ is the Cholesky factor of Aᵀ A.
+    checked: 2027-01-02
+  - decl: InnerProductSpace.gramSchmidtOrthonormalBasis_inv_isUpperTriangular
+    match: related
+    note: >-
+      For as many vectors as the dimension of the space, the matrix of their coefficients for the orthonormal basis of the
+      Gram–Schmidt process is upper triangular. This is the matrix R of a square matrix.
+    checked: 2027-01-02
+  - decl: [InnerProductSpace.inner_gramSchmidtNormed_eq_norm, InnerProductSpace.gramSchmidtOrthonormalBasis_det_eq_prod_norm]
+    source: tauceti
+    match: partial
+    note: >-
+      The inner product of a vector with its normalised Gram–Schmidt vector is the norm of the vector of the process that is not
+      normalised, and the determinant for the orthonormal basis of the process is the product of these norms. This is the formula for r_jj in (1),
+      and (3) up to the change of the orthonormal basis.
+    checked: 2027-01-02
+
+def:householder-reflection:
+  - decl: [Matrix.unitaryGroupOf.reflection, Matrix.unitaryGroupOf.val_reflection]
+    source: tauceti
+    match: definition
+    note: >-
+      The reflection in v for a Hermitian matrix A, with the matrix 1 - (2 / ⟨v, v⟩) v v* A. For A = 1 this is the Householder
+      reflection. The vector v = 0 is admitted and gives the unit matrix.
+    checked: 2027-01-02
+
+prop:properties-of-householder-reflections:
+  - decl: [Matrix.unitaryGroupOf.reflection_mul_reflection, Matrix.unitaryGroupOf.conjTranspose_val_reflection_one,
+      Matrix.unitaryGroupOf.reflection_mulVec_self, Matrix.unitaryGroupOf.reflection_mulVec_of_dotProduct_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) without the determinant: the matrix is its own inverse, Hermitian, and unitary by its type, it maps v to -v, and it
+      fixes the vectors orthogonal to v. That it fixes no other vectors is not stated.
+    checked: 2027-01-02
+  - decl: Matrix.unitaryGroupOf.reflection_add_smul_single_mulVec
+    source: tauceti
+    match: partial
+    note: >-
+      The first formula in (3), for an arbitrary coordinate in place of the first one and for every vector x: the reflection in
+      x + ω ‖x‖ e maps x to -ω ‖x‖ e.
+    checked: 2027-01-02
+  - decl: [Submodule.reflection_sub, Submodule.reflection_orthogonalComplement_singleton_eq_neg]
+    match: partial
+    note: >-
+      For vectors v and w of equal norm in a real inner product space, the reflection in the hyperplane orthogonal to v - w maps
+      v to w. This is one direction of (2) for real vectors. The second declaration is H_v v = -v, over ℝ or ℂ.
+    checked: 2027-01-02
+
+thm:unitary-matrices-as-products-of-reflections:
+  - decl: LinearIsometryEquiv.reflections_generate_dim
+    match: related
+    note: >-
+      The theorem for real orthogonal maps, which is mentioned after the theorem: every linear isometry of a real inner
+      product space of dimension n is a product of at most n reflections.
+    checked: 2027-01-02
+
+thm:least-squares-by-qr-factorisation:
+  - decl: [Matrix.isLeastSquares_toEuclideanLin_iff_of_isReducedQR, Matrix.isLeastSquares_toEuclideanLin_iff_of_eq_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) without the value of the minimum: for a reduced QR factorisation with an invertible matrix R the only minimal
+      vector is R⁻¹ Q* b. In the second declaration R need not be triangular.
+    checked: 2027-01-02
+
+thm:sensitivity-of-the-qr-factorisation:
+  - decl: ContDiffAt.gramSchmidtNormed
+    source: tauceti
+    match: partial
+    note: >-
+      The normalised Gram–Schmidt vectors are as often differentiable as functions of real variables as the given vectors, where these are
+      linearly independent. This is the first claim of (1) for the columns of Q. The formulas for the derivatives and
+      the bounds are not stated.
+    checked: 2027-01-02
