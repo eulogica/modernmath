@@ -74,8 +74,8 @@ value for $\lambda>0$.
 
 (2) $\ell_x(r)=n\log r-rn\bar x$ has the derivative $\frac nr-n\bar x$, which is positive for $r<\frac1{\bar x}$ and negative for $r>\frac1{\bar x}$.
 
-(3) Since $\sum_i(x_i-m)^2=q+n(\bar x-m)^2$, we have $-2\ell_x(m,v)=n\log(2\pi v)+\frac{q+n(\bar x-m)^2}v$. For every $v$ this is smallest for $m=\bar x$, and only
-there. The derivative of $n\log v+\frac qv$ is $\frac{nv-q}{v^2}$. So for $q>0$ the function has its only minimum at $v=\frac qn$. For $q=0$ the function
+(3) By {prf:ref}`prop-sums-of-squares`(1) $\sum_i(x_i-m)^2=q+n(\bar x-m)^2$, and so $-2\ell_x(m,v)=n\log(2\pi v)+\frac{q+n(\bar x-m)^2}v$. For every $v$ this is
+smallest for $m=\bar x$, and only there. The derivative of $n\log v+\frac qv$ is $\frac{nv-q}{v^2}$. So for $q>0$ the function has its only minimum at $v=\frac qn$. For $q=0$ the function
 $n\log v$ has no minimum.
 
 (4) The likelihood is $\theta^{-n}$ if $\theta\geq\max_ix_i$, and $0$ otherwise. In the second case it is $1$ if $\theta\leq x_i\leq\theta+1$ for all $i$, and $0$ otherwise.
@@ -363,7 +363,7 @@ by {prf:ref}`thm-slutsky`(2), applied to the pairs $(Z_n,\varepsilon(T_n))$. The
 (2) Let $H=\nabla^2\varphi(\theta)$, and let $\varphi(y)-\varphi(\theta)=\frac12(y-\theta)\cdot H(y-\theta)+|y-\theta|^2\,\varepsilon(y)$ with $\varepsilon(\theta)=0$. We show that $\varepsilon$ is continuous at
 $\theta$. Let $c>0$. Since $\nabla\varphi(\theta)=0$ and $\nabla\varphi$ is differentiable at $\theta$ with the derivative $H$, there is $\delta>0$ with
 $|\nabla\varphi(y)-H(y-\theta)|\leq c|y-\theta|$ for $|y-\theta|<\delta$. The function $u(y)=\varphi(y)-\frac12(y-\theta)\cdot H(y-\theta)$ has the gradient
-$\nabla\varphi(y)-H(y-\theta)$, because $H$ is symmetric. By the mean value inequality $|u(y)-u(\theta)|\leq c|y-\theta|^2$, that is, $|\varepsilon(y)|\leq c$ for $|y-\theta|<\delta$. So as in
+$\nabla\varphi(y)-H(y-\theta)$, because $H$ is symmetric ({prf:ref}`thm-symmetric-second-derivative`(2)). By the mean value inequality $|u(y)-u(\theta)|\leq c|y-\theta|^2$, that is, $|\varepsilon(y)|\leq c$ for $|y-\theta|<\delta$. So as in
 (1)
 $$
 r_n^2(\varphi(T_n)-\varphi(\theta))=\tfrac12Z_n\cdot HZ_n+|Z_n|^2\,\varepsilon(T_n)\xrightarrow{d}\tfrac12Z\cdot HZ .
@@ -410,8 +410,12 @@ $\hat\theta_n\to\theta$. By the central limit theorem $\sqrt n(M_n-m(\theta))\xr
 :::
 
 For example, the gamma distribution with the shape parameter $a$ and the rate $r$ has the mean $\frac ar$ and the variance $\frac a{r^2}$. Let $\bar x$ be the mean of a sample, and let
-$\hat v=\frac1n\sum_i(x_i-\bar x)^2$, and suppose that $\bar x>0$ and $\hat v>0$. Then the moment estimates for the first two moments are $\hat a=\bar x^2/\hat v$ and $\hat r=\bar x/\hat v$. The maximum
-likelihood estimate of $a$ has no such formula, because $a$ is an argument of the gamma function.
+$\hat v=\frac1n\sum_i(x_i-\bar x)^2$, and suppose that $\bar x>0$ and $\hat v>0$. Then the moment estimates for the first two moments are $\hat a=\bar x^2/\hat v$ and $\hat r=\bar x/\hat v$. For
+a sample of positive numbers that are not all equal the maximum likelihood estimate of $a$ is the solution of the equation
+$$
+\log a-\frac{\Gamma'(a)}{\Gamma(a)}=\log\bar x-\frac1n\sum_{i=1}^n\log x_i ,
+$$
+which is solved numerically. It follows from the two conditions after {prf:ref}`thm-maximum-likelihood-in-exponential-families`, where $r=\frac a{\bar x}$.
 
 :::{prf:example} The uniform model, and superefficiency
 :label: ex-uniform-model-and-superefficiency
@@ -450,35 +454,54 @@ So an estimator can have a smaller asymptotic variance than the bound of the inf
 
 % history
 
-Cramér's book of 1946 treats the limit distributions of functions of sample moments by a Taylor
-expansion (§28.4 of {cite}`Cramer1946`). Billingsley's book has the example of the reciprocal of
-the sample mean of an exponential distribution, and mentions the name delta method (Example 27.2
-of {cite}`Billingsley1995`). Hall and Heyde's book describes the method of moments, which it
-traces to Pearson's system of distributions, and it treats maximum likelihood estimators for
-dependent observations by means of martingales (Sections 6.2 and 6.5 of {cite}`HallHeyde1980`).
-The equation of the method for exponential families is in the book of Robert and Casella (Section
-1.2 of {cite}`RobertCasella2004`).
+Karl Pearson introduced the method of moments, as Cramér reports (p. 497 of {cite}`Cramer1946`).
+In his paper of 1894 the two normal components of a mixture are determined from the first five
+moments of the observations (§§5–6, pp. 80–82 of {cite}`Pearson1894`). Hall and Heyde's book
+describes the method, which it traces to Pearson's system of distributions (Section 6.5 of
+{cite}`HallHeyde1980`), and the equation of the method for exponential families is in the book of
+Robert and Casella (Section 1.2 of {cite}`RobertCasella2004`).
 
-Wald's paper of 1949 proves the consistency of maximum likelihood estimates for a closed set of
-parameters in a Euclidean space, by means of the strong law of large numbers and the expectations
-of the suprema of the log-likelihood over small balls {cite:p}`Wald1949Consistency`. The proof on
-this page follows this idea. Kiefer and Wolfowitz's paper of 1956 has an example of mixtures of
-normal distributions in which the supremum of the likelihood is infinite (§6 of
-{cite}`KieferWolfowitz1956`). Huber's paper of 1967 proves consistency and asymptotic normality
-for the minimisers of general functions of the sample and the parameter, also in the case that the
-true distribution does not belong to the model {cite:p}`Huber1967`.
+Gauss used the method of maximum likelihood in particular cases, and Fisher introduced it as a
+general method in 1912, as Cramér reports (p. 498 of {cite}`Cramer1946`). Fisher's paper of 1922
+calls a number that is proportional to the probability of the observations the likelihood of the
+parameter, and recommends the value with the largest likelihood (p. 310 and pp. 323–324 of
+{cite}`Fisher1922`). Doob's paper of 1934 remarks that the proofs by Fisher and by Hotelling of
+the validity of the method are not rigorous. It treats densities on the real line, and proves a
+theorem on consistency and the asymptotic normality of consistent sequences of maximum likelihood
+estimates (p. 766 and Theorems 5 and 6 of {cite}`Doob1934`). Cramér's book of 1946 proves for a
+real parameter that the likelihood equation has a solution that is consistent and asymptotically
+normal, by a method that it credits to Dugué (§33.3 of {cite}`Cramer1946`).
+
+Wald's paper of 1949 reports a correction to Doob's theorem on consistency, and observes that
+Cramér's result does not give the consistency of the maximum likelihood estimates (p. 595 of
+{cite}`Wald1949Consistency`). It proves the consistency for a closed set of parameters in a
+Euclidean space, by means of the strong law of large numbers and the expectations of the suprema
+of the log-likelihood over small balls. The proof on this page follows this idea. Kiefer and
+Wolfowitz's paper of 1956 has an example of mixtures of normal distributions in which the supremum
+of the likelihood is infinite (§6 of {cite}`KieferWolfowitz1956`). Huber's paper of 1967 proves
+consistency and asymptotic normality for the minimisers of general functions of the sample and the
+parameter, also in the case that the true distribution does not belong to the model
+{cite:p}`Huber1967`. Hall and Heyde treat maximum likelihood estimators for dependent observations
+by means of martingales (Section 6.2 of {cite}`HallHeyde1980`).
+
+Doob's paper of 1935 finds the limit distributions of functions of the first two moments of a
+sample by a Taylor expansion, also in the case that the term of the first order vanishes. It says
+that the $\delta$-method is well known in statistics (pp. 166–168 of {cite}`Doob1935`). Cramér's
+book has the theorem for the moments of a sample (§28.4 of {cite}`Cramer1946`), and Billingsley's
+book has the example of the reciprocal of the sample mean of an exponential distribution (Example
+27.2 of {cite}`Billingsley1995`).
 
 Kullback and Leibler's paper of 1951 defines the relative entropy of two equivalent probability
 measures and proves that it is nonnegative {cite:p}`KullbackLeibler1951`. Polyanskiy and Wu's book
 describes the method of maximum likelihood as the minimisation of a relative entropy, and sketches
 the asymptotic normality (Section 29.3 of {cite}`PolyanskiyWu2024`). Chernoff's paper of 1956 is a
-survey of the theory of large samples; it describes an estimator that has a smaller asymptotic
-variance at one point (pp. 8–9 of {cite}`Chernoff1956`). In the book of Bishop and Bishop maximum
-a posteriori estimates are introduced as a form of regularisation (Section 2.6.2 of
-{cite}`BishopBishop2024`).
+survey of the theory of large samples. It credits Hodges with an example of superefficiency, and
+refers to Le Cam for the theory of this phenomenon (pp. 8–9 of {cite}`Chernoff1956`). In the book
+of Bishop and Bishop maximum a posteriori estimates are introduced as a form of regularisation
+(Section 2.6.2 of {cite}`BishopBishop2024`).
 
 % formalisation-note
 
-The formalisation links on this page point to Mathlib for the relative entropy, which is defined in the file `KullbackLeibler/Basic.lean` of the directory `Mathlib/InformationTheory` (by Rémy Degenne and Lorenzo Luccioli), and to Tau Ceti. There the
-delta method of the second order is in `TauCeti/Statistics/Asymptotic/Euclidean/SecondOrderDeltaMethod.lean` (by the Tau Ceti contributors), and the consistency of minimum contrast estimators is in
-`TauCeti/Statistics/Estimation/MinContrast.lean` (by Claude).
+The formalisation links on this page point to Mathlib for the relative entropy, which is defined in the file `KullbackLeibler/Basic.lean` of the directory `Mathlib/InformationTheory` (by Rémy Degenne and Lorenzo Luccioli), and to Tau Ceti. There
+the logarithm of a quotient of densities is in `TauCeti/MeasureTheory/Measure/LogLikelihoodRatio.lean`, the relative entropy on a finite set is in `TauCeti/InformationTheory/KullbackLeibler/Finite.lean`, and the delta method of the second order is in
+`TauCeti/Statistics/Asymptotic/Euclidean/SecondOrderDeltaMethod.lean`, all by the Tau Ceti contributors. The consistency of minimum contrast estimators is in `TauCeti/Statistics/Estimation/MinContrast.lean` (by Claude).

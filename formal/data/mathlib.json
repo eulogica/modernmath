@@ -44975,6 +44975,14 @@
    "start": 163,
    "kind": "theorem"
   },
+  "ConvexOn.map_condExp_le_of_finiteDimensional": {
+   "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
+   "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
+   "line": 278,
+   "end": 283,
+   "start": 275,
+   "kind": "theorem"
+  },
   "ConvexOn.map_condExp_le_univ": {
    "file": "Mathlib/MeasureTheory/Function/ConditionalExpectation/CondJensen.lean",
    "module": "Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen",
@@ -125502,14 +125510,6 @@
    "line": 123,
    "end": 125,
    "start": 122,
-   "kind": "lemma"
-  },
-  "ProbabilityTheory.setIntegral_condVar": {
-   "file": "Mathlib/Probability/CondVar.lean",
-   "module": "Mathlib.Probability.CondVar",
-   "line": 101,
-   "end": 104,
-   "start": 99,
    "kind": "lemma"
   },
   "ProbabilityTheory.strong_law_Lp": {

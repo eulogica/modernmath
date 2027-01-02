@@ -92,7 +92,7 @@
       are random variables. If the sample comes from a normal distribution, then they are
       independent, and their distributions are a normal distribution and a multiple of a
       chi-squared distribution. The standardised mean with the variance of the sample has the
-      Student distribution. For every other distribution with a finite positive variance the
+      Student distribution. For every distribution with a finite positive variance the
       limit distribution of this quotient for large samples is the standard normal
       distribution.
     - >-

@@ -62,24 +62,45 @@ def:risk-of-a-predictor:
   - decl: [TauCeti.PACBayes.risk,
       TauCeti.classificationError]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
-      The first one is the risk ∫ ℓ(θ, z) dP(z) for a loss function of a parameter θ and an
-      observation z. The second one is the probability of an error of a classifier with two classes.
-      The Bayes risk is not defined.
+      The first one is the risk ∫ ℓ(θ, z) dP(z) for a real loss function of a parameter θ and an
+      observation z; here θ is the predictor f, and z = (x, y). It has the value 0 if the loss is
+      not integrable, where the risk of this page is ∞. The second one is the probability of an
+      error of a classifier with two classes. The Bayes risk, Bayes predictors, and the excess risk
+      are not defined.
     checked: 2027-01-02
 
 thm:regression-function:
-  - decl: [ProbabilityTheory.setIntegral_condVar,
+  - decl: [MeasureTheory.condExpL2,
+      MeasureTheory.MemLp.condExpL2_ae_eq_condExp,
       ProbabilityTheory.integral_condVar_add_variance_condExp]
     match: partial
     note: >-
-      Only the case of the constant function f = E(Y): the variance of Y is the expectation of the
-      conditional variance, that is, of the square of Y − E(Y | X), plus the variance of E(Y | X).
+      The first one is the orthogonal projection of L² onto the functions that are measurable with
+      respect to a smaller σ-algebra, and the second one is its equality with the conditional
+      expectation. By the theorem of Pythagoras this gives the formula for a square integrable f(X).
+      The third one is the case of the constant function f = E(Y). The formula for the risk and the
+      statement on the Bayes predictors are not among them.
+    checked: 2027-01-02
+
+def:conditional-class-probabilities:
+  - decl: [TauCeti.IsRegressionFunction,
+      MeasureTheory.Measure.exists_isRegressionFunction,
+      TauCeti.IsRegressionFunction.ae_eq]
+    source: tauceti
+    match: partial
+    note: >-
+      For two classes. The first one says that η is measurable with values in [0, 1] and that its
+      integral over every measurable set A is the probability of X ∈ A and Y = 1; the other
+      conditional probability is 1 − η. The other two are the existence and the uniqueness almost
+      everywhere. More than two classes are not treated.
     checked: 2027-01-02
 
 thm:bayes-classifier:
-  - decl: [TauCeti.bayesClassifier,
+  - decl: [TauCeti.IsRegressionFunction,
+      TauCeti.IsRegressionFunction.classificationError_eq_integral,
+      TauCeti.bayesClassifier,
       TauCeti.classificationError_bayesClassifier,
       TauCeti.classificationError_bayesClassifier_le,
       TauCeti.classificationError_sub_bayesClassifier,
@@ -87,8 +108,10 @@ thm:bayes-classifier:
     source: tauceti
     match: partial
     note: >-
-      The parts (2) and (3), and for two classes the value of the Bayes risk in (1). The case of
-      several classes and the description of all Bayes predictors are missing.
+      The first one defines the conditional probability η of the class 1. The second one is the
+      formula for R(f) in (1), and the fourth one the value of the Bayes risk, both for two classes.
+      The others are (2) and (3). The case of several classes and the description of all Bayes
+      predictors are missing.
     checked: 2027-01-02
 
 def:empirical-risk:
@@ -96,7 +119,7 @@ def:empirical-risk:
       TauCeti.PACBayes.integral_empiricalRisk,
       TauCeti.empiricalError]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
       The empirical risk for a loss function of a parameter and an observation, its expectation, and
       the proportion of errors of a classifier with two classes. Empirical risk minimisers are not
@@ -106,24 +129,50 @@ def:empirical-risk:
 prop:approximation-and-estimation-error:
   - decl: TauCeti.le_add_two_mul_add_of_isApproxMin
     source: tauceti
-    match: same
+    match: general
     note: >-
       Stated for two real functions R and Rₙ on a set with |Rₙ − R| ≤ D: if Rₙ(t₀) ≤ Rₙ(t) + ε for
-      all t, then R(t₀) ≤ R(t) + 2D + ε for all t. The infimum over t gives the inequality of this
-      page after the subtraction of R*.
+      all t, then R(t₀) ≤ R(t) + 2D + ε for all t. Here the set is H, and D is the supremum of
+      |Rₙ(f) − R(f)|, where nothing is to be proved if it is ∞. The infimum over t gives the
+      inequality of this page after the subtraction of R*.
     checked: 2027-01-02
 
 thm:finite-classes-of-predictors:
   - decl: [TauCeti.PACBayes.hasSubgaussianMGF_empiricalRisk_sub_risk,
       TauCeti.measure_max_abs_gt_le,
-      TauCeti.le_add_two_mul_add_of_isApproxMin]
+      TauCeti.le_add_two_mul_add_of_isApproxMin,
+      TauCeti.PACBayes.hasSubgaussianMGF_risk_sub_empiricalRisk,
+      ProbabilityTheory.HasSubgaussianMGF.hasSubgammaMGF,
+      TauCeti.HasSubgammaMGF.integral_sup'_le]
     source: tauceti
     match: partial
     note: >-
       The first two together give the first inequality of (1): the difference Rₙ(f) − R(f) is
       sub-Gaussian with the variance proxy 1/(4n), and the second one bounds the largest absolute
       value of finitely many such variables. With the third one the second inequality follows. The
-      theorem is not stated in this form, and (2) and (3) are missing.
+      last three give E(max (R(f) − Rₙ(f))) ≤ √(log N/(2n)), and so (2), because the empirical risk
+      of a fixed predictor has the expectation R(f). The theorem is not stated in this form, and (3)
+      is missing.
+    checked: 2027-01-02
+
+thm:bias-variance-decomposition:
+  - decl: ProbabilityTheory.integral_sub_sq_eq_variance_add
+    source: tauceti
+    match: related
+    note: >-
+      The equation E((Z − c)²) = Var(Z) + (E(Z) − c)² for a square integrable random variable Z. For
+      fixed x, with Z = f̂_D(x) and c = m(x), it is the step of the proof that gives the second and
+      the third term.
+    checked: 2027-01-02
+
+def:surrogate-risk:
+  - decl: TauCeti.condSurrogateRisk
+    source: tauceti
+    match: related
+    note: >-
+      The number η Φ(−u) + (1 − η) Φ(u) for Φ(u) = φ(−u), which is the mean surrogate loss of the
+      value u = g(x) under the condition X = x. The surrogate risk, its infimum, and the classifier
+      c_g are not defined.
     checked: 2027-01-02
 
 thm:calibration-of-convex-surrogates:
@@ -132,8 +181,8 @@ thm:calibration-of-convex-surrogates:
     source: tauceti
     match: partial
     note: >-
-      The first sentence of (1), for the function Φ(u) = φ(−u) with Φ′(0) > 0. The parts (2) and (3)
-      are missing.
+      The first sentence of (1), for the function Φ(u) = φ(−u) with Φ′(0) > 0. The second sentence
+      of (1), on the classifier c_g, and the parts (2) and (3) are missing.
     checked: 2027-01-02
 
 thm:cover-hart:

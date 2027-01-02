@@ -22078,3 +22078,8 @@ ZF2A sec:erm-convex-surrogates
 ZF2B thm:calibration-of-convex-surrogates
 ZF2C sec:erm-nearest-neighbour
 ZF2D thm:cover-hart
+ZD2Q def:efficient-estimator
+ZD2R def:entropy-with-respect-to-a-measure
+ZF2E def:conditional-class-probabilities
+ZF2F def:surrogate-risk
+ZF2G def:nearest-neighbour-rule

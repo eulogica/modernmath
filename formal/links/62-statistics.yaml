@@ -100,50 +100,63 @@ ex:testing-two-hypotheses:
 
 def:sample-mean-and-variance:
   - decl: [TauCeti.finiteMean,
-      TauCeti.sampleVariance]
+      TauCeti.sampleVariance,
+      TauCeti.empiricalMean]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
-      The mean of a finite family of vectors over a field, and the sample variance of a finite
-      family of elements of a field, with the factor 1/(n − 1). Empirical moments of higher order
-      are not defined.
+      The mean of a finite family of vectors over a field, the sample variance of a finite family of
+      elements of a field, with the factor 1/(n − 1), and the mean of the values g(xᵢ) of a real
+      function g, which is the empirical moment of order p for g(t) = tᵖ. The sample variance has
+      the value 0 for n ≤ 1. The empirical central moments and the sample standard deviation are not
+      defined.
     checked: 2027-01-02
 
 prop:sums-of-squares:
   - decl: [TauCeti.sum_sub_finiteMean,
-      TauCeti.sum_sub_finiteMean_sq,
-      TauCeti.sampleVariance_eq_mul_finiteMean_sub]
+      Finset.sum_sq_sub_mean,
+      Finset.sum_sq_sub_mean_le,
+      Finset.sum_sq_sub_mean_eq_iff,
+      Finset.sum_sum_mul_smul_sub_sub_add_eq]
     source: tauceti
     match: partial
     note: >-
-      The two equations of (1), and the first equation of (2), which is stated for the sample
-      variance. The second equation of (2), and the parts (3) and (4), are missing.
+      The first four are (1): the two equations, the minimum, and its uniqueness. For c = 0 the
+      second one is the first equation of (2), and its sum over the sets I_j with c = x̄ is (4). The
+      last one, for the weights 1/n and B(i, j) = xᵢxⱼ, is the second equation of (2). Part (3) was
+      not found in this generality.
     checked: 2027-01-02
 
 thm:moments-of-sample-variance:
   - decl: [TauCeti.integral_finiteMean_pi,
       TauCeti.variance_finiteMean_pi,
-      TauCeti.integral_sampleVariance]
+      TauCeti.integral_norm_finiteMean_sub_sq_of_forall_eq,
+      TauCeti.integral_sampleVariance,
+      TauCeti.integral_sum_sub_finiteMean_sq_pi]
     source: tauceti
     match: partial
     note: >-
-      The first two are (1) for a sample, as statements on a product measure. The last one is the
-      first equation of (2) for pairwise independent variables with the same expectation and the
-      same variance. Part (3) is missing, and so is the last sentence on uncorrelated variables.
+      The first two are (1) for a sample, as statements on a product measure, and the third one is
+      the formula for the variance for pairwise independent variables. The fourth one is the first
+      equation of (2) for pairwise independent variables with the same expectation and the same
+      variance. The last one is E(∑(Xᵢ − X̄)²) = (n − 1)σ² for a sample, which gives the second
+      equation. Part (3) is missing, and so is the last sentence on uncorrelated variables.
     checked: 2027-01-02
 
 thm:limits-of-sample-mean-and-variance:
-  - decl: ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub
+  - decl: [ProbabilityTheory.strong_law_ae,
+      ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub]
     match: partial
     note: >-
-      The first limit of (2), the central limit theorem.
+      The first one is the strong law of large numbers for pairwise independent variables: the limit
+      of the sample mean in (1), and for the variables Xᵢᵖ the limit of the empirical moments. The
+      second one is the first limit of (2), the central limit theorem.
     checked: 2027-01-02
-  - decl: [TauCeti.tendsto_finiteMean_ae,
-      TauCeti.tendsto_sampleVariance_ae]
+  - decl: TauCeti.tendsto_sampleVariance_ae
     source: tauceti
     match: partial
     note: >-
-      The first sentence of (1), for pairwise independent variables. The convergence of the
+      The limit of the sample variance in (1), for pairwise independent variables. The limit of the
       empirical central moments, the limit of the studentised mean in (2), and part (3) are missing.
     checked: 2027-01-02
 
@@ -166,16 +179,22 @@ prop:densities-of-chi-squared-and-student:
       TauCeti.Probability.integral_id_chiSquaredMeasure,
       TauCeti.Probability.variance_id_chiSquaredMeasure,
       TauCeti.Probability.map_div_sqrt_chiSquaredMeasure,
+      TauCeti.Probability.studentTMeasure_def,
+      TauCeti.Probability.studentTPDFReal_of_pos,
       TauCeti.Probability.studentTMeasure_one,
       TauCeti.Probability.integrable_id_studentTMeasure_iff,
       TauCeti.Probability.integral_id_studentTMeasure,
       TauCeti.Probability.integrable_sq_studentTMeasure_iff,
-      TauCeti.Probability.variance_id_studentTMeasure]
+      TauCeti.Probability.variance_id_studentTMeasure,
+      TauCeti.Probability.tendsto_multivariateTMeasure_atTop,
+      TauCeti.Probability.map_eval_multivariateTMeasure]
     source: tauceti
-    match: partial
+    match: general
     note: >-
-      The parts (1), (2), and (3), for every positive real number of degrees of freedom. Part (4),
-      the limit for k → ∞, is missing.
+      For every positive real number of degrees of freedom. The first four are (1), the next four
+      are (2), and the four after them are (3). The last two give (4): the multivariate t
+      distributions with the centre 0 and the matrix 1 converge weakly to the standard normal
+      distribution, and their coordinates have the Student distribution.
     checked: 2027-01-02
 
 thm:normal-samples:
@@ -207,12 +226,15 @@ def:statistical-model:
     checked: 2027-01-02
 
 def:bias-and-mean-squared-error:
-  - decl: TauCeti.IsUnbiasedEstimator
+  - decl: [TauCeti.IsUnbiasedEstimator,
+      ProbabilityTheory.integral_sub_sq_eq_variance_add]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
-      The definition of an unbiased estimator of a real function of the parameter. The bias and the
-      mean squared error have no names.
+      The first one defines an unbiased estimator of a real function of the parameter. The second
+      one is the equation E((T − c)²) = Var(T) + (E(T) − c)² for a square integrable T, and so for
+      c = g(θ) the equation of the mean squared error. The bias and the mean squared error have no
+      definitions of their own.
     checked: 2027-01-02
 
 def:sufficient-statistic:
@@ -264,14 +286,23 @@ ex:sufficient-and-complete-statistics:
     checked: 2027-01-02
 
 thm:rao-blackwell:
+  - decl: [ConvexOn.map_condExp_le_of_finiteDimensional,
+      ProbabilityTheory.integral_condVar_add_variance_condExp]
+    match: partial
+    note: >-
+      The first one is Jensen's inequality for the conditional expectation. Its integral is the
+      inequality of (2), and for ℓ(y) = (y − g(θ))² the one of (1). The second one is the law of
+      total variance, E(Var(U | T)) + Var(E(U | T)) = Var(U), which gives the case of equality in
+      (1). The theorem is not stated for statistical models.
+    checked: 2027-01-02
   - decl: TauCeti.exists_rao_blackwell_estimator
     source: tauceti
     match: partial
     note: >-
-      There is a function of the sufficient statistic with the same expectations as U, whose risk is
-      at most the risk of U for every convex loss function with an integrable loss of U. This
-      contains the inequalities of (1) and (2). The case of equality is missing, and sufficiency is
-      defined by a common Markov kernel.
+      There is a measurable function r, the same for all θ, such that r(T) has the same expectations
+      as U, and its risk is at most the risk of U for every convex loss function with an integrable
+      loss of U. The statement does not say that r(T) is the conditional expectation of U, and it
+      does not contain the case of equality. Sufficiency is defined by a common Markov kernel.
     checked: 2027-01-02
 
 def:umvu-estimator:
@@ -290,27 +321,33 @@ prop:covariance-criterion-umvu:
     checked: 2027-01-02
 
 thm:lehmann-scheffe:
-  - decl: [TauCeti.ae_eq_of_isCompleteStatistic_of_isUnbiasedEstimator,
+  - decl: [TauCeti.exists_rao_blackwell_estimator,
+      TauCeti.ae_eq_of_isCompleteStatistic_of_isUnbiasedEstimator,
       TauCeti.IsCompleteStatistic.ae_eq_integral_kernel_of_isUnbiasedEstimator,
       TauCeti.isMinimumVarianceUnbiasedEstimator_of_isCompleteStatistic]
     source: tauceti
     match: partial
     note: >-
-      The uniqueness in (1), the first equation of (2), where the conditional expectation is the
-      integral with respect to the common Markov kernel, and (3). The case of equality in (2) is
-      missing, and sufficiency is defined by a common Markov kernel.
+      The first one gives the existence in (1), and with the loss function (y − g(θ))² and the
+      uniqueness the inequality in (2). The second one is the uniqueness in (1). The third one is
+      the first equation of (2), where the conditional expectation is the integral with respect to
+      the common Markov kernel, and the last one is (3). The case of equality in (2) is missing, and
+      sufficiency is defined by a common Markov kernel.
     checked: 2027-01-02
 
 def:fisher-information:
   - decl: [TauCeti.likelihoodScore,
       TauCeti.fisherInformation,
+      TauCeti.completeScore,
       TauCeti.fisherInformationMatrix]
     source: tauceti
-    match: definition
+    match: partial
     note: >-
-      The score and the Fisher information for a real parameter, and the matrix of the integrals of
-      sⱼ sₖ for a family of scores sⱼ. Regularity is not a definition but appears in the hypotheses
-      of the theorems.
+      The first two are the score and the Fisher information for a real parameter. The third one is
+      the score ∇ log f(θ, ·) for a parameter in a real Hilbert space. The last one is the matrix of
+      the integrals of sⱼ sₖ for any family of functions sⱼ; the Fisher information of a model with
+      several parameters is its value for the coordinates of the score, but this is not a definition
+      in Tau Ceti. Regularity is not defined and appears in the hypotheses of the theorems.
     checked: 2027-01-02
 
 prop:rules-for-fisher-information:
@@ -346,11 +383,34 @@ def:relative-entropy:
     checked: 2027-01-02
 
 prop:relative-entropy:
-  - decl: InformationTheory.klDiv_eq_zero_iff
+  - decl: [InformationTheory.klDiv_eq_zero_iff,
+      InformationTheory.integral_llr_add_sub_measure_univ_nonneg]
     match: partial
     note: >-
-      The case of equality in (1), for finite measures. That the divergence is not negative is part
-      of its type in Mathlib. Part (2) is missing.
+      Part (1), for finite measures. The second one is Gibbs' inequality
+      0 ≤ ∫ log(dμ/dν) dμ + ν(X) − μ(X) for μ ≪ ν and an integrable logarithm. The divergence itself
+      has values in [0, ∞] in Mathlib.
+    checked: 2027-01-02
+  - decl: TauCeti.llr_withDensity_ofReal_ae_eq
+    source: tauceti
+    match: partial
+    note: >-
+      If P ≪ Q have the real densities p and q with respect to the same measure, then log(dP/dQ) is
+      log p − log q P-almost everywhere. With Mathlib's formula for the divergence of two
+      probability measures this is the equation of (2) if D(P‖Q) is finite. The last sentence of (2)
+      is missing.
+    checked: 2027-01-02
+
+prop:likelihood-and-relative-entropy:
+  - decl: [TauCeti.llr_withDensity_ofReal_ae_eq,
+      TauCeti.klDiv_eq_ofReal_sum_log_singleton]
+    source: tauceti
+    match: related
+    note: >-
+      Two formulas for the relative entropy from which the equations follow: log(dP/dQ) is
+      log p − log q P-almost everywhere for two measures P ≪ Q with the densities p and q, and on a
+      finite set D(P‖Q) is the sum of P({x}) log(P({x})/Q({x})) for probability measures if Q has
+      positive weights. The statements on the likelihood were not found.
     checked: 2027-01-02
 
 thm:consistency-of-maximum-likelihood:
@@ -386,7 +446,9 @@ def:exponential-family:
     match: definition
     note: >-
       The statistic has values in a real inner product space. The measure P_θ is defined as the
-      measure ν tilted by the function θ·T.
+      measure ν tilted by the function θ·T. Outside the natural parameter space the log-partition
+      function has the value 0, and P_θ is the zero measure. Regular families have no name of their
+      own; the theorems assume that the natural parameter space is open.
     checked: 2027-01-02
 
 prop:log-partition-function:
@@ -414,25 +476,29 @@ thm:derivatives-of-the-log-partition-function:
     checked: 2027-01-02
 
 thm:completeness-of-exponential-families:
-  - decl: TauCeti.isCompleteStatistic_exponentialFamilyMeasure
+  - decl: [TauCeti.isSufficientStatistic_of_exists_factorization,
+      TauCeti.isCompleteStatistic_exponentialFamilyMeasure]
     source: tauceti
     match: partial
     note: >-
-      Part (2). Part (1), the sufficiency, is missing.
+      The first one, the factorisation theorem with the factors exp(θ·t − A(θ)) and 1, gives (1) for
+      a standard Borel space X. The second one is (2).
     checked: 2027-01-02
 
 thm:mean-parametrisation:
-  - decl: [TauCeti.bijOn_integral_exponentialFamilyMeasure,
-      TauCeti.integral_exponentialFamilyMeasure_mem_interior_convexHull_support,
-      TauCeti.exists_integral_exponentialFamilyMeasure_eq,
-      TauCeti.analyticOnNhd_integral_exponentialFamilyMeasure,
-      TauCeti.analyticOnNhd_invFunOn_integral_exponentialFamilyMeasure]
+  - decl: [TauCeti.exists_analytic_inverse_exponential_family_mean,
+      TauCeti.bijOn_integral_exponentialFamilyMeasure,
+      TauCeti.naturalParameterSpace_map,
+      TauCeti.logPartition_map,
+      TauCeti.map_exponentialFamilyMeasure]
     source: tauceti
     match: partial
     note: >-
-      The theorem for the identity map T of a space ℝᵈ with a measure ν. The image is described as
-      the interior of the convex hull of the support of ν, which is the interior of the convex
-      support. The general case follows by passing to the image of ν under T.
+      The first two are the theorem for the identity map T of a space ℝᵈ with a measure ν. The image
+      is described as the interior of the convex hull of the support of ν, which is the interior of
+      the convex support. The general case follows by passing to the image of ν under T: by the last
+      three the natural parameter space and the function A are the same, and P_θ is mapped to the
+      measure of the image family.
     checked: 2027-01-02
 
 thm:maximum-likelihood-in-exponential-families:
@@ -448,21 +514,61 @@ thm:maximum-likelihood-in-exponential-families:
     checked: 2027-01-02
 
 prop:relative-entropy-in-exponential-families:
-  - decl: TauCeti.toReal_klDiv_tilted_right
-    source: tauceti
-    match: related
-    note: >-
-      The formula D(μ‖ν_f) = D(μ‖ν) − ∫ f dμ + log ∫ exp(f) dν for the measure ν_f that is ν tilted
-      by f. For μ = ν = P_θ and f = (η − θ)·T it gives the proposition.
-    checked: 2027-01-02
-
-thm:maximum-entropy:
-  - decl: TauCeti.toReal_klDiv_tilted_right
+  - decl: [TauCeti.toReal_klDiv_tilted_right,
+      TauCeti.hasFDerivAt_logPartition]
     source: tauceti
     match: partial
     note: >-
-      The formula D(μ‖ν_f) = D(μ‖ν) − ∫ f dμ + log ∫ exp(f) dν for the measure ν_f that is ν tilted
-      by f. For f = θ·T it is the first equation of (1) for a probability measure ν and a measure P
-      with finite D(P‖ν), because then h_ν(P) = −D(P‖ν). The conclusion about the maximum and part
-      (2) are missing.
+      The first one is the formula D(μ‖ν_f) = D(μ‖ν) − ∫ f dμ + log ∫ exp(f) dν for two probability
+      measures with D(μ‖ν) finite, where ν_f is ν tilted by f. For μ = ν = P_θ and f = (η − θ)·T it
+      gives the proposition with E_θ(T) in the place of ∇A(θ), and the second one says that the two
+      are equal. That P_η is the measure P_θ tilted by f is not stated.
+    checked: 2027-01-02
+
+def:entropy-with-respect-to-a-measure:
+  - decl: [TauCeti.boltzmannEntropy,
+      TauCeti.boltzmannEntropy_withDensity]
+    source: tauceti
+    match: definition
+    note: >-
+      The code defines the negative −h_ν(P) of the number of this page, the Boltzmann entropy
+      ∫ p log p dν, with values in the extended reals. The second one is the formula for a given
+      density p. The Boltzmann entropy is defined for all measures: it is ∞ if P has no density with
+      respect to a σ-finite measure ν, and also if both parts of p log p have an infinite integral.
+    checked: 2027-01-02
+
+thm:maximum-entropy:
+  - decl: [TauCeti.klDiv_tilted_eq_boltzmannEntropy,
+      TauCeti.bijOn_integral_exponentialFamilyMeasure]
+    source: tauceti
+    match: partial
+    note: >-
+      The first one is the equation D(P‖P_θ) = −h_ν(P) − ∫ θ·T dP + A(θ) for a probability measure P
+      and a nonzero measure ν, which may be infinite; the Boltzmann entropy of the code is −h_ν(P),
+      and P_θ is ν tilted by θ·T. For P = P_θ it is the second equation of (1), and the first one
+      follows. That P_θ has the largest entropy is not stated; it follows, since the divergence is 0
+      only for equal measures. The second one is (2) for the identity map T of a space ℝᵈ.
+    checked: 2027-01-02
+
+ex:maximum-entropy-distributions:
+  - decl: [TauCeti.labelEntropy_add_integral_le_log_sum_exp,
+      TauCeti.gibbsFinsetProbability,
+      TauCeti.labelEntropy_add_integral_gibbsFinsetProbability]
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality H(P) + ∑ w(x) P({x}) ≤ log ∑ exp(w(x)) on a finite set, and the equality for
+      the measure with the weights exp(w(x))/∑ exp(w(y)). For w = −βE this measure has the largest
+      entropy among all measures with the same expectation of E, as in (1). The existence and the
+      uniqueness of β, the uniqueness of the measure, and the examples (2) and (3) are missing.
+    checked: 2027-01-02
+
+prop:conjugate-prior-distributions:
+  - decl: TauCeti.normalPosterior_gaussianPDFReal
+    source: tauceti
+    match: partial
+    note: >-
+      Only the example of normal observations with a known variance v and the mean θ: for the prior
+      distribution N(μ₀, v₀) of θ the posterior distribution is normal with the inverse variance
+      n/v + 1/v₀. The statement for exponential families was not found.
     checked: 2027-01-02

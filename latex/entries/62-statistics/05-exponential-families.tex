@@ -20,8 +20,8 @@ uniqueness of maximum likelihood estimates (Theorem~\ref{thm:maximum-likelihood-
 It also contains the definition of exponential families (Definition~\ref{def:exponential-family}) with examples (Example~\ref{ex:exponential-families}); the convexity of the log-partition function
 (Proposition~\ref{prop:log-partition-function}) and its derivatives (Theorem~\ref{thm:derivatives-of-the-log-partition-function}); the unbiased estimators of minimum variance for samples from normal and exponential
 distributions (Example~\ref{ex:umvu-estimators-in-exponential-families}); a lemma on the convex support of a statistic (Lemma~\ref{lem:convex-support}); the asymptotic normality of the maximum likelihood estimates
-(Corollary~\ref{cor:asymptotics-in-exponential-families}); the relative entropy of two members of an exponential family (Proposition~\ref{prop:relative-entropy-in-exponential-families}); distributions of maximum entropy
-(Example~\ref{ex:maximum-entropy-distributions}); and conjugate prior distributions (Proposition~\ref{prop:conjugate-prior-distributions}).
+(Corollary~\ref{cor:asymptotics-in-exponential-families}); the relative entropy of two members of an exponential family (Proposition~\ref{prop:relative-entropy-in-exponential-families}); the entropy with respect to a measure
+(Definition~\ref{def:entropy-with-respect-to-a-measure}) and distributions of maximum entropy (Example~\ref{ex:maximum-entropy-distributions}); and conjugate prior distributions (Proposition~\ref{prop:conjugate-prior-distributions}).
 
 \paragraph{Conventions.}
 On this page $\nu$ is a nonzero $\sigma$-finite measure on a measurable space $X$, and $T\colon X\to\mathbb{R}^d$ is a measurable map with $d\geq1$. The scalar product of $\mathbb{R}^d$ is denoted by a dot, and $|y|$ is the Euclidean
@@ -49,6 +49,7 @@ with respect to $\nu$. The model $(P_\theta)_{\theta\in N}$ is the \emph{exponen
 
 The integral is positive, because $\nu\neq0$. All the measures $P_\theta$ have the same null sets as $\nu$. A model is also called an exponential family if it is obtained from $(P_\theta)_{\theta\in N}$ by another choice of the
 parameter, as in the examples below. Densities of the form $h(x)\,e^{\theta\cdot T(x)-A(\theta)}$ with a factor $h\geq0$ that does not depend on $\theta$ are included: one replaces $\nu$ by the measure with the density $h$.
+If $d=1$ and $\nu$ is a probability measure, then $P_\theta$ is the exponentially tilted measure for the random variable $T$ and the number $\theta$ (Definition~\ref{def:tilted-measure}).
 
 \begin{example}[Exponential families]\label{ex:exponential-families}
 \uses{def:exponential-family, def:binomial-geometric-poisson, def:gamma-exponential-distributions, thm:multivariate-normal-distributions, def:uniform-distribution}
@@ -149,8 +150,8 @@ $\partial_j\partial_kA=\frac{\partial_j\partial_kZ}Z-\frac{\partial_jZ\,\partial
 $\nabla^2A(\theta)$.
 \end{proof}
 
-For $d=1$ and a sample of size $n$ the estimator $\frac1n\sum_iT(X_i)$ of $A'(\theta)$ has the variance $\frac1nA''(\theta)$. This is the bound of the information inequality (Theorem~\ref{thm:information-inequality}), $\frac{A''(\theta)^2}{n\,A''(\theta)}$. So it is an efficient
-estimator.
+Let $d=1$, let $N$ have interior points, and let $T$ be not constant $\nu$-almost everywhere. Consider the model with the parameters $\theta$ in the interior of $N$. By item (2) of the theorem $A''(\theta)>0$ for all of them. For a sample of size $n$ the estimator $\frac1n\sum_iT(X_i)$ of
+$A'(\theta)$ has the variance $\frac1nA''(\theta)$. This is the bound of the information inequality (Theorem~\ref{thm:information-inequality}), $\frac{A''(\theta)^2}{n\,A''(\theta)}$. So it is an efficient estimator (Definition~\ref{def:efficient-estimator}).
 
 \subsection{Sufficiency and completeness}\label{sec:ef-completeness}
 
@@ -182,8 +183,8 @@ measures (Theorem~\ref{thm:uniqueness-moment-generating-functions}). Since this 
 $\kappa^-(\{u>0\})=0$. So $\kappa^+=\kappa^-=0$, a contradiction to $c>0$.
 \end{proof}
 
-For a sample the theorem applies to the statistic $\sum_iT(X_i)$, by Proposition~\ref{prop:log-partition-function}(3). Hence by the Lehmann--Scheffé theorem (Theorem~\ref{thm:lehmann-scheffe}) every function of this statistic that is square integrable for all
-parameters is the unbiased estimator of uniformly minimum variance of its expectation.
+For a sample the theorem applies to the statistic $\sum_iT(X_i)$, by Proposition~\ref{prop:log-partition-function}(3). Hence, if the parameter set has an interior point, then by the Lehmann--Scheffé theorem (Theorem~\ref{thm:lehmann-scheffe}) every function of this
+statistic that is square integrable for all parameters is the unbiased estimator of uniformly minimum variance of its expectation.
 
 \begin{example}[Unbiased estimators for normal and exponential distributions]\label{ex:umvu-estimators-in-exponential-families}
 \uses{def:umvu-estimator, def:sample-mean-and-variance, def:gamma-exponential-distributions, def:normal-distribution}
@@ -302,7 +303,7 @@ where $\hat\theta_n$ is a fixed point of $N$ whenever there is no maximum likeli
 \end{corollary}
 
 \begin{proof}
-\uses{thm:method-of-moments, thm:maximum-likelihood-in-exponential-families, thm:mean-parametrisation, thm:derivatives-of-the-log-partition-function}
+\uses{def:method-of-moments, thm:method-of-moments, thm:maximum-likelihood-in-exponential-families, thm:mean-parametrisation, thm:derivatives-of-the-log-partition-function}
 By Theorem~\ref{thm:maximum-likelihood-in-exponential-families} the maximum likelihood estimates are the moment estimates for the map $f=T$ (Definition~\ref{def:method-of-moments}), with $m(\theta)=\mathbb{E}_\theta(T)=\nabla A(\theta)$. By
 Theorems~\ref{thm:mean-parametrisation} and~\ref{thm:derivatives-of-the-log-partition-function} the hypotheses of Theorem~\ref{thm:method-of-moments} hold, with $Dm(\theta)=V(\theta)=\nabla^2A(\theta)$. So the limit distribution has the covariance matrix
 $\nabla^2A(\theta)^{-1}\,\nabla^2A(\theta)\,\nabla^2A(\theta)^{-1}=\nabla^2A(\theta)^{-1}$.
@@ -328,17 +329,24 @@ By Proposition~\ref{prop:relative-entropy}(2) $D(P_\theta\|P_\eta)$ is the expec
 
 So the relative entropy is the vertical distance at the point $\eta$ between the graph of the convex function $A$ and its tangent hyperplane at $\theta$.
 
-Let $p$ be the density of a probability measure $P$ on $X$ with respect to $\nu$. If the integral exists in $[-\infty,\infty]$, then we call
+\begin{definition}[Entropy with respect to a measure]\label{def:entropy-with-respect-to-a-measure}
+\uses{def:measure-with-density, thm:uniqueness-of-densities}
+\origin{\cite[(3.2), p.~38]{WainwrightJordan2008}}
+\othername{\cite[p.~38]{WainwrightJordan2008}: Shannon entropy}
+Let $P$ be a probability measure on $X$ that has a density $p\colon X\to[0,\infty)$ with respect to $\nu$. If the positive or the negative part of the function $p\log p$ has a finite integral over the set $\{p>0\}$, then the \emph{entropy} of $P$ with respect to
+$\nu$ is
 \[
-h_\nu(P)=-\int_{\{p>0\}}p\log p\,d\nu
+h_\nu(P)=-\int_{\{p>0\}}p\log p\,d\nu\in[-\infty,\infty] .
 \]
-the \emph{entropy of $P$ with respect to $\nu$}. For the counting measure on a countable set this is the Shannon entropy (Definition~\ref{def:shannon-entropy}), and for Lebesgue measure on $\mathbb{R}^d$ it is the differential entropy
-(Definition~\ref{def:differential-entropy}).
+\end{definition}
+
+Two densities of $P$ are equal almost everywhere, and so the entropy does not depend on the choice of $p$. For the counting measure on a countable set it is the Shannon entropy (Definition~\ref{def:shannon-entropy}), and for Lebesgue measure on $\mathbb{R}^d$ it is the
+differential entropy (Definition~\ref{def:differential-entropy}).
 
 \begin{theorem}[Maximum entropy]\label{thm:maximum-entropy}
-\uses{def:exponential-family, def:relative-entropy, lem:convex-support}
+\uses{def:exponential-family, def:entropy-with-respect-to-a-measure, def:relative-entropy, lem:convex-support}
 \origin{\cite[Proposition~15.14, p.~308, and Theorem~15.16, p.~309]{PolyanskiyWu2024} (for a probability measure $\nu$, in terms of the relative entropy)}
-\otherhypotheses{\cite[(2-4)--(2-13), p.~623]{Jaynes1957}: for a finite set, by Lagrange multipliers}
+\otherhypotheses{\cite[(2-4)--(2-13), p.~623]{Jaynes1957}: for a finite set, the form of the distribution, by Lagrange multipliers}
 Let $(P_\theta)_{\theta\in N}$ be an exponential family, let $\theta\in N$ be a point such that $T$ is integrable with respect to $P_\theta$, and let $\tau=\mathbb{E}_\theta(T)$.
 \begin{enumerate}
 \item Let $P$ be a probability measure on $X$ that has a density with respect to $\nu$, and let $T$ be integrable with respect to $P$ with $\int T\,dP=\tau$. Then the entropy of $P$ with respect to $\nu$ exists in $[-\infty,\infty)$, and
@@ -363,8 +371,8 @@ $D(P\|P_\theta)=0$ only for $P=P_\theta$.
 \end{proof}
 
 \begin{example}[Distributions of maximum entropy]\label{ex:maximum-entropy-distributions}
-\uses{thm:maximum-entropy, def:shannon-entropy, def:differential-entropy, def:gamma-exponential-distributions}
-\origin{\cite[(2-4)--(2-7), p.~623]{Jaynes1957} for item (1)}
+\uses{thm:maximum-entropy, def:entropy-with-respect-to-a-measure, def:shannon-entropy, def:differential-entropy, def:gamma-exponential-distributions}
+\origin{\cite[(2-4)--(2-7), p.~623]{Jaynes1957} for item (1) (the form of the distribution)}
 \begin{enumerate}
 \item Let $X$ be a finite set, and let $E\colon X\to\mathbb{R}$ be a function that is not constant. Let $\min E<\tau<\max E$. Among all probability measures $P$ on $X$ with $\sum_xE(x)P(\{x\})=\tau$ exactly one has the largest Shannon entropy. It has the form
   \[
@@ -421,6 +429,10 @@ Example~\ref{ex:beta-prior-for-repeated-trials}.
 
 \history
 
+Koopman's paper of 1936 connects the exponential form of the densities with sufficient statistics. It takes up Fisher's notion of sufficiency, and proves for analytic densities on the real line: if the density has continuous sufficient statistics whose number is smaller than
+the size of the sample, then it has locally the form of an exponential family \cite[pp.~399--402]{Koopman1936}. Hoel's note reports that Pitman's paper of the same year \cite{Pitman1936} has such a theorem for differentiable densities \cite[p.~299]{Hoel1951}.
+Cramér's book refers for sufficient estimates also to Darmois \cite[p.~488]{Cramer1946}.
+
 Jaynes's paper of 1957 derives the distributions of statistical mechanics as the distributions of maximum entropy for given expectations, for finitely many states and by Lagrange multipliers \cite{Jaynes1957}. Polyanskiy and Wu's book treats the minimisation of the relative entropy
 under constraints on expectations, and determines by means of the convex support for which constraints a member of the exponential family is the solution \cite[Section~15.6]{PolyanskiyWu2024}.
 
@@ -432,7 +444,9 @@ Wainwright and Jordan's survey of 2008 presents exponential families with the co
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors. Exponential families are in the directory \nolinkurl{TauCeti/Statistics/ExponentialFamily}: the definitions and the convexity of the log-partition
-function in \nolinkurl{Basic.lean}, its derivatives in \nolinkurl{LogPartition.lean} and \nolinkurl{Moments.lean}, and the completeness, the parametrisation by the mean, and maximum likelihood estimation in \nolinkurl{Completeness.lean}, in the
-subdirectory \nolinkurl{Mean}, and in \nolinkurl{MaximumLikelihood.lean}. The formula for the relative entropy of a tilted measure is in \nolinkurl{TauCeti/InformationTheory/KullbackLeibler/Tilted.lean}. These files use the tilted measures of
-\nolinkurl{Mathlib/MeasureTheory/Measure/Tilted.lean} (by R\'emy Degenne).
+The formalisation links on this page point to Tau Ceti, to files by the Tau Ceti contributors, except for one file named below. Exponential families are in the directory \nolinkurl{TauCeti/Statistics/ExponentialFamily}: the definitions and the convexity of the
+log-partition function in \nolinkurl{Basic.lean}, its derivatives in \nolinkurl{LogPartition.lean} and \nolinkurl{Moments.lean}, the completeness in \nolinkurl{Completeness.lean}, maximum likelihood estimation in
+\nolinkurl{MaximumLikelihood.lean}, and the parametrisation by the mean in the file \nolinkurl{Mean/Parametrization.lean}. Their sufficiency follows from the factorisation theorem in \nolinkurl{TauCeti/Statistics/Sufficiency/Factorization.lean}. The formula for the relative entropy of a tilted measure is in the file
+\nolinkurl{KullbackLeibler/Tilted.lean} of the directory \nolinkurl{TauCeti/InformationTheory}, and the maximum of the entropy on a finite set is in its files \nolinkurl{LabelEntropy/Weighted.lean} and \nolinkurl{LabelEntropy/Gibbs.lean}. The entropy with respect to
+a measure, with the opposite sign, is in the file \nolinkurl{Wasserstein/InternalEnergy/Basic.lean} of the directory \nolinkurl{TauCeti/MeasureTheory/OptimalTransport}. The file
+\nolinkurl{TauCeti/Statistics/Bayes/NormalPosterior.lean} (by Bastiaan Braams and Claude) has the posterior distribution for normal observations. The files on exponential families and on the entropy use the tilted measures of \nolinkurl{Mathlib/MeasureTheory/Measure/Tilted.lean} (by R\'emy Degenne).

@@ -26,8 +26,8 @@ and {prf:ref}`ex-sufficient-and-complete-statistics`); the conditional expectati
 ({prf:ref}`lem-conditional-expectation-given-a-sufficient-statistic`); the unbiased estimators of uniformly minimum variance
 ({prf:ref}`def-umvu-estimator`) with a criterion ({prf:ref}`prop-covariance-criterion-umvu`) and examples
 ({prf:ref}`ex-umvu-estimators`); the Fisher information ({prf:ref}`def-fisher-information`) with its rules
-({prf:ref}`prop-rules-for-fisher-information`); efficient estimators ({prf:ref}`ex-efficient-estimators`); and the bias of Bayes
-estimators ({prf:ref}`prop-bayes-estimators-are-biased`).
+({prf:ref}`prop-rules-for-fisher-information`); efficient estimators ({prf:ref}`def-efficient-estimator` and
+{prf:ref}`ex-efficient-estimators`); and the bias of Bayes estimators ({prf:ref}`prop-bayes-estimators-are-biased`).
 
 The maximum likelihood estimators and the method of moments are on the page on maximum likelihood ([](#sec-maximum-likelihood)).
 
@@ -233,8 +233,8 @@ all its coefficients are $0$.
 (3) The density of the sample with respect to Lebesgue measure on $[0,\infty)^n$ is $\theta^{-n}$ if $\max_ix_i\leq\theta$, and $0$ otherwise. So
 $T$ is sufficient. It has the density $nt^{n-1}\theta^{-n}$ on $[0,\theta]$ ({prf:ref}`ex-comparison-of-estimators`(2)). Let
 $\int_0^\theta u(t)\,t^{n-1}\,dt=0$ for all $\theta>0$. Then the positive and the negative part of $u(t)t^{n-1}$ have the same integral over every
-interval $(a,b]$ with $0\leq a<b$. By {prf:ref}`thm-uniqueness-of-measures` they are densities of the same measure on $(0,\infty)$. So
-$u(t)t^{n-1}=0$, and hence $u(t)=0$, for almost every $t>0$.
+interval $(a,b]$ with $0\leq a<b$. By {prf:ref}`thm-uniqueness-of-measures` they are densities of the same measure on $(0,\infty)$, and so
+they are equal almost everywhere ({prf:ref}`thm-uniqueness-of-densities`). Hence $u(t)t^{n-1}=0$, and $u(t)=0$, for almost every $t>0$.
 
 (4) The density of the sample is
 $$
@@ -504,9 +504,20 @@ For a sample of size $n$ the number $I(\theta)$ in these bounds is replaced by $
 neighbourhood of $\theta$ and a function $w\colon X\to[0,\infty)$ such that $|\partial_jp_\eta(x)|\leq w(x)$ for all $j$, all $\eta$ in this
 neighbourhood, and almost every $x$, and such that $(1+|T|)w$ is $\nu$-integrable.
 
-Let $d=1$, and let $g$ be differentiable. An unbiased estimator $T$ of $g(\theta)$ is called *efficient* if
-$\operatorname{Var}_\theta(T)=g'(\theta)^2/I(\theta)$ for every $\theta\in\Theta$. The quotient of $g'(\theta)^2/I(\theta)$ and
-$\operatorname{Var}_\theta(T)$ is the *efficiency* of $T$ at $\theta$; it is at most $1$ under the hypotheses of the theorem.
+:::{prf:definition} Efficient estimator
+:label: def-efficient-estimator
+
+Let $\Theta\subseteq\mathbb{R}$ be open, let the model $(P_\theta)_{\theta\in\Theta}$ be regular at every $\theta\in\Theta$ with $I(\theta)>0$, and let
+$g\colon\Theta\to\mathbb{R}$ be differentiable. Let $T$ be an unbiased estimator of $g(\theta)$ with $\operatorname{Var}_\theta(T)<\infty$ for every
+$\theta\in\Theta$.
+
+1. $T$ is *efficient* if $\operatorname{Var}_\theta(T)=g'(\theta)^2/I(\theta)$ for every $\theta\in\Theta$.
+1. If $\operatorname{Var}_\theta(T)>0$, then the *efficiency* of $T$ at $\theta$ is the number
+   $\frac{g'(\theta)^2}{I(\theta)\operatorname{Var}_\theta(T)}$.
+:::
+
+By {prf:ref}`thm-information-inequality`(3) the efficiency of $T$ at $\theta$ is at most $1$ if the equation $g(\eta)=\int Tp_\eta\,d\nu$ may be
+differentiated under the integral sign at $\theta$.
 
 :::{prf:example} Efficient estimators, and a model that is not regular
 :label: ex-efficient-estimators
@@ -556,7 +567,7 @@ continuous at $\theta=x$. The variance is computed in {prf:ref}`ex-comparison-of
 :::
 
 In (2) the estimator of the rate $r$ is nevertheless a UMVU estimator, since the sum is a sufficient and complete statistic
-({prf:ref}`ex-exponential-families`). So the bound of the information inequality need not be attained by the best unbiased estimator. Another
+({prf:ref}`ex-umvu-estimators-in-exponential-families`(2)). So the bound of the information inequality need not be attained by the best unbiased estimator. Another
 example is the estimator of $e^{-\lambda}$ in {prf:ref}`ex-umvu-estimators`(2): its variance $e^{-2\lambda}(e^{\lambda/n}-1)$ is larger than the
 bound $\frac\lambda ne^{-2\lambda}$.
 
@@ -580,31 +591,45 @@ for the uniform prior distribution is the estimator $\frac{K+1}{n+2}$ at the beg
 
 % history
 
-Halmos and Savage's paper of 1949 defines sufficient statistics by means of conditional
-probabilities and proves the factorisation theorem for dominated families, with the reduction to
-countably many measures that is used here (Lemma 7 and Corollary 1, pp. 232–234 of
-{cite}`HalmosSavage1949`). Billingsley's book has the same proof (Theorem 34.6 of
-{cite}`Billingsley1995`).
+The notions of efficiency and of sufficiency go back to Fisher (p. 8 of {cite}`Chernoff1956`). In
+his paper of 1922 an estimate is sufficient if, for a known value of it, the distribution of any
+other statistic does not depend on the parameter (pp. 316–317 of {cite}`Fisher1922`), and
+efficiency is a property of large samples. For the factorisation theorem Halmos and Savage refer
+to Neyman's paper of 1935 {cite:p}`Neyman1935` (p. 234 of {cite}`HalmosSavage1949`). Their paper
+of 1949 defines sufficient statistics by means of conditional probabilities and proves the theorem
+for dominated families, with the reduction to countably many measures that is used here (Lemma 7
+and Corollary 1, pp. 232–234 of {cite}`HalmosSavage1949`). Billingsley's book has the same proof
+(Theorem 34.6 of {cite}`Billingsley1995`).
+
+Rao's paper of 1945 proves the information inequality for unbiased estimators of one and of
+several parameters. It also replaces an unbiased estimator by one that is a function of a
+sufficient statistic and has at most the same variance (pp. 83–85 of {cite}`Rao1945`). Cramér's
+book of 1946 proves the inequality for a real parameter, for estimators with a bias, with the case
+of equality (§32.3 of {cite}`Cramer1946`). It credits Fisher with the notion of an efficient
+estimator, and Dugué with a part of the proof. The general form for several parameters is in the
+book of Polyanskiy and Wu (Section 29.1 of {cite}`PolyanskiyWu2024`), which the definition of the
+Fisher information follows.
 
 Blackwell's paper of 1947 proves that the conditional expectation of an unbiased estimator given a
 sufficient statistic has at most the same variance, for samples whose size may depend on the
-observations {cite:p}`Blackwell1947`. Lehmann and Stein's paper of 1950 defines complete families
-of distributions, and notes that by Blackwell's theorem the conditional expectation given a
-sufficient statistic with a complete family is the unbiased estimator of uniformly minimum
+observations {cite:p}`Blackwell1947`. Lehmann and Scheffé's note of the same year defines complete
+families of distributions, with a condition on bounded functions only (pp. 382–383 of
+{cite}`LehmannScheffe1947`). Lehmann and Stein's paper of 1950 credits them with the notion and
+uses it without this restriction. It notes that by Blackwell's theorem the conditional expectation
+given a sufficient statistic with a complete family is the unbiased estimator of uniformly minimum
 variance (pp. 376–377 of {cite}`LehmannStein1950`). Stein's paper of the same year treats the
-unbiased estimators with the smallest variance at one parameter, and characterises them by
-orthogonality relations {cite:p}`Stein1950`. Hoel's note of 1951 treats densities of exponential
-form with one parameter, where the uniqueness theorem for Laplace transforms gives the uniqueness
-of the unbiased estimator that is a function of the sufficient statistic {cite:p}`Hoel1951`.
-
-Cramér's book of 1946 proves the information inequality for a real parameter, for estimators with
-a bias, with the case of equality (§32.3 of {cite}`Cramer1946`). The form for several parameters
-is in the book of Polyanskiy and Wu (Section 29.1 of {cite}`PolyanskiyWu2024`), which the
-definition of the Fisher information follows.
+unbiased estimators with the smallest variance at one parameter, and characterises them by a
+linear functional; orthogonality relations are a step of the proof (pp. 407–408 of
+{cite}`Stein1950`). Hoel's note of 1951 treats densities of exponential form with one parameter,
+where the uniqueness theorem for Laplace transforms gives the uniqueness of the unbiased estimator
+that is a function of the sufficient statistic {cite:p}`Hoel1951`.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, to files in the directory `TauCeti/Statistics`. Sufficient statistics and the factorisation theorem are in the files `Basic.lean` and `Factorization.lean` of its
-subdirectory `Sufficiency`, and the theorems of Rao–Blackwell and Lehmann–Scheffé are in `Estimation/RaoBlackwell.lean`, all by the Tau Ceti contributors. Complete statistics are in
-`Completeness/Basic.lean`, unbiased estimators in `Estimation/Unbiased.lean`, and the information inequality is in `Estimation/Information.lean` (by Claude). In Tau Ceti a statistic is sufficient if a single Markov
-kernel gives the conditional distributions for all parameters. For standard Borel spaces this is equivalent to {prf:ref}`def-sufficient-statistic`.
+The formalisation links on this page point to Mathlib for two facts on conditional expectations that are used for the theorem of Rao–Blackwell, and otherwise to Tau Ceti. The file
+`ConditionalExpectation/CondJensen.lean` of the directory `Mathlib/MeasureTheory/Function` (by Yongxi Lin and Thomas Zhu) has Jensen's inequality, and the file `Mathlib/Probability/CondVar.lean` (by Yaël Dillies) has the conditional variance. In the directory
+`TauCeti/Statistics` sufficient statistics and the factorisation theorem are in the files `Basic.lean` and `Factorization.lean` of the subdirectory `Sufficiency`, and the theorems of Rao–Blackwell and Lehmann–Scheffé are in
+`Estimation/RaoBlackwell.lean`. These files are by the Tau Ceti contributors, and so is `TauCeti/Probability/Moments/Variance.lean`, which has the equation of the mean squared error. Complete statistics are in
+`Completeness/Basic.lean`, unbiased estimators in `Estimation/Unbiased.lean`, the information inequality is in `Estimation/Information.lean`, and the file
+`MissingData/FisherIdentity.lean` has the score for a parameter with several coordinates; these four files are by Claude. In Tau Ceti a statistic is sufficient if a single Markov kernel gives the conditional distributions for all parameters. For standard Borel spaces this is equivalent to
+{prf:ref}`def-sufficient-statistic`. Efficient estimators in the sense of {prf:ref}`def-efficient-estimator` were not found in the two libraries at these commits.

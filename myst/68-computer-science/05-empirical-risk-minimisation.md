@@ -14,7 +14,8 @@ This page contains, as its main results, the predictors with the smallest risk f
 ({prf:ref}`thm-calibration-of-convex-surrogates`); and the Cover–Hart theorem on the rule of the nearest neighbour ({prf:ref}`thm-cover-hart`).
 
 It also contains the definitions of loss functions, predictors, and the risk ({prf:ref}`def-risk-of-a-predictor`), of the empirical risk and its minimisers ({prf:ref}`def-empirical-risk`), and of the regularised empirical risk
-({prf:ref}`def-regularised-empirical-risk`); the decomposition of the excess risk ({prf:ref}`prop-approximation-and-estimation-error`); the decomposition into bias, variance, and noise ({prf:ref}`thm-bias-variance-decomposition`); examples of overfitting
+({prf:ref}`def-regularised-empirical-risk`); the definitions of the conditional probabilities of the classes ({prf:ref}`def-conditional-class-probabilities`), of the surrogate risk ({prf:ref}`def-surrogate-risk`), and of the rule of the nearest neighbour
+({prf:ref}`def-nearest-neighbour-rule`); the decomposition of the excess risk ({prf:ref}`prop-approximation-and-estimation-error`); the decomposition into bias, variance, and noise ({prf:ref}`thm-bias-variance-decomposition`); examples of overfitting
 ({prf:ref}`ex-overfitting`); and the selection of a predictor by a validation sample ({prf:ref}`prop-selection-by-validation`).
 
 **Conventions.**
@@ -56,8 +57,13 @@ By {prf:ref}`thm-conditional-expectation-projection`(2) $m(X)$ is square integra
 square integrable, then neither are $f(X)-m(X)$ and $Y-f(X)$, and both sides are $\infty$.
 :::
 
-Let $\mathcal{Y}$ be a finite set. By {prf:ref}`prop-conditional-expectation-given-a-map` there are measurable functions $\eta_k\colon\mathcal{X}\to[0,1]$ for $k\in\mathcal{Y}$ with $P(Y=k\mid X)=\eta_k(X)$ almost surely and $\sum_k\eta_k=1$. They are the conditional probabilities of
-the classes.
+:::{prf:definition} Conditional probabilities of the classes
+:label: def-conditional-class-probabilities
+
+Let $\mathcal{Y}$ be a finite set of classes. The *conditional probabilities of the classes* are measurable functions $\eta_k\colon\mathcal{X}\to[0,1]$ for $k\in\mathcal{Y}$ with $P(Y=k\mid X)=\eta_k(X)$ almost surely for every $k$ and with $\sum_k\eta_k=1$.
+:::
+
+By {prf:ref}`prop-conditional-expectation-given-a-map` there are such functions, and each of them is unique up to equality $P_X$-almost everywhere.
 
 :::{prf:theorem} Bayes classifier
 :label: thm-bayes-classifier
@@ -240,7 +246,7 @@ The left side is the mean over all functions $g\colon C\to\{0,1\}$ of the number
 $q\geq\frac17$.
 :::
 
-So for no $n$ is there a method that from $n$ observations finds, for all distributions on an infinite set for which some classifier makes no error, with a probability of more than $\frac67$ a classifier with a risk less than $\frac18$. By {prf:ref}`thm-finite-classes-of-predictors`(3)
+So for no $n$ is there a method that from $n$ observations finds, for all distributions on a set with infinitely many points $x$ whose sets $\{x\}$ are measurable, for which some classifier makes no error, with a probability of more than $\frac67$ a classifier with a risk less than $\frac18$. By {prf:ref}`thm-finite-classes-of-predictors`(3)
 empirical risk minimisation does this if the function $g$ is known to belong to a given finite class and $n$ is large enough.
 
 :::{prf:proposition} Selection by validation
@@ -264,12 +270,20 @@ general again too small in the mean. For an unbiased estimate of its risk one ne
 (sec-erm-convex-surrogates)=
 ## Convex surrogate losses
 
-For classification with two classes the empirical risk is not a convex function of a parameter, and its minimisation can be difficult. One replaces the loss by a convex function. Let $\mathcal{Y}=\{-1,1\}$, and let $\eta(x)=P(Y=1\mid X=x)$, as a measurable function $\eta\colon\mathcal{X}\to[0,1]$. For a measurable function
-$g\colon\mathcal{X}\to\mathbb{R}$ let $c_g$ be the classifier with $c_g(x)=1$ if $g(x)\geq0$, and $c_g(x)=-1$ if $g(x)<0$. For a function $\varphi\colon\mathbb{R}\to[0,\infty)$ let
+For classification with two classes the empirical risk is not a convex function of a parameter, and its minimisation can be difficult. One replaces the loss by a convex function.
+
+:::{prf:definition} Surrogate risk
+:label: def-surrogate-risk
+
+Let $\mathcal{Y}=\{-1,1\}$, and let $\varphi\colon\mathbb{R}\to[0,\infty)$ be a Borel measurable function, the *surrogate loss*. For a measurable function $g\colon\mathcal{X}\to\mathbb{R}$ let $c_g$ be the classifier with $c_g(x)=1$ if $g(x)\geq0$, and $c_g(x)=-1$ if
+$g(x)<0$. The *surrogate risk* of $g$ is
 $$
-R_\varphi(g)=\mathbb{E}\big(\varphi(Y\,g(X))\big),\qquad R_\varphi^{*}=\inf_gR_\varphi(g) ,
+R_\varphi(g)=\mathbb{E}\big(\varphi(Y\,g(X))\big)\in[0,\infty] ,
 $$
-where the infimum is over all measurable functions. We write $R(c_g)$ and $R^{*}$ for the risk and the Bayes risk in classification.
+and $R_\varphi^{*}$ is the infimum of $R_\varphi(g)$ over all measurable functions $g\colon\mathcal{X}\to\mathbb{R}$.
+:::
+
+We write $R(c_g)$ and $R^{*}$ for the risk and the Bayes risk in classification, and $\eta=\eta_1$ for the conditional probability of the class $1$ ({prf:ref}`def-conditional-class-probabilities`).
 
 :::{prf:theorem} Calibration of convex surrogate losses
 :label: thm-calibration-of-convex-surrogates
@@ -319,8 +333,12 @@ $\varphi(a)=(1-a)^2$ we have $H(t)=4t(1-t)$ and $\psi(r)=r^2$. For the logistic 
 (sec-erm-nearest-neighbour)=
 ## The nearest neighbour
 
-Let $\mathcal{X}$ be a separable metric space with the metric $d$ and the $\sigma$-algebra of the Borel sets, and let $\mathcal{Y}$ be a finite set of classes. For a sample $(X_1,Y_1),\dots,(X_n,Y_n)$ and $x\in\mathcal{X}$ let $J_n(x)$ be the smallest index $i\leq n$ for which $d(x,X_i)$ is smallest. The
-*rule of the nearest neighbour* predicts for $x$ the class $Y_{J_n(x)}$.
+:::{prf:definition} Rule of the nearest neighbour
+:label: def-nearest-neighbour-rule
+
+Let $\mathcal{X}$ be a separable metric space with the metric $d$ and the $\sigma$-algebra of the Borel sets, and let $\mathcal{Y}$ be a finite set of classes. For a sample $(X_1,Y_1),\dots,(X_n,Y_n)$ and $x\in\mathcal{X}$ let $J_n(x)$ be the smallest index $i\leq n$ for
+which $d(x,X_i)$ is smallest. The *rule of the nearest neighbour* predicts for $x$ the class $Y_{J_n(x)}$.
+:::
 
 :::{prf:theorem} Cover–Hart theorem
 :label: thm-cover-hart
@@ -357,21 +375,32 @@ So for a large sample the probability of an error of this rule is at most about 
 
 % history
 
-Cover and Hart's paper of 1967 introduces the bounds for the rule of the nearest neighbour, for
-two classes and for finitely many classes {cite:p}`CoverHart1967`. Ehrenfeucht, Haussler, Kearns,
-and Valiant's paper of 1989 gives a lower bound for the number of examples that every learning
-algorithm needs, by means of distributions for which the values of the function at unseen points
-are random {cite:p}`EhrenfeuchtHausslerKearnsValiant1989`. The proof of the no free lunch theorem
-on this page uses the same idea in its simplest form.
+The first rule of the type of the nearest neighbour appears to be that of Fix and Hodges, which
+takes the most frequent class among several nearest neighbours, and whose consistency they proved;
+this is reported by Cover and Hart (p. 22 of {cite}`CoverHart1967`). Cover and Hart's paper of
+1967 introduces the bounds for the rule of the nearest neighbour, for two classes and for finitely
+many classes {cite:p}`CoverHart1967`.
 
-Bartlett, Jordan, and McAuliffe's paper of 2006 characterises the convex surrogate losses for
-which the minimisation of the surrogate risk leads to the Bayes risk, and proves the inequality
-with the function $\psi$ {cite:p}`BartlettJordanMcAuliffe2006`. Boucheron, Bousquet, and Lugosi's
-survey of 2005 presents the theory of classification by empirical risk minimisation, with the
-inequality for the excess risk, convex losses, and the selection of models
-{cite:p}`BoucheronBousquetLugosi2005`. The bound for the mean of a maximum of finitely many
-variables is in the book of Boucheron, Lugosi, and Massart (Theorem 2.5 of
-{cite}`BoucheronLugosiMassart2013`).
+Vapnik and Chervonenkis's paper of 1971 bounds the probability of a large deviation between the
+relative frequencies and the probabilities of the events of a class, for all these events at the
+same time (Theorem 2 of {cite}`VapnikChervonenkis1971`). Boucheron, Bousquet, and Lugosi's survey
+credits Vapnik and Chervonenkis with the use of such uniform bounds in classification (p. 329 of
+{cite}`BoucheronBousquetLugosi2005`). Ehrenfeucht, Haussler, Kearns, and Valiant's paper of 1989
+gives a lower bound for the number of examples that every learning algorithm needs, by means of
+distributions for which the values of the function at unseen points are random
+{cite:p}`EhrenfeuchtHausslerKearnsValiant1989`. The proof of the no free lunch theorem on this
+page uses the same idea in its simplest form.
+
+Zhang proved an inequality between the excess risk of a classifier and the excess surrogate risk,
+with a power of the latter, under a condition on the function $H$; the survey of Boucheron,
+Bousquet, and Lugosi states it (pp. 334–335 of {cite}`BoucheronBousquetLugosi2005`). Bartlett,
+Jordan, and McAuliffe's paper of 2006 characterises the convex surrogate losses for which the
+minimisation of the surrogate risk leads to the Bayes risk, and proves the inequality with the
+function $\psi$ {cite:p}`BartlettJordanMcAuliffe2006`. The survey of 2005 presents the theory of
+classification by empirical risk minimisation, with the inequality for the excess risk, convex
+losses, and the selection of models {cite:p}`BoucheronBousquetLugosi2005`. The bound for the mean
+of a maximum of finitely many variables is in the book of Boucheron, Lugosi, and Massart (Theorem
+2.5 of {cite}`BoucheronLugosiMassart2013`).
 
 The book of Bishop and Bishop treats the squared loss, the regression function, the decomposition
 into bias, variance, and noise, and the rule of the largest conditional probability in the context
@@ -379,8 +408,9 @@ of neural networks (Sections 4.2, 4.3, and 5.2 of {cite}`BishopBishop2024`).
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, except for the regression function, for which there is a link to the conditional variance in the file `Mathlib/Probability/CondVar.lean` of Mathlib (by Yaël Dillies). In Tau
-Ceti the files on classification with two classes are in the directory `TauCeti/Statistics/Learning`: `Risk/Basic.lean` and `NearestNeighbor/CoverHart.lean` (by Claude),
-`Risk/BayesClassifier.lean` (by Codex), and `Risk/Calibration.lean` (by the Tau Ceti contributors). The risk for a general loss function and the sub-Gaussian bound for the empirical risk are in the files
-`Risk.lean` and `Hoeffding.lean` of the directory `TauCeti/Statistics/PACBayes` (by Claude), and the bound for the maximum of finitely many sub-Gaussian variables is in
-`Concentration/SubgaussianTail.lean` of the directory `TauCeti/Probability` (by Codex).
+The formalisation links on this page point to Tau Ceti, except for the regression function, for which there are links to Mathlib: to the conditional expectation as an orthogonal projection, in the files `ConditionalExpectation/CondexpL2.lean` and `ConditionalExpectation/Basic.lean` of the directory
+`Mathlib/MeasureTheory/Function` (by Rémy Degenne), and to the conditional variance, in the file `Mathlib/Probability/CondVar.lean` (by Yaël Dillies). In Tau Ceti the files on classification with two classes are in the directory
+`TauCeti/Statistics/Learning`. In its subdirectory `Risk` these are `Basic.lean` (by Claude), `RegressionFunction.lean` and `BayesClassifier.lean` (by Codex), and `Calibration.lean` (by the Tau Ceti contributors). The inequality of
+{prf:ref}`thm-cover-hart` is in `NearestNeighbor/CoverHart.lean` (by Claude). The directory `TauCeti/Statistics/PACBayes` has the risk for a general loss function in `Risk.lean` and the sub-Gaussian bound for the empirical risk in `Hoeffding.lean` (both by Claude). Three files of the
+directory `TauCeti/Probability` are used as well: `Concentration/SubgaussianTail.lean` (by Codex) for the probability that the maximum of finitely many sub-Gaussian variables is large, `Moments/SubGamma.lean` for the expectation of such a maximum,
+and `Moments/Variance.lean` for the mean squared error (both by the Tau Ceti contributors). The rule of the nearest neighbour itself was not found in the two libraries at these commits.

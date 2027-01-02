@@ -170,7 +170,8 @@ In (1) and (2) we used only that the variables are pairwise uncorrelated with th
 :::
 
 So division by $n-1$ gives an estimator of the variance without a systematic error, and division by $n$ gives on the average a number that is
-too small: the observations are closer to their own mean than to $m$.
+too small: by {prf:ref}`prop-sums-of-squares`(1) the sum of the squares $(X_i-c)^2$ is smallest for $c=\bar X_n$, and so
+$\sum_i(X_i-\bar X_n)^2\leq\sum_i(X_i-m)^2$.
 
 :::{prf:theorem} Limits of the sample mean and the sample variance
 :label: thm-limits-of-sample-mean-and-variance
@@ -379,7 +380,7 @@ $K''''(0)+3K''(0)^2$. By {prf:ref}`thm-holomorphic-moment-generating-function` t
 $K''(0)=\mathbb{E}(X^2)$.
 :::
 
-With the kurtosis $\beta$ of the sample the formula of {prf:ref}`thm-moments-of-sample-variance`(3) is
+With the kurtosis $\beta$ of the distribution of $X_1$ the formula of {prf:ref}`thm-moments-of-sample-variance`(3) is
 $\operatorname{Var}(S_n^2)=\sigma^4\big(\frac2{n-1}+\frac{\beta-3}n\big)$. For normal samples $\beta=3$, and this is $\frac{2\sigma^4}{n-1}$,
 in accordance with {prf:ref}`thm-normal-samples`(2).
 
@@ -453,30 +454,45 @@ one is $\frac13$, and the fourth one is $\frac15$.
 
 % history
 
-Student's paper of 1908 studies the means of small samples from a normal population
-{cite:p}`Student1908`. Its Section I computes the first four moments of the variance of the
-sample, with the divisor $n$, and finds that they are those of a curve that we call a gamma
+The chi-squared distribution was found by Helmert and by Karl Pearson, as Cramér reports (p. 234
+of {cite}`Cramer1946`). Student's paper of 1908 studies the means of small samples from a normal
+population {cite:p}`Student1908`. Its Section I computes the first four moments of the variance of
+the sample, with the divisor $n$, and finds that they are those of a curve that we call a gamma
 distribution. The paper says that there is no proof that this is the distribution, and it assumes
 it in what follows. Section II shows that the squares of the mean and of the standard deviation
 are uncorrelated, and Section III derives from this the density of the quotient of the deviation
-of the mean and the standard deviation of the sample. The proof of {prf:ref}`thm-normal-samples`
-with an orthogonal transformation is in Cramér's book of 1946 (§29.3 of {cite}`Cramer1946`).
+of the mean and the standard deviation of the sample.
 
-Doob's paper of 1935 derives the limit distributions of differentiable functions of the empirical
-moments from the central limit theorem (Theorem 1, pp. 166–167 of {cite}`Doob1935`). Cramér's book
-{cite:p}`Cramer1946` gives the moments and the limit distributions of the empirical central
-moments in its Chapters 27 and 28.
+Fisher's paper of 1925 supplies the proofs that Student's paper lacks. It regards the observations
+as the coordinates of a point of a Euclidean space and finds the joint density of the mean and the
+standard deviation. From this it obtains their independence, the distribution of the variance, and
+the distribution of Student's ratio, now with the divisor $n-1$ (Sections 2 and 3 of
+{cite}`Fisher1925Student`). Cramér's book of 1946 has the proof of {prf:ref}`thm-normal-samples`
+with an orthogonal transformation (§29.3 of {cite}`Cramer1946`). It credits Helmert, Pearson, and
+Student with isolated results on the exact distributions, and Fisher with their systematic study
+and with rigorous proofs (p. 379 of {cite}`Cramer1946`).
 
-Wilkins's note of 1944 proves the inequality of {prf:ref}`thm-skewness-kurtosis-inequality`(2) for
-finitely many numbers, with the case of equality {cite:p}`Wilkins1944`.
+Doob's paper of 1935 derives from the central limit theorem the limit distributions of functions
+of the first two empirical moments that have continuous second derivatives (Theorem 1, pp. 166–167
+of {cite}`Doob1935`). Cramér's book gives the moments and the limit distributions of the empirical
+central moments in its Chapters 27 and 28.
+
+Pearson's paper of 1916 proves the inequality of {prf:ref}`thm-skewness-kurtosis-inequality`(2)
+for finitely many numbers by means of a determinant of sums of powers, and says that the proof is
+due to G. N. Watson (pp. 432–433 of {cite}`Pearson1916`). Wilkins's note of 1944 gives another
+proof and the case of equality {cite:p}`Wilkins1944`.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, except for the central limit theorem, which is in the file
-`CentralLimitTheorem.lean` of the directory `Mathlib/Probability` of Mathlib (by Thomas Zhu, Etienne Marion, and Ivo
-Malinowski). The mean and the sample variance of finitely many numbers are defined in the file `Convex/FiniteMean.lean` of the
-directory `TauCeti/Analysis`. Their expectations and limits are in the files `Moments/Sample/Mean.lean`,
-`Moments/Sample/Variance.lean`, and `StrongLaw.lean` of the directory `TauCeti/Probability`. These files are by
-the Tau Ceti contributors. The files on the chi-squared distributions and the Student distributions, in the subdirectory
-`Distributions`, and the file `GaussianSample/Basic.lean` of the directory `TauCeti/Statistics` on samples from
-normal distributions are by Claude and Codex. Skewness and kurtosis were not found in the two libraries at these commits.
+The formalisation links on this page point to Mathlib for the strong law of large numbers and the central limit theorem, in the files
+`StrongLaw.lean` (by Sébastien Gouëzel) and `CentralLimitTheorem.lean` (by Thomas Zhu, Etienne Marion, and Ivo
+Malinowski) of the directory `Mathlib/Probability`, and otherwise to Tau Ceti. There the mean and the sample variance of finitely
+many numbers are defined in the file `Convex/FiniteMean.lean` of the directory `TauCeti/Analysis`, and the sums of squares
+are in the files `Finset/SquaredDeviation.lean` and `Finset/WeightedVariance.lean` of the directory
+`TauCeti/Algebra/BigOperators`. The expectations and the limit of the sample variance are in the files
+`Moments/Sample/Mean.lean` and `Moments/Sample/Variance.lean` of the directory `TauCeti/Probability`. These
+files are by the Tau Ceti contributors. Empirical moments are in `Samples/EmpiricalMean.lean` (by Claude) and samples from normal
+distributions in `GaussianSample/Basic.lean` (by Codex), two files of the directory `TauCeti/Statistics`. The files on the
+chi-squared distributions, the Student distributions, and the multivariate $t$ distributions are in the directory
+`TauCeti/Probability/Distributions`, by Claude, Codex, and the Tau Ceti contributors. Skewness and kurtosis were not found in the two
+libraries at these commits.

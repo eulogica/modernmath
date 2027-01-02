@@ -31,7 +31,7 @@ $\operatorname{Cov}$ (Definition~\ref{def:variance-covariance}).
 
 \begin{definition}[Sample mean, sample variance, and empirical moments]\label{def:sample-mean-and-variance}
 \uses{def:variance-covariance, def:independence}
-\origin{\cite[\S27.1, p.~343, and \S27.6, p.~351]{Cramer1946} (the mean and the moments; the divisor $n-1$ in \S27.6)}
+\origin{\cite[\S27.1, p.~342, and \S27.6, p.~351]{Cramer1946} (the mean and the moments; the divisor $n-1$ in \S27.6)}
 \othermeaning{\cite[Section~I]{Student1908}: the standard deviation of the sample has the divisor $n$}
 Let $x=(x_1,\dots,x_n)\in\mathbb{R}^n$. The \emph{sample mean} of $x$ is the number
 \[
@@ -166,7 +166,8 @@ In (1) and (2) we used only that the variables are pairwise uncorrelated with th
 \end{proof}
 
 So division by $n-1$ gives an estimator of the variance without a systematic error, and division by $n$ gives on the average a number that is
-too small: the observations are closer to their own mean than to $m$.
+too small: by Proposition~\ref{prop:sums-of-squares}(1) the sum of the squares $(X_i-c)^2$ is smallest for $c=\bar X_n$, and so
+$\sum_i(X_i-\bar X_n)^2\leq\sum_i(X_i-m)^2$.
 
 \begin{theorem}[Limits of the sample mean and the sample variance]\label{thm:limits-of-sample-mean-and-variance}
 \uses{def:sample-mean-and-variance, def:convergence-in-distribution, def:normal-distribution, thm:multivariate-normal-distributions}
@@ -292,6 +293,7 @@ has the chi-squared distribution with $j+k$ degrees of freedom.
 
 \begin{theorem}[Sample mean and sample variance of a normal sample]\label{thm:normal-samples}
 \uses{def:sample-mean-and-variance, def:chi-squared-and-student-distributions, def:normal-distribution}
+\earliest{\cite[Sections~2 and~3]{Fisher1925Student} for the independence of $\bar X_n$ and $S_n^2$ and for the distributions in (2) and (3)}
 \origin{\cite[\S29.3, pp.~381--386, for items (1) and (2), and \S29.4, pp.~387--388, for item (3)]{Cramer1946}}
 Let $n\geq2$, and let $X_1,\dots,X_n$ be a sample from the normal distribution $N(m,\sigma^2)$ with $\sigma>0$.
 \begin{enumerate}
@@ -331,7 +333,7 @@ The distribution in (3) does not depend on $m$ and $\sigma$. The quotient with $
 
 \begin{definition}[Skewness and kurtosis]\label{def:skewness-and-kurtosis}
 \uses{def:variance-covariance, def:sample-mean-and-variance}
-\origin{\cite[\S15.8, pp.~183--185]{Cramer1946}; \cite[p.~333]{Wilkins1944} for data}
+\origin{\cite[\S15.8, pp.~183--185]{Cramer1946}; \cite[(27.1.3), p.~342]{Cramer1946} for data}
 \othername{\cite[\S15.8, pp.~184--185]{Cramer1946}: the number $\beta-3$ is the coefficient of excess}
 Let $X$ be a real random variable with $\mathbb{E}(X^4)<\infty$, with the expectation $m$, and with the variance $\sigma^2>0$. The
 \emph{skewness} and the \emph{kurtosis} of $X$, and of its distribution, are the numbers
@@ -378,12 +380,13 @@ $K''''(0)+3K''(0)^2$. By Theorem~\ref{thm:holomorphic-moment-generating-function
 $K''(0)=\mathbb{E}(X^2)$.
 \end{proof}
 
-With the kurtosis $\beta$ of the sample the formula of Theorem~\ref{thm:moments-of-sample-variance}(3) is
+With the kurtosis $\beta$ of the distribution of $X_1$ the formula of Theorem~\ref{thm:moments-of-sample-variance}(3) is
 $\operatorname{Var}(S_n^2)=\sigma^4\big(\frac2{n-1}+\frac{\beta-3}n\big)$. For normal samples $\beta=3$, and this is $\frac{2\sigma^4}{n-1}$,
 in accordance with Theorem~\ref{thm:normal-samples}(2).
 
 \begin{theorem}[Inequality between skewness and kurtosis]\label{thm:skewness-kurtosis-inequality}
 \uses{def:skewness-and-kurtosis}
+\earliest{\cite[pp.~432--433]{Pearson1916} for the inequality in item (2), by a determinant of sums of powers}
 \origin{\cite[inequality (1), pp.~333--334]{Wilkins1944} for item (2)}
 \begin{enumerate}
 \item Let $X$ be a real random variable with $\mathbb{E}(X^4)<\infty$ and $\operatorname{Var}(X)>0$. Then
@@ -453,27 +456,39 @@ one is $\frac13$, and the fourth one is $\frac15$.
 
 \history
 
+The chi-squared distribution was found by Helmert and by Karl Pearson, as Cramér reports \cite[p.~234]{Cramer1946}.
 Student's paper of 1908 studies the means of small samples from a normal population \cite{Student1908}. Its Section~I computes the first four
 moments of the variance of the sample, with the divisor $n$, and finds that they are those of a curve that we call a gamma distribution. The
 paper says that there is no proof that this is the distribution, and it assumes it in what follows. Section~II shows that the squares of the
 mean and of the standard deviation are uncorrelated, and Section~III derives from this the density of the quotient of
-the deviation of the mean and the standard deviation of the sample. The proof of
-Theorem~\ref{thm:normal-samples} with an orthogonal transformation is in Cramér's book of 1946 \cite[\S29.3]{Cramer1946}.
+the deviation of the mean and the standard deviation of the sample.
 
-Doob's paper of 1935 derives the limit distributions of differentiable functions of the empirical moments from the central limit theorem
-\cite[Theorem~1, pp.~166--167]{Doob1935}. Cramér's book \cite{Cramer1946} gives the moments and the limit distributions of the empirical
-central moments in its Chapters~27 and~28.
+Fisher's paper of 1925 supplies the proofs that Student's paper lacks. It regards the observations as the coordinates of a point of a
+Euclidean space and finds the joint density of the mean and the standard deviation. From this it obtains their independence, the distribution
+of the variance, and the distribution of Student's ratio, now with the divisor $n-1$ \cite[Sections~2 and~3]{Fisher1925Student}. Cramér's book
+of 1946 has the proof of Theorem~\ref{thm:normal-samples} with an orthogonal transformation \cite[\S29.3]{Cramer1946}. It credits Helmert,
+Pearson, and Student with isolated results on the exact distributions, and Fisher with their systematic study and with rigorous proofs
+\cite[p.~379]{Cramer1946}.
 
-Wilkins's note of 1944 proves the inequality of Theorem~\ref{thm:skewness-kurtosis-inequality}(2) for finitely many numbers, with the case of
-equality \cite{Wilkins1944}.
+Doob's paper of 1935 derives from the central limit theorem the limit distributions of functions of the first two empirical moments that have
+continuous second derivatives \cite[Theorem~1, pp.~166--167]{Doob1935}. Cramér's book gives the moments and the limit distributions of the
+empirical central moments in its Chapters~27 and~28.
+
+Pearson's paper of 1916 proves the inequality of Theorem~\ref{thm:skewness-kurtosis-inequality}(2) for finitely many numbers by means of a
+determinant of sums of powers, and says that the proof is due to G. N. Watson \cite[pp.~432--433]{Pearson1916}. Wilkins's note of 1944 gives
+another proof and the case of equality \cite{Wilkins1944}.
 
 % formalisation-note
 
-The formalisation links on this page point to Tau Ceti, except for the central limit theorem, which is in the file
-\nolinkurl{CentralLimitTheorem.lean} of the directory \nolinkurl{Mathlib/Probability} of Mathlib (by Thomas Zhu, Etienne Marion, and Ivo
-Malinowski). The mean and the sample variance of finitely many numbers are defined in the file \nolinkurl{Convex/FiniteMean.lean} of the
-directory \nolinkurl{TauCeti/Analysis}. Their expectations and limits are in the files \nolinkurl{Moments/Sample/Mean.lean},
-\nolinkurl{Moments/Sample/Variance.lean}, and \nolinkurl{StrongLaw.lean} of the directory \nolinkurl{TauCeti/Probability}. These files are by
-the Tau Ceti contributors. The files on the chi-squared distributions and the Student distributions, in the subdirectory
-\nolinkurl{Distributions}, and the file \nolinkurl{GaussianSample/Basic.lean} of the directory \nolinkurl{TauCeti/Statistics} on samples from
-normal distributions are by Claude and Codex. Skewness and kurtosis were not found in the two libraries at these commits.
+The formalisation links on this page point to Mathlib for the strong law of large numbers and the central limit theorem, in the files
+\nolinkurl{StrongLaw.lean} (by Sébastien Gouëzel) and \nolinkurl{CentralLimitTheorem.lean} (by Thomas Zhu, Etienne Marion, and Ivo
+Malinowski) of the directory \nolinkurl{Mathlib/Probability}, and otherwise to Tau Ceti. There the mean and the sample variance of finitely
+many numbers are defined in the file \nolinkurl{Convex/FiniteMean.lean} of the directory \nolinkurl{TauCeti/Analysis}, and the sums of squares
+are in the files \nolinkurl{Finset/SquaredDeviation.lean} and \nolinkurl{Finset/WeightedVariance.lean} of the directory
+\nolinkurl{TauCeti/Algebra/BigOperators}. The expectations and the limit of the sample variance are in the files
+\nolinkurl{Moments/Sample/Mean.lean} and \nolinkurl{Moments/Sample/Variance.lean} of the directory \nolinkurl{TauCeti/Probability}. These
+files are by the Tau Ceti contributors. Empirical moments are in \nolinkurl{Samples/EmpiricalMean.lean} (by Claude) and samples from normal
+distributions in \nolinkurl{GaussianSample/Basic.lean} (by Codex), two files of the directory \nolinkurl{TauCeti/Statistics}. The files on the
+chi-squared distributions, the Student distributions, and the multivariate $t$ distributions are in the directory
+\nolinkurl{TauCeti/Probability/Distributions}, by Claude, Codex, and the Tau Ceti contributors. Skewness and kurtosis were not found in the two
+libraries at these commits.
