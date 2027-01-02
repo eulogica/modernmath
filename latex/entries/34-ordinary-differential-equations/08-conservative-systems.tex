@@ -145,8 +145,9 @@ The claims for $a$ follow if we apply these to the potential $x\mapsto V(-x)$ an
 \uses{def:conservative-equation, def:improper-integral}
 \earliest{\cite[Section~1, pp.~1--4 of the reprint]{Weierstrass1866} (for $x'^2=F(x)$ with a function $F$ that has simple zeros at $a$ and
   $b$)}
+Consider the conservative equation $x''=-V'(x)$.
 \begin{enumerate}
-\item Let $a<b$ be points of $I$ and let $E\in\mathbb{R}$ with
+\item Let $a<b$ be points of $I$, and let $E$ be a real number with
   \[
   V(a)=V(b)=E,\qquad V<E\text{ on }(a,b),\qquad V'(a)\ne0,\qquad V'(b)\ne0.
   \]
@@ -716,5 +717,6 @@ The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The 
 satisfies a conservative equation with one degree of freedom, is in the folder \nolinkurl{Geometry/Symplectic/Hamiltonian/CentralForce}:
 the time as an integral is in its file \nolinkurl{TurningPoint.lean}, and the oscillation between two turning points in
 \nolinkurl{Oscillation.lean}. The pendulum is treated with the elliptic functions of Jacobi in the file
-\nolinkurl{Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean}. Formal versions of the theorems on isochronous potentials and on
-friction, and of the predator-prey equations, were not found.
+\nolinkurl{Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean}. The points whose orbits tend to given points are in the file
+\nolinkurl{Dynamics/Flow/Stable.lean}. Formal versions of the theorems on isochronous potentials and on friction, and of the predator-prey
+equations, were not found.

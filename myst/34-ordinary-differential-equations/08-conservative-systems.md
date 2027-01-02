@@ -146,7 +146,9 @@ The claims for $a$ follow if we apply these to the potential $x\mapsto V(-x)$ an
 :::{prf:theorem} Oscillations between turning points
 :label: thm-oscillations-between-turning-points
 
-1. Let $a<b$ be points of $I$ and let $E\in\mathbb{R}$ with
+Consider the conservative equation $x''=-V'(x)$.
+
+1. Let $a<b$ be points of $I$, and let $E$ be a real number with
 
    $$
    V(a)=V(b)=E,\qquad V<E\text{ on }(a,b),\qquad V'(a)\ne0,\qquad V'(b)\ne0.
@@ -729,5 +731,6 @@ friction, and they show that it fails if the friction is too weak at small veloc
 The linked results are formalised in Tau Ceti by the Tau Ceti contributors. The motion in a central field, whose distance from the centre
 satisfies a conservative equation with one degree of freedom, is in the folder `Geometry/Symplectic/Hamiltonian/CentralForce`: the time as
 an integral is in its file `TurningPoint.lean`, and the oscillation between two turning points in `Oscillation.lean`. The pendulum is
-treated with the elliptic functions of Jacobi in the file `Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean`. Formal versions of the
-theorems on isochronous potentials and on friction, and of the predator-prey equations, were not found.
+treated with the elliptic functions of Jacobi in the file `Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean`. The points whose orbits
+tend to given points are in the file `Dynamics/Flow/Stable.lean`. Formal versions of the theorems on isochronous potentials and on
+friction, and of the predator-prey equations, were not found.

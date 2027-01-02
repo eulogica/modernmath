@@ -523,7 +523,7 @@ and its derivative at $r_0=1$ is $-\frac12\cdot(-2)e^{-4\pi}=e^{-4\pi}$, in agre
 :::{prf:example} Predator-prey equations with limited growth
 :label: ex-predator-prey-with-limited-growth
 
-Let $\alpha,\beta,\gamma,\delta,\kappa>0$. The system
+Let $\alpha$, $\beta$, $\gamma$, $\delta$, and $\kappa$ be positive numbers. The system
 
 $$
 x'=x(\alpha-\kappa x-\beta y),\qquad y'=y(\delta x-\gamma)
@@ -570,3 +570,10 @@ criterion (Lemma 2.2 of {cite}`Khalil2002`).
 
 The equation of van der Pol and Liénard's theorem come from the theory of electric circuits. Both books cited for
 {prf:ref}`thm-lienard-equation` derive the system {eq}`eq-lienard-system` from a circuit with a nonlinear resistor.
+
+% formalisation-note
+
+The linked results are formalised in Tau Ceti by the Tau Ceti contributors. They concern vector fields on manifolds. The time at which an
+orbit meets a transverse section is in the file `Geometry/Manifold/Flow/HittingTime.lean`, and the derivative of the return map of a closed
+orbit in the files `ReturnDerivative.lean` and `Monodromy.lean` of the same folder. Formal versions of the Poincaré–Bendixson theorem, of
+the Bendixson–Dulac criterion, and of the theorem on Liénard's equation were not found.

@@ -75,8 +75,10 @@ $\Omega(X_H(t,z),v)=\langle\nabla H(t,z),v\rangle$ for all $v\in\mathbb{R}^{2n}$
 
 \begin{example}[Harmonic oscillator and Newton's equations]\label{ex:oscillator-in-phase-space}
 \uses{def:hamiltonian-system, def:positive-definite-matrix}
+In (1) the position is a number, and in (2) it is a point of $\mathbb{R}^n$.
 \begin{enumerate}
-\item Let $m,\omega>0$ and $H(q,p)=\frac{p^2}{2m}+\frac{m\omega^2q^2}2$ on $\mathbb{R}^2$. Hamilton's equations are
+\item Let $m,\omega>0$, and consider on $\mathbb{R}^2$ the Hamiltonian $H(q,p)=\frac{p^2}{2m}+\frac{m\omega^2q^2}2$. Hamilton's equations
+  are
   \[
   q'=\frac pm,\qquad p'=-m\omega^2q.
   \]
@@ -316,9 +318,9 @@ points, then the derivative in (1) is $0$, and the curve solves the Euler--Lagra
 \earliest{\cite[art.~6, equation~(31.)]{Hamilton1835} (item (2), for systems of points)}
 \origin{\cite[Theorem~1.11, p.~4]{ArnoldAvez1968} (item (2)); \cite[Proposition~5.5.13]{KatokHasselblatt1995} (item (2));
   \cite[Section~8.3, equation~(8.47)]{Teschl2012} (item (2))}
+Let $H\colon W\to\mathbb{R}$ be a Hamiltonian.
 \begin{enumerate}
-\item Let $H\colon W\to\mathbb{R}$ be a Hamiltonian of class $C^1$ in all variables, and let $z\colon I\to\mathbb{R}^{2n}$ be a solution of
-  Hamilton's equations. Then
+\item Let $H$ be of class $C^1$ in all variables, and let $z\colon I\to\mathbb{R}^{2n}$ be a solution of Hamilton's equations. Then
   \[
   \frac d{dt}H(t,z(t))=\frac{\partial H}{\partial t}(t,z(t))\qquad\text{for all }t\in I.
   \]
@@ -556,6 +558,7 @@ conditions by Proposition~\ref{prop:conservation-of-the-hamiltonian}(2).
 
 \begin{theorem}[Equilibria of Hamiltonian systems]\label{thm:equilibria-of-hamiltonian-systems}
 \uses{def:hamiltonian-system, def:stability-of-equilibria, def:positive-definite-matrix}
+\earliest{\cite[pp.~5--8 of the reprint]{Dirichlet1846Gleichgewicht} (item (3), for systems of points with constraints)}
 \origin{\cite[Theorems~12.4.2 and~12.4.4, pp.~263--265]{AhmadAmbrosetti2015} (items (1) and (2) at a strict minimum of $H$, and item (3) if
   $B(q)$ is the unit matrix)}
 Let $H\colon U\to\mathbb{R}$ be an autonomous Hamiltonian.
@@ -625,8 +628,11 @@ version that its author has posted.
 Liouville proved in 1838 a formula for the determinant of the derivatives of the solutions with respect to the constants of integration,
 from which the preservation of volume follows \cite[pp.~347--349]{Liouville1838}. Poincaré derived the recurrence of the motion from it in
 his memoir on the three-body problem \cite[\S~8]{Poincare1890TroisCorps}. Arnold and Avez call the preservation of volume by a Hamiltonian
-flow Liouville's theorem \cite[1.10, pp.~3--4]{ArnoldAvez1968}. The stability of an equilibrium at a strict minimum of the potential is
-proved for the equation $q''=-\nabla V(q)$ in the textbook of Ahmad and Ambrosetti, who call it the Dirichlet--Lagrange theorem
+flow Liouville's theorem \cite[1.10, pp.~3--4]{ArnoldAvez1968}. Dirichlet proved in 1846 that an equilibrium is stable at a maximum of the
+force function, that is, at a minimum of the potential. He objects to the proof of Lagrange, which keeps only the terms of the second
+order, and writes that, as far as he knows, all later authors had repeated it without an essential change
+\cite[pp.~5--8 of the reprint]{Dirichlet1846Gleichgewicht}. His own argument uses only the energy and the minimum on the boundary of a
+neighbourhood, as the proof in the text does. Ahmad and Ambrosetti prove the theorem for the equation $q''=-\nabla V(q)$
 \cite[Section~12.4]{AhmadAmbrosetti2015}.
 
 % formalisation-note

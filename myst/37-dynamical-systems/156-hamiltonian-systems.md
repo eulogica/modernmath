@@ -82,7 +82,9 @@ $\Omega(X_H(t,z),v)=\langle\nabla H(t,z),v\rangle$ for all $v\in\mathbb{R}^{2n}$
 :::{prf:example} Harmonic oscillator and Newton's equations
 :label: ex-oscillator-in-phase-space
 
-1. Let $m,\omega>0$ and $H(q,p)=\frac{p^2}{2m}+\frac{m\omega^2q^2}2$ on $\mathbb{R}^2$. Hamilton's equations are
+In (1) the position is a number, and in (2) it is a point of $\mathbb{R}^n$.
+
+1. Let $m,\omega>0$, and consider on $\mathbb{R}^2$ the Hamiltonian $H(q,p)=\frac{p^2}{2m}+\frac{m\omega^2q^2}2$. Hamilton's equations are
 
    $$
    q'=\frac pm,\qquad p'=-m\omega^2q.
@@ -336,8 +338,9 @@ then the derivative in (1) is $0$, and the curve solves the Euler–Lagrange equ
 :::{prf:proposition} Conservation of energy
 :label: prop-conservation-of-the-hamiltonian
 
-1. Let $H\colon W\to\mathbb{R}$ be a Hamiltonian of class $C^1$ in all variables, and let $z\colon I\to\mathbb{R}^{2n}$ be a solution of
-   Hamilton's equations. Then
+Let $H\colon W\to\mathbb{R}$ be a Hamiltonian.
+
+1. Let $H$ be of class $C^1$ in all variables, and let $z\colon I\to\mathbb{R}^{2n}$ be a solution of Hamilton's equations. Then
 
    $$
    \frac d{dt}H(t,z(t))=\frac{\partial H}{\partial t}(t,z(t))\qquad\text{for all }t\in I.
@@ -642,9 +645,12 @@ version that its author has posted.
 Liouville proved in 1838 a formula for the determinant of the derivatives of the solutions with respect to the constants of integration,
 from which the preservation of volume follows (pp. 347–349 of {cite}`Liouville1838`). Poincaré derived the recurrence of the motion from it
 in his memoir on the three-body problem (§ 8 of {cite}`Poincare1890TroisCorps`). Arnold and Avez call the preservation of volume by a
-Hamiltonian flow Liouville's theorem (1.10, pp. 3–4 of {cite}`ArnoldAvez1968`). The stability of an equilibrium at a strict minimum of the
-potential is proved for the equation $q''=-\nabla V(q)$ in the textbook of Ahmad and Ambrosetti, who call it the Dirichlet–Lagrange theorem
-(Section 12.4 of {cite}`AhmadAmbrosetti2015`).
+Hamiltonian flow Liouville's theorem (1.10, pp. 3–4 of {cite}`ArnoldAvez1968`). Dirichlet proved in 1846 that an equilibrium is stable at a
+maximum of the force function, that is, at a minimum of the potential. He objects to the proof of Lagrange, which keeps only the terms of
+the second order, and writes that, as far as he knows, all later authors had repeated it without an essential change (pp. 5–8 of the
+reprint of {cite}`Dirichlet1846Gleichgewicht`). His own argument uses only the energy and the minimum on the boundary of a neighbourhood,
+as the proof in the text does. Ahmad and Ambrosetti prove the theorem for the equation $q''=-\nabla V(q)$ (Section 12.4 of
+{cite}`AhmadAmbrosetti2015`).
 
 % formalisation-note
 

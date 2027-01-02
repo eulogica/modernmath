@@ -59,7 +59,7 @@ linear system $z'=Az$ with a Hamiltonian matrix $A$ is the Hamiltonian system of
 1. Let $I$ be an interval, let $A,M\colon I\to M_{2n}(\mathbb{R})$ be continuous with $M'=AM$, and let $M(s)$ be symplectic for some
    $s\in I$. Then $M(t)$ is symplectic for all $t\in I$ if and only if $A(t)$ is Hamiltonian for all $t\in I$. In particular
    $A\in M_{2n}(\mathbb{R})$ is Hamiltonian if and only if $e^{tA}$ is symplectic for all $t\in\mathbb{R}$.
-1. The characteristic polynomial $\chi$ of a Hamiltonian matrix satisfies $\chi(-\lambda)=\chi(\lambda)$. So if $\lambda$ is a complex
+1. Let $\chi$ be the characteristic polynomial of a Hamiltonian matrix. Then $\chi(-\lambda)=\chi(\lambda)$. So if $\lambda$ is a complex
    eigenvalue, then $-\lambda$, $\bar\lambda$, and $-\bar\lambda$ are eigenvalues with the same algebraic multiplicity. The characteristic
    polynomial of a symplectic matrix satisfies $\chi(\lambda)=\lambda^{2n}\chi(1/\lambda)$ for $\lambda\ne0$. So if $\lambda$ is a complex
    eigenvalue, then $1/\lambda$, $\bar\lambda$, and $1/\bar\lambda$ are eigenvalues with the same algebraic multiplicity.
@@ -551,16 +551,16 @@ it is the derivative of $S(q,Q)$ in the situation of (4).
 :label: thm-hamilton-principal-function
 
 Let $H\colon W\to\mathbb{R}$ be a function of class $C^2$ on an open set $W\subseteq\mathbb{R}\times\mathbb{R}^{2n}$, let $s\in\mathbb{R}$,
-and write $\Phi(t,s,(q_0,p_0))=(\hat q(t,q_0,p_0),\hat p(t,q_0,p_0))$ for the general solution of Hamilton's equations. Suppose that the
-matrix $D_{p_0}\hat q$ is invertible at a point $(t_*,q_{0*},p_{0*})$, and let $q_*=\hat q(t_*,q_{0*},p_{0*})$. Near $(t_*,q_*,q_{0*})$ let
-$p_0=\pi(t,q,q_0)$ be the solution of $\hat q(t,q_0,p_0)=q$ near $p_{0*}$, and let
+and write $\Phi(t,s,(q_0,p_0))=(\hat q(t,q_0,p_0),\hat p(t,q_0,p_0))$ for the general solution of Hamilton's equations. Let
+$(t_*,q_{0*},p_{0*})$ be a point at which the matrix $D_{p_0}\hat q$ is invertible, and let $q_*=\hat q(t_*,q_{0*},p_{0*})$. Near
+$(t_*,q_*,q_{0*})$ let $p_0=\pi(t,q,q_0)$ be the solution of $\hat q(t,q_0,p_0)=q$ near $p_{0*}$, and let
 
 $$
 S(t,q,q_0)=\int_s^t\bigl(\langle p,\partial_pH\rangle-H\bigr)\,dr ,
 $$
 
-where the integral is taken along the solution with the initial value $(q_0,\pi(t,q,q_0))$ at the time $s$, which has the position $q$ at
-the time $t$. Then $S$ is of class $C^2$, and with $p=\hat p(t,q_0,\pi(t,q,q_0))$
+where the integral is taken along the solution that has the value $(q_0,\pi(t,q,q_0))$ at the time $s$ and the position $q$ at the time
+$t$. Then $S$ is of class $C^2$, and with $p=\hat p(t,q_0,\pi(t,q,q_0))$
 
 $$
 \partial_qS=p,\qquad\partial_{q_0}S=-p_0,\qquad\frac{\partial S}{\partial t}+H(t,q,\partial_qS)=0 .
@@ -571,8 +571,8 @@ The matrix $\bigl(\frac{\partial^2S}{\partial q_i\partial q_{0j}}\bigr)$ is inve
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-implicit-function` the function $\pi$ is defined and of class $C^1$ near $(t_*,q_*,q_{0*})$. Let $A(t,q_0,p_0)$ be the
-integral in {prf:ref}`thm-hamiltonian-flows-are-canonical`(2). It is of class $C^1$, and by this theorem
+{prf:ref}`thm-implicit-function` shows that near $(t_*,q_*,q_{0*})$ the function $\pi$ is defined and of class $C^1$. Let $A(t,q_0,p_0)$ be
+the integral in {prf:ref}`thm-hamiltonian-flows-are-canonical`(2). It is of class $C^1$, and by this theorem
 
 $$
 DA\,(\tau,a,b)=\bigl(\langle\hat p,\partial_t\hat q\rangle-H\bigr)\tau+\langle\hat p,(D_{q_0}\hat q)a+(D_{p_0}\hat q)b\rangle-\langle p_0,a\rangle ,

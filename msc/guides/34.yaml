@@ -61,7 +61,7 @@
   topics: planar systems, phase portraits, oscillations, and conjugacy
   description: >-
     The qualitative theory of ordinary differential equations: saddles, nodes, foci, and
-    centres, linear flows, conservative systems, and limit cycles.
+    centres, linear flows, conservative systems, limit cycles, and bifurcations.
   about:
     - >-
       The rest point of a
@@ -80,8 +80,14 @@
       [Poincaré–Bendixson theorem](34-ordinary-differential-equations/09-poincare-bendixson-theorem).
       It gives the limit cycle of the van der Pol equation.
     - >-
-      This sub-area is also for oscillation, periodic solutions, normal forms,
-      bifurcation, chaotic systems, averaging, and invariant manifolds.
+      If an equation contains a parameter, then two equilibria can meet and vanish, or one
+      can split into three. A small oscillation starts when an equilibrium loses its
+      stability in a Hopf bifurcation. The page on
+      [bifurcations of equilibria](34-ordinary-differential-equations/10-bifurcations-of-equilibria)
+      gives the conditions.
+    - >-
+      This sub-area is also for oscillation, periodic solutions, normal forms, chaotic
+      systems, averaging, and invariant manifolds.
 34Dxx:
   title: Stability theory for ordinary differential equations
   topics: stable equilibria and Lyapunov functions
