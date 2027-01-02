@@ -804,7 +804,7 @@ pitchfork bifurcation, and a proof of the Hopf bifurcation in the plane by means
 
 % formalisation-note
 
-The implicit function theorem is in Mathlib, in the file `Analysis/Calculus/ImplicitContDiff.lean`. The other linked results are formalised
+Mathlib has the implicit function theorem in the file `Analysis/Calculus/ImplicitContDiff.lean`. The other linked results are formalised
 in Tau Ceti by the Tau Ceti contributors. The fold and the pitchfork of a function of two real variables are in the file
 `Analysis/Calculus/Bifurcation.lean`, and the corresponding results for maps between vector spaces are in the files `Fold.lean` and
 `Pitchfork.lean` of the folder `Analysis/Calculus/Bifurcation`. The reduction to a smaller equation is also in

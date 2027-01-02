@@ -745,6 +745,7 @@ satisfies a conservative equation with one degree of freedom, is in the folder `
 an integral is in its file `TurningPoint.lean`, and the oscillation between two turning points in `Oscillation.lean`. The pendulum is
 treated with the elliptic functions of Jacobi in the file `Analysis/SpecialFunctions/JacobiElliptic/Pendulum.lean`. The orbits that connect
 two given points for a flow are in the files `Stable.lean` and `ConnectingOrbit.lean` of the folder `Dynamics/Flow`, and for an equation
-$x'=f(x)$ on the line in `Analysis/ODE/Heteroclinic.lean`. {prf:ref}`thm-planar-hamiltonian-systems`(1) is a case of theorems on commuting
-functions on symplectic manifolds in the folder `Geometry/Symplectic/Hamiltonian/Liouville`, if the solutions exist for all times. Formal
-versions of the theorems on isochronous potentials and on friction, and of the predator-prey equations, were not found.
+$x'=f(x)$ on the line in `Analysis/ODE/Heteroclinic.lean`. If the solutions exist for all times,
+{prf:ref}`thm-planar-hamiltonian-systems`(1) is a case of theorems on commuting functions on symplectic manifolds, which are in the folder
+`Geometry/Symplectic/Hamiltonian/Liouville`. Formal versions of the theorems on isochronous potentials and on friction, and of the
+predator-prey equations, were not found.
