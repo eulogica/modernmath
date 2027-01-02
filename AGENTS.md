@@ -843,13 +843,19 @@ way upstream").
   `\proves{label}` when it does not follow its statement). Omit the `\uses`
   line when there are no dependencies. These build the
   dependency graph and, on tag pages, the "Uses / Used by" lists and the
-  proof tree.
+  proof tree. Give the direct inputs of each proof separately. Repeat an input in
+  the proof if the statement also uses it. Keep a direct use when a second route
+  reaches the same result. For example, the proof of 93IN uses 93G3 even though
+  its statement uses 93IM, which in turn relies on 93G3. After changing a claim,
+  inspect its recorded users and recheck affected proofs and formal correspondences.
 * The works that a statement or a proof comes from follow, in `\origin{...}` (where the
   statement is from) and `\source{...}` (what it relies on), which print nothing ("People,
   works and links"), and in the other lines of "Sources of the statements"; no other `\cite`
   stands before the History. The proof tree shows the
   results of other works of the `\source` lines with a locator, as in `\cite[Theorem~2.1]{Key}`;
-  a citation after "see also" or "compare" counts as a pointer and is left
+  give each work its own citation with its own locator. A locator shared by
+  several keys is ambiguous and omitted from the tree. A citation after
+  "see also" or "compare" counts as a pointer and is left
   out, and so is `\origin`. The same data build the interactive proof tree of the whole
   encyclopaedia at `/proof-tree/` (`latex/tools/proof_tree_page.py`, called by
   `postprocess.py`), and the page `/proof-tree/main/` of the proof trees of the
@@ -1271,6 +1277,18 @@ way upstream").
   its search box (the head of `search.js` gives the options). Ctrl K and the search
   button of the MyST site open the same search (`head_tags.py` adds the script to every
   MyST page); a query that finds nothing is tried again with its typing errors corrected.
+* The [statement explorer](https://modernmath.com/explore/#tag=93IN) reads the declared
+  inputs of statements and individual proofs. `latex/tools/knowledge_graph.py` writes
+  `/data/graph-v2.json` and `/data/graph-v2.sqlite`. Use the permanent tag for links.
+  The statement vault of `tools/obsidian/statement_vault.py` reads this same graph.
+  Never build downloads from a personal vault. See [the schema](latex/tools/graph-v2.md).
+  When several proof environments prove one statement, give them distinct
+  optional headings. List them in source order under the target label in
+  `latex/proof-groups.json`. Copy each heading exactly, add a short plain-text
+  title and number the routes from 1. Put all required parts on the same route.
+  Start a new route only for a complete alternative proof. Check that every route
+  proves the entire statement. Keep numbered references and formal correspondences
+  separate from dependencies. A correspondence alone does not certify a result.
 * `latex/tools/copies.py` publishes each page as Markdown at its own address with
   `.md` for the last `/`, and the data of all statements at `/data/statements.json`. The
   guide describes both for their readers ("Copies for programs"): a change of the form of

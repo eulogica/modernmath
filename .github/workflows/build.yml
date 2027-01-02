@@ -232,10 +232,18 @@ jobs:
       - name: Write the Markdown copies of the entries and the data of the statements
         run: python3 latex/tools/copies.py _site
 
-      - name: Test the search (its index and text come from one build; ranking as before)
+      - name: Write the statement explorer, the two graph exports and the statement vault
+        run: |
+          python3 latex/tools/knowledge_graph.py _site --check-copies
+          folder=$(mktemp -d "$RUNNER_TEMP/mm-graph.XXXXXX")
+          python3 tools/obsidian/statement_vault.py _site/data/graph-v2.json "$folder/Statements" --canvas 93IN --canvas 5014 --canvas H0CH
+          python3 -m zipfile -c _site/data/statements-v2.zip "$folder/Statements"
+
+      - name: Test the search, the graph views and the statement vault
         run: |
           python3 -m unittest discover -s latex/tools/tests -p 'test_*.py'
-          node --test latex/tools/tests/search.test.mjs
+          node --test latex/tools/tests/search.test.mjs latex/tools/tests/explore.test.mjs
+          python3 -m unittest discover -s tools/obsidian
 
       - name: Write the privacy notice at /privacy/
         run: |

@@ -45,9 +45,15 @@ import json
 import re
 import shutil
 import sys
+import tempfile
 import urllib.parse
 from collections import OrderedDict, defaultdict
 from pathlib import Path
+
+if __package__:
+    from .vault_sync import check_root, install_pages
+else:
+    from vault_sync import check_root, install_pages
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
@@ -442,8 +448,10 @@ class ModernMath:
                 if u in self.stmt and v in self.stmt and u != v and v not in self.users[u]:
                     self.users[u].append(v)
         self.proofs_by_file = defaultdict(list)
+        self.proofs_by_target = defaultdict(list)
         for p in self.src["proofs"]:
             self.proofs_by_file[p["file"]].append(p)
+            self.proofs_by_target[p["target"]].append(p)
         self.figures = {f["label"]: f for f in self.src["figures"] if f["label"]}
         self.stmt_pos = {s["label"]: i for i, s in enumerate(self.src["statements"])}
         self.stems = layout.stems()
@@ -841,9 +849,19 @@ class Vault:
         mm, parts = self.mm, []
         label = s["label"]
         d = mm.src["deps"].get(label, {"statement": [], "proof": []})
-        uses = [u for u in dict.fromkeys(d["statement"] + d["proof"]) if u in mm.stmt]
-        if uses:
-            parts.append("**Uses** " + ", ".join(self.anchor_link(u.replace(":", "-", 1), None, ctx) for u in uses))
+        # The merged deps list drops a proof use also present in the statement.
+        roles = defaultdict(list)
+        for u in d["statement"]:
+            roles[u].append("statement")
+        for i, proof in enumerate(mm.proofs_by_target[label], 1):
+            for u in proof["uses"]:
+                roles[u].append(f"proof {i}")
+        groups = defaultdict(list)
+        for u, where in roles.items():
+            if u in mm.stmt:
+                groups[" and ".join(where)].append(self.anchor_link(u.replace(":", "-", 1), None, ctx))
+        for where, links in groups.items():
+            parts.append(f"**Uses in {where}** " + ", ".join(links))
         users = mm.order_labels(mm.users.get(label, []))
         if users:
             parts.append("**Used by** " + ", ".join(self.anchor_link(u.replace(":", "-", 1), None, ctx) for u in users))
@@ -1208,8 +1226,9 @@ class Vault:
                  "# How to use this vault", "",
                  f"This vault holds {scope}: {n_entries} pages, {n_classes} classes of MSC2020, and "
                  f"{len(self.cited)} works cited. It was generated from the repository "
-                 f"[eulogica/modernmath]({REPO}) by `tools/obsidian/make_vaults.py`; regenerate it rather "
-                 "than editing the generated notes, or keep your own notes in a folder of your own.", "",
+                 f"[eulogica/modernmath]({REPO}) by `tools/obsidian/make_vaults.py`. "
+                 "Keep your annotations separate. Generate updates in a fresh folder and compare "
+                 "them with your copy before importing changes.", "",
                  "## The tree", "",
                  "The folders follow the tree of [[ModernMath]]: areas of MSC2020 (`46-XX`), sub-areas "
                  "(`46Bxx`), and subjects (`46B20`), each with a note of its own (its title, the notes and "
@@ -1285,14 +1304,17 @@ class Vault:
         for k in sorted(self.cited):
             self.notes[("ref", k)].text = self.reference_note(k)
         self.notes["guide"].text = self.guide_note()
-        if self.dir.exists():
-            shutil.rmtree(self.dir)
+        self.dir.mkdir(parents=True, exist_ok=False)
         for note in self.notes.values():
             path = self.dir / note.path
+            if ".." in path.relative_to(self.dir).parts:
+                raise ValueError(f"Unsafe note path {note.path}")
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(re.sub(r"\n{3,}", "\n\n", note.text), encoding="utf-8", newline="\n")
         figdir = self.dir / "Figures"
         for img in sorted(self.figures):
+            if Path(img).name != img or img in (".", ".."):
+                raise ValueError(f"Unsafe figure name {img}")
             src = ROOT / "figures" / img
             if src.exists():
                 figdir.mkdir(exist_ok=True)
@@ -1511,7 +1533,17 @@ def main(argv=None):
     args = ap.parse_args(argv)
     mm = ModernMath()
     out = Path(args.outdir)
-    out.mkdir(parents=True, exist_ok=True)
+    try:
+        check_root(out)
+        out.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=out, prefix=".vault-stage-") as stage:
+            names = build_checked(mm, Path(stage), args)
+            install_pages(out, Path(stage), names)
+    except (OSError, ValueError) as exc:
+        ap.error(str(exc))
+
+
+def build_checked(mm, out, args):
     vaults = [Vault(mm, out).build()]
     if args.split == "area":
         only = [x.strip() for x in args.only.split(",") if x.strip()]
@@ -1519,11 +1551,13 @@ def main(argv=None):
             code = area_code(slug)
             if not only or code in only:
                 vaults.append(Vault(mm, out, code).build())
+    failures = 0
     for v in vaults:
         counts = defaultdict(int)
         for k in v.notes:
             counts[k[0] if isinstance(k, tuple) else k] += 1
         bad = check(v)
+        failures += len(bad)
         print(f"{v.name}: {counts['entry']} pages, {counts['msc']} classes, {counts['ref']} references,"
               f" {counts.get('ext', 0)} stubs, {len(v.figures)} figures; {len(bad)} unresolved links")
         for b in bad[:15]:
@@ -1533,6 +1567,9 @@ def main(argv=None):
         if w not in seen:
             print("warning:", w)
             seen.add(w)
+    if failures:
+        raise ValueError(f"{failures} unresolved vault links. No outputs installed.")
+    return [v.name for v in vaults]
 
 
 if __name__ == "__main__":

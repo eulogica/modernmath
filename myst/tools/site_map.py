@@ -72,6 +72,7 @@ from pathlib import Path
 MYST = Path(__file__).resolve().parent.parent
 ROOT = MYST.parent
 sys.path.insert(0, str(ROOT / "latex" / "tools"))
+import proof_groups  # noqa: E402
 import site_map  # noqa: E402  (latex/tools/site_map.py)
 import layout  # noqa: E402  (latex/tools/layout.py)
 sys.path.insert(0, str(ROOT / "formal" / "tools"))
@@ -147,6 +148,7 @@ class Context:
         self.aliases = src["aliases"]
         self.numbers.update({a: self.numbers[l] for a, l in self.aliases.items()})
         self.deps = src["deps"]
+        self.components = proof_groups.classify(src)
         self.used_by = {}
         for v, d in self.deps.items():
             for u in d["statement"] + d["proof"]:
@@ -256,8 +258,13 @@ class Context:
         rows = []
         if self.listing(d["statement"], label):
             rows.append("**Uses** " + self.listing(d["statement"], label))
-        if self.listing(d["proof"], label):
-            rows.append("**Its proof uses** " + self.listing(d["proof"], label))
+        parts = self.components.get(label, [])
+        if len(parts) > 1:
+            for part in parts:
+                inputs = self.listing(part["uses"], label) or "No direct inputs listed."
+                rows.append(f'**Route {part["route"]}, P{part["index"]} ({part["title"]})** {inputs}')
+        elif inputs := self.listing(parts[0]["uses"] if parts else d["proof"], label):
+            rows.append("**Its proof uses** " + inputs)
         if self.listing(self.used_by.get(label, ()), label):
             rows.append("**Used by** " + self.listing(self.used_by[label], label))
         # (Every proof is under its statement, so no link to it is needed here.)
@@ -273,6 +280,7 @@ class Context:
             last.append(f"[Atlas]({atlas.atlas_url(label=label)})")
         if label in self.tags:
             tag = self.tags[label]
+            last.append(f"[Explore]({SITE}/explore/#tag={tag})")
             last.append(f"[Tag {tag}]({SITE}/latex/tag/{tag}.html)")
         lean = label in FORMAL.links
         if lean:
@@ -353,18 +361,22 @@ def relocate(entries, ctx):
             if kind != "proof" or not expected:
                 continue
             target, lab, _, follows, _ = expected.pop(0)
-            if not follows:
-                cut.append((i, j, end, target, lab))
+            if not follows or len(ctx.components.get(target, [])) > 1:
+                cut.append((i, j, end, target, lab, follows))
         if not cut:
             continue
-        for i, j, end, target, lab in reversed(cut):
+        for i, j, end, target, lab, follows in reversed(cut):
             note = [":::{div}", ":class: moved-proof", "",
                     f"The proof of {ctx.ref(target)} is shown under its statement "
                     f"({{prf:ref}}`open it <{lab}>`).", ":::"]
             ctx.moved.setdefault(target, []).insert(0, (lab, unnamed(lines[j:end])))
-            lines[i:end + 1] = note
-        ctx.proofs[stem] = [p for p in ctx.proofs[stem] if p[3]]
+            lines[i:end + 1] = [] if follows else note
+        ctx.proofs[stem] = [p for p in ctx.proofs[stem] if p[3] and len(ctx.components.get(p[0], [])) < 2]
         pending.append((path, lines))
+    for target, blocks in ctx.moved.items():
+        if len(blocks) > 1:
+            base = "proof-" + myst_label(target)
+            blocks.sort(key=lambda item: 1 if item[0] == base else int(item[0][len(base)+1:]))
     for path, lines in pending:
         path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     return sum(len(v) for v in ctx.moved.values())

@@ -26,6 +26,7 @@ myst/tools/site_map.py also gives the statements of the MyST version these
 numbers, so that both versions number every statement alike.
 """
 
+import bisect
 import re
 import unicodedata
 from pathlib import Path
@@ -221,11 +222,15 @@ def plain(tex):
     return s.strip().rstrip(",;").strip()
 
 
-def read(latex_dir):
+def read(latex_dir, *, selection=None):
     """Entries, statements, dependencies and proof locations, from the LaTeX sources."""
     latex_dir = Path(latex_dir)
-    files = layout.stems(latex_dir)
-    page = layout.page_labels(latex_dir)
+    if selection is None:
+        files = layout.stems(latex_dir)
+        page = layout.page_labels(latex_dir)
+    else:
+        # A bounded export with labels from the full document.
+        files, page = list(selection), selection
     entries, statements, deps, proved_in, aliases, proofs = [], [], {}, {}, {}, []
     figures, subsections = [], []
     raw = []  # (label, where, uses) before aliases are resolved
@@ -233,6 +238,7 @@ def read(latex_dir):
     for stem in files:
         text = (latex_dir / "entries" / f"{stem}.tex").read_text(encoding="utf-8")
         text = re.sub(r"(?<!\\)%.*", "", text)
+        breaks = [i for i, c in enumerate(text) if c == "\n"]
         # Figures are numbered within their page, as latex/modernmath.tex sets \\thefigure.
         for k, fm in enumerate(FIGURE.finditer(text), 1):
             body = fm.group(1)
@@ -272,6 +278,7 @@ def read(latex_dir):
                 entries.append(dict(file=stem, n=section, page=page[stem], title=plain(title),
                                     label=lab.group(1) if lab else ""))
                 continue
+            line = 1 + bisect.bisect_left(breaks, m.start())
             env = m.group(1)
             end = text.find(f"\\end{{{env}}}", m.end())
             body = text[m.end():end if end >= 0 else len(text)]
@@ -282,7 +289,7 @@ def read(latex_dir):
                     raw.append((target, "proof", USES.findall(body), section))
                 follows = (target is not None and target == prev_label
                            and not text[prev_end:m.start()].strip())
-                proofs.append(dict(file=stem, target=target, section=section, follows=follows,
+                proofs.append(dict(file=stem, line=line, target=target, section=section, follows=follows,
                                    subsection=subsection_at(m.start()),
                                    cites=cite_keys(body), text=body,
                                    uses=[x.strip() for u in USES.findall(body)
@@ -302,7 +309,7 @@ def read(latex_dir):
             for other in labels[:-1]:
                 aliases[other] = label
             raw.append((label, "statement", USES.findall(own), section))
-            statements.append(dict(label=label, kind=env, num=f"{page[stem]}.{counter}",
+            statements.append(dict(label=label, line=line, kind=env, num=f"{page[stem]}.{counter}",
                                    title=plain(title), cited=bool(QUOTED.search(own)),
                                    cites=cite_keys(title + without_literature(body, BESIDE)), text=body,
                                    section=section, file=stem,

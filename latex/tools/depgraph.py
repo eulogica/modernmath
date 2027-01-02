@@ -80,19 +80,28 @@ def area_data(src, flags, tags, part, commit):
         for i, l in enumerate(text, 1):
             for lab in site_map.LABEL.findall(l):
                 lines.setdefault(lab, i)
-    raw, external = [], {}
+    # site_map.deps keeps proof-only uses. Recover overlaps from the complete,
+    # alias-resolved proof lists, including separate proofs of the same result.
+    proof_inputs = {}
+    for proof in src.get("proofs", ()):
+        proof_inputs.setdefault(proof["target"], set()).update(proof["uses"])
+    raw, external, both = [], {}, []
     for s in st:
         d = src["deps"].get(s["label"], {"statement": [], "proof": []})
+        shared = proof_inputs.get(s["label"], set()).intersection(d["statement"])
         for kind, us in (("s", d["statement"]), ("p", d["proof"])):
             for u in us:
                 if u == s["label"]:
                     continue
                 if u in labels:
                     raw.append((u, s["label"], kind))
+                    if u in shared:
+                        both.append([u, s["label"]])
                 elif u in allst:
                     other = layout.part_of(allst[u]["file"])
                     external.setdefault(s["label"], []).append(dict(
                         label=u, area=layout.PART_TITLE.get(other, other), kind=kind,
+                        both=u in shared,
                         num=allst[u]["num"], title=site_map.untex(allst[u]["title"]),
                         what=site_map.KIND_NAME.get(allst[u]["kind"], allst[u]["kind"]),
                         href="../../" + layout.myst_slug(allst[u]["file"])
@@ -132,6 +141,7 @@ def area_data(src, flags, tags, part, commit):
                     ext=external.get(s["label"], []))
                for s in st],
         edges=[[u, v, k] for u, v, k in sorted(raw)],
+        both=sorted(both),  # retain the original three-field edge format
         reduced=[[u, v, kind_of[(u, v)]] for u, v in sorted(kept)],
         entryEdges=[[a, b, ecount[(a, b)]] for a, b in sorted(ekept)],
         entryEdgesAll=len(ecount),
@@ -189,8 +199,9 @@ td.n {{ text-align: right; }}
 <form class="mm-search" action="../search/" role="search" data-here="graph" style="max-width:28rem"><input type="search" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form>
 <p>One page for each area of ModernMath: the statements of the area and what each rests on,
 read from the <code>uses</code> lists of the LaTeX sources and rebuilt on every change. Links
-implied by other links are removed, and a statement's own dependencies are told apart from
-those of its proof.{vault} The <a href="../atlas/">atlas</a> draws the statements of every
+implied by other links are hidden by default. Selecting a statement restores its direct
+links to all visible neighbours. Solid lines show statement uses (S), dashed lines proof
+uses (P), and double lines both (S+P).{vault} The <a href="../atlas/">atlas</a> draws the statements of every
 area on one map.</p>
 <p>How often one area uses another is in the <a href="../latex/graph.html#area-dependencies">table
 of all the links between the areas</a>, under the simplified <a href="../latex/graph.html">dependency

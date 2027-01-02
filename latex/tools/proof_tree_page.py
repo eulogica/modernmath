@@ -16,6 +16,7 @@ statement and its proof tree.
 The viewer is adapted from the proof-tree skill's interactive page.
 """
 
+import hashlib
 import html
 import json
 import re
@@ -97,8 +98,114 @@ def main_results(items, uses_stmt, uses_proof):
     return [label for label, it in items.items() if it["kind"] == "Theorem" and label not in used]
 
 
+def rendered_proofs(src, groups, pages, page_of_file):
+    """Match source proofs to their rendered wrappers before postprocess moves them.
+
+    Use the same mapping for the proof tree and the article. Two parts can
+    appear on different pages and only one may be linked from the theorem.
+    Refuse to guess a multipart order if a page has a different wrapper count.
+    """
+    by_file, by_target = {}, {}
+    for i, p in enumerate(src["proofs"]):
+        by_file.setdefault(p["file"], []).append(i)
+        by_target.setdefault(p["target"], []).append(i)
+    wrappers, locations = {}, {}
+    for stem, name in page_of_file.items():
+        if name not in pages:
+            continue
+        rendered = pages[name].select("div.proof_wrapper")
+        indices = by_file.get(stem, [])
+        if len(rendered) != len(indices):
+            print(f"{stem}: {len(rendered)} proofs on the page, {len(indices)} in the source; "
+                  "its proofs are left as they are")
+            continue
+        for i, wrapper in zip(indices, rendered):
+            wrappers[i], locations[i] = wrapper, name
+    parts = {}
+    for label, records in groups.items():
+        indices = by_target[label]
+        if len(indices) != len(records):
+            raise ValueError(f"Different numbers of proof records and source proofs for {label}")
+        for index, record in enumerate(records):
+            i = indices[index]
+            p = src["proofs"][i]
+            if (record["index"], record["file"], record["line"]) != (index + 1, p["file"], p["line"]):
+                raise ValueError(f"Proof order changed for {label}")
+            body = wrappers[i].find("div", class_="proof_content") if i in wrappers else None
+            if body is None:
+                if len(records) > 1:
+                    raise ValueError(f"Missing rendered proof part for {label} at {p['file']}:{p['line']}")
+                continue  # old single-proof link fallback
+            parts.setdefault(label, []).append((record, body))
+    return wrappers, locations, parts
+
+
+def proof_previews(label, el, on_page, elements, ids, parts):
+    """The compatibility HTML and, for multipart proofs, individually addressable bodies."""
+    records = parts.get(label, [])
+    if not records:
+        # Legacy fixtures and older pages with no source-order mapping. Keep
+        # every distinct link, without inferring alternative proofs from it.
+        seen = set()
+        for a in (el.select(".thm_header_hidden_extras a[href]") if el else []):
+            if "proof" not in a.get("class", []) and a.find("svg") is None and "icon-cogs" not in str(a):
+                continue
+            name, _, pid = a["href"].partition("#")
+            wrapper = (elements.get(name, {}) if name else on_page).get(pid)
+            if wrapper is None or id(wrapper) in seen:
+                continue
+            seen.add(id(wrapper))
+            body = wrapper.find("div", class_="proof_content")
+            if body:
+                head = wrapper.find(class_="proof_heading")
+                records.append((dict(index=len(records)+1, route=None, uses=[],
+                                     title=head.get_text(" ", strip=True) if head else ""), body))
+    if len(records) == 1:
+        return clean(records[0][1], ids), []
+    previews, sections = [], []
+    for record, body in records:
+        content = clean(body, ids)
+        if not content:
+            raise ValueError(f"Empty rendered proof part for {label}")
+        wrapper = body.find_parent("div", class_="proof_wrapper")
+        head = wrapper.find(class_="proof_heading") if wrapper else None
+        heading = head.get_text(" ", strip=True) if head else ""
+        previews.append(dict(record, heading=heading, html=content))
+        title = html.escape(record["title"] or f"Proof block {record['index']}")
+        sections.append(f"<section><h4>{title}</h4>{content}</section>")
+    return "\n".join(sections), previews
+
+
+def write_reader(out_file, data):
+    """Keep graph.json for existing clients. Fetch previews on selection in large graphs."""
+    def encode(obj):
+        return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+
+    out_file.parent.mkdir(parents=True, exist_ok=True)
+    out_file.with_name("graph.json").write_text(encode(data) + "\n", encoding="utf-8")
+    viewer = VIEWER
+    if len(data["nodes"]) > 500:
+        # Immutable filenames prevent mixing a stale index with newer proof bodies.
+        folder = out_file.parent / "previews"
+        folder.mkdir(exist_ok=True)
+        compact = []
+        for start in range(0, len(data["nodes"]), 64):
+            batch = data["nodes"][start:start+64]
+            fields = ("html", "proof", "proofs")
+            preview = {n["id"]: {k: n[k] for k in fields if k in n} for n in batch}
+            raw = encode(preview).encode("utf-8")
+            key = hashlib.sha256(raw).hexdigest()
+            (folder / f"{key}.json").write_bytes(raw)
+            for n in batch:
+                compact.append({**{k: v for k, v in n.items() if k not in fields}, "preview": key})
+        out_file.with_name("index.json").write_text(encode(dict(data, nodes=compact)) + "\n", encoding="utf-8")
+        viewer = viewer.replace("fetch('./graph.json')", "fetch('./index.json')")
+    out_file.write_text(viewer, encoding="utf-8", newline="\n")
+
+
 def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs, myst_dir, kind_abbr,
-          trees=None, legend="", labels=None, formal_of=None, status_of=None, too_large=None, quoted=()):
+          trees=None, legend="", labels=None, formal_of=None, status_of=None, too_large=None, quoted=(),
+          proof_parts=None):
     """items: label -> dict(tag, page, kind, num, title); uses_*: label -> [labels];
     cites: label -> [(key, locator)]; bib_links: key -> (href, number). With trees, also
     write main/index.html beside out_file; legend is the key to the trees' colours and
@@ -108,17 +215,21 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
     (status.py): "certified", "published", "preprint" or None. too_large(label) says
     whether trees(label) leaves the tree undrawn because it rests on too many statements.
     quoted has the labels of the statements that say where they are from (\\origin)."""
-    slugs = myst_slugs(myst_dir)
+    slugs = myst_slugs(myst_dir) if items else {}
     bib_text = bibliography(pages)
     keep = [l for l, it in items.items() if it["kind"] in FAMILY]
     order = sorted(keep, key=lambda l: (locs.get(l, ("~", 0)), l))
     ids = set(keep)
     edges = []
     for v in keep:
-        for via, src in (("statement", uses_stmt), ("proof", uses_proof)):
-            for u in src.get(v, []):
-                if u in ids and u != v:
-                    edges.append(dict(s=u, t=v, via=via, basis="declared", ev="", decl=True))
+        statement, proof = uses_stmt.get(v, ()), uses_proof.get(v, ())
+        for u in dict.fromkeys([*statement, *proof]):
+            if u in ids and u != v:
+                # Keep the existing via value for readers of graph.json. An
+                # overlap is one declared link with two roles, never two arrows.
+                via = "statement" if u in statement else "proof"
+                edges.append(dict(s=u, t=v, via=via, basis="declared", ev="", decl=True,
+                                  **({"both": True} if u in statement and u in proof else {})))
     ext = {}
     for v in keep:
         for key, loc in cites.get(v, []):
@@ -143,15 +254,7 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
         on_page = elements[it["page"]]
         el = on_page.get(label)
         content = el.find("div", class_=lambda c: c and c.endswith("_thmcontent")) if el else None
-        proof_html, proved = "", False
-        for a in (el.select(".thm_header_hidden_extras a[href]") if el else []):
-            if a.find("svg") is None and "icon-cogs" not in str(a):
-                continue
-            pid = a["href"].split("#", 1)[-1]
-            p = elements.get(a["href"].split("#")[0], on_page).get(pid)
-            body = p.find("div", class_="proof_content") if p else None
-            if body:
-                proof_html, proved = clean(body, ids)[:20000], True
+        proof_html, previews = proof_previews(label, el, on_page, elements, ids, proof_parts or {})
         fam = FAMILY[it["kind"]]
         cited = label in quoted
         mlabel = label.replace(":", "-", 1)
@@ -160,15 +263,17 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
             links.append(["In the encyclopaedia", f"../{slugs[mlabel]}#{mlabel.lower()}"])
         links.append(["LaTeX version", f"../latex/{it['page']}#{label}"])
         links.append([f"Tag {it['tag']}", f"../latex/tag/{it['tag']}.html"])
+        links.append(["Explore", f"../explore/#tag={it['tag']}"])
         lean = formal_of(label) if formal_of else None
         if lean:
             links += [list(l) for l in lean[2]]
         nodes.append(dict(
-            id=label, kind=it["kind"].lower(), fam=fam,
+            id=label, tag=it["tag"], kind=it["kind"].lower(), fam=fam,
             name=f"{it['kind']} {it['num']}".strip(), short=f"{kind_abbr.get(it['kind'], it['kind'])} {it['num']}".strip(),
             title=plain(it["title"]), main=False,
-            origin="proved" if proved else ("cited" if cited else "stated"),
+            origin="proved" if proof_html else ("cited" if cited else "stated"),
             order=i, links=links, html=clean(content, ids)[:12000] if content else "", proof=proof_html,
+            **({"proofs": previews} if previews else {}),
             **({"lean": dict(s=lean[0], p=lean[1])} if lean else {}),
             **({"st": status_of(label)} if status_of and status_of(label) else {})))
     mains = set(main_results(items, uses_stmt, uses_proof))
@@ -177,11 +282,7 @@ def write(out_file, items, uses_stmt, uses_proof, cites, bib_links, pages, locs,
     nodes += list(ext.values())
     data = dict(title="Proof tree of the encyclopaedia", nodes=nodes, edges=edges)
     out_file = Path(out_file)
-    out_file.parent.mkdir(parents=True, exist_ok=True)
-    out_file.with_name("graph.json").write_text(
-        json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8",
-    )
-    out_file.write_text(VIEWER, encoding="utf-8", newline="\n")
+    write_reader(out_file, data)
     if trees:
         main_file = out_file.parent / "main" / "index.html"
         drawn = write_main(main_file, [n for n in nodes if n["main"]], items, uses_stmt, uses_proof,
@@ -296,11 +397,11 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,32%);min-heig
 .map{position:relative;border-right:1px solid var(--rule);overflow:hidden;min-height:72vh;touch-action:none;background:var(--bg)}
 .map svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab}.map svg.drag{cursor:grabbing}
 .zoom{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}
-.legend{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px 14px;max-width:70%;font:400 12px/1.3 system-ui,sans-serif;color:var(--soft);background:color-mix(in srgb,var(--bg) 88%,transparent);padding:8px 10px;border-radius:8px;border:1px solid var(--rule)}
+.legend{margin:12px;display:flex;flex-wrap:wrap;gap:6px 14px;font:400 12px/1.3 system-ui,sans-serif;color:var(--soft);background:color-mix(in srgb,var(--bg) 88%,transparent);padding:8px 10px;border-radius:8px;border:1px solid var(--rule)}
 .legend i{display:inline-block;width:18px;height:11px;border-radius:3px;border:1px solid var(--soft);vertical-align:-1px;margin-right:5px}
 .legend i.lean{width:9px;height:9px;border-radius:50%;background:#2e7d32;border-color:#2e7d32}.legend i.lean.p{background:transparent;border:1.6px solid #2e7d32}
 .legend i.m{background:var(--accent);border-color:var(--accent)}.legend i.d{background:var(--def);border-color:var(--faint)}.legend i.x{border-style:dashed}.legend i.o{border-style:dotted;border-width:2px}
-.legend s{display:inline-block;width:22px;border-top:1.5px solid var(--faint);vertical-align:3px;margin-right:5px}.legend s.st{border-top-style:dashed}
+.legend s{display:inline-block;width:22px;border-top:1.5px solid var(--faint);vertical-align:3px;margin-right:5px}.legend s.pr{border-top-style:dashed}.legend s.both{border-top:4px double}.legend s.ci{border-top:2px dotted}
 .n rect{fill:var(--bg);stroke:var(--soft);stroke-width:1}.n text{font:500 12px system-ui,sans-serif;fill:var(--ink);pointer-events:none}.n text.t{font:italic 400 11.5px Georgia,serif;fill:var(--soft)}
 .n.k-theorem rect{stroke:var(--ink);stroke-width:1.6}.n.f-definition rect{fill:var(--def);stroke:var(--faint)}.n.f-external rect{stroke-dasharray:4 3}.n.f-open rect{stroke-dasharray:1.5 2.5;stroke-width:1.8}
 .n .lm{fill:#2e7d32;stroke:var(--bg);stroke-width:1.2}.n.lean-partial .lm{fill:var(--bg);stroke:#2e7d32;stroke-width:1.6}.badge.lean{background:#e7f3e8;color:#1f5f24;border-color:#9cc9a0}
@@ -315,11 +416,12 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,32%);min-heig
 .n.sel rect{stroke:var(--ink);stroke-width:3}.n.dep rect{stroke:var(--accent);stroke-width:2.4;fill:var(--accent-wash)}.n.use rect{stroke:var(--warm);stroke-width:2.4;fill:var(--warm-wash)}
 .n.main.dep rect,.n.main.use rect{fill:var(--accent)}.n.hit rect{stroke:var(--warm);stroke-width:2.6}
 .e{fill:none;stroke:var(--faint);stroke-width:1.1;stroke-opacity:.85;marker-end:url(#arw)}.e.dim{stroke-opacity:.16;marker-end:url(#arw-x)}
-.e.st{stroke-dasharray:5 4}.e.ci{stroke-dasharray:1.5 3}.e.hid{stroke-dasharray:2 5;stroke-opacity:.6;marker-end:url(#arw-h)}
+.e.pr{stroke-dasharray:5 4}.e.ci{stroke-dasharray:1.5 3}.e.hid{stroke-dasharray:4 2 1 2;stroke-opacity:.6;marker-end:url(#arw-h)}
 .far .e{stroke-dasharray:none}
 .e.dep{stroke:var(--accent);stroke-width:2;stroke-opacity:1;marker-end:url(#arw-d)}.e.use{stroke:var(--warm);stroke-width:2;stroke-opacity:1;marker-end:url(#arw-u)}
 .n.dim :is(rect,circle,text){fill-opacity:.16;stroke-opacity:.16}
 #arw path{fill:var(--faint);fill-opacity:.85}#arw-h path{fill:var(--faint);fill-opacity:.6}#arw-x path{fill:var(--faint);fill-opacity:.16}#arw-d path{fill:var(--accent)}#arw-u path{fill:var(--warm)}
+.e.both{stroke-width:4}.split{fill:none;stroke:var(--bg);stroke-width:1.3;pointer-events:none}
 aside{padding:20px 22px 28px;overflow:auto;max-height:calc(100vh - 60px);position:sticky;top:57px}
 aside h2{font-size:24px;line-height:1.15;margin:0 0 4px;font-weight:600}aside .meta{font:400 13px/1.45 system-ui,sans-serif;color:var(--soft);margin:0 0 6px}
 .links{font:500 13px/1.5 system-ui,sans-serif;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:4px 14px}.links a{color:var(--accent)}
@@ -332,27 +434,33 @@ aside h2{font-size:24px;line-height:1.15;margin:0 0 4px;font-weight:600}aside .m
 h3{font:600 12.5px/1.3 system-ui,sans-serif;color:var(--soft);margin:18px 0 4px;letter-spacing:.01em}
 details{margin-top:12px}summary{cursor:pointer;font:500 14px system-ui,sans-serif;color:var(--soft);min-height:32px}
 .proof{font-size:15.5px;color:var(--soft);border-left:2px solid var(--rule);padding-left:12px;overflow-x:auto}
+#scope-note{margin:0;padding:10px 16px;background:var(--accent-wash);color:var(--ink);font:400 14px/1.4 system-ui,sans-serif}
+#scope-note:empty{display:none}
 .empty{color:var(--soft);font:400 15px/1.6 system-ui,sans-serif}.empty b{color:var(--ink)}
 .below{padding:18px max(4vw,16px) 40px;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:12px 36px;font:400 14px/1.5 system-ui,sans-serif;color:var(--soft)}
 .below h3{margin-top:0}.below .chips button{font-size:12.5px}.below a{color:var(--accent)}
-@media(max-width:900px){main{grid-template-columns:1fr}.map{border-right:0;border-bottom:1px solid var(--rule);min-height:62vh}aside{position:static;max-height:none}.legend{max-width:calc(100% - 120px)}}
+@media(max-width:900px){main{grid-template-columns:1fr}.map{border-right:0;border-bottom:1px solid var(--rule);min-height:62vh}aside{position:static;max-height:none}}
 @media(prefers-reduced-motion:no-preference){.n rect,.e{transition:opacity .15s,stroke .15s,fill .15s}}
 </style></head><body>
 <nav><a href="../">ModernMath</a><a href="../latex/">LaTeX version</a><a href="main/">Proof trees of the main results</a><a href="../latex/graph.html">Dependency graph of the areas</a><a href="../privacy/">Privacy</a></nav>
-<header><div><h1>Proof tree of the encyclopaedia</h1><p class="sub">The dependency graph of the whole encyclopaedia: every statement and what it rests on, with the cited results, results of other works that the statements and proofs cite with a precise locator. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources. Main results, the theorems nothing else uses, sit at the top. The proof tree of a statement is the part of the graph that lies below it: select the statement and choose “Show what it rests on”. The page is rebuilt at every update.</p></div><div class="counts" id="counts"></div></header>
+<header><div><h1>Proof tree of the encyclopaedia</h1><p class="sub">The dependency graph of the whole encyclopaedia: every statement and what it rests on, with the cited results, results of other works that the statements and proofs cite with a precise locator. An arrow runs from an item to each statement whose statement or proof uses it, as declared in the LaTeX sources. Main results, the theorems nothing else uses, sit at the top. Choose “Complete graph” for all statements and their declared links. The proof tree of a statement is the part of the graph that lies below it: select the statement and choose “Show what it rests on”. The page is rebuilt at every update.</p></div><div class="counts" id="counts"></div></header>
 <div class="bar"><input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">
 <label class="tg"><input type="checkbox" id="t-def"> Definitions</label><label class="tg"><input type="checkbox" id="t-aside"> Remarks and examples</label>
 <label class="tg"><input type="checkbox" id="t-ext" checked> Cited results</label><label class="tg"><input type="checkbox" id="t-all"> Implied edges</label>
 <button class="btn" id="whole" type="button" title="Every statement and every link declared between statements, without the cited results">Complete graph</button>
-<span class="focus" id="focus"><span id="focus-t"></span><button class="btn" id="unfocus" type="button">Show all</button></span></div>
-<main><div class="map" id="map"><svg id="svg" role="img" aria-label="Dependency graph"><defs>
-<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
-<marker id="arw-h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
-<marker id="arw-x" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
-<marker id="arw-d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
-<marker id="arw-u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker></defs><g id="vp"><g id="eg"></g><g id="ng"></g></g></svg>
-<div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span><span><s></s>used in a proof</span><span><s class="st"></s>used in a statement</span><span><i class="st c"></i>certified by a proof assistant</span><span><i class="st p"></i>published</span><span><i class="st o"></i>only in preprints</span><span><i class="lean"></i>definition formalised in Lean</span></div>
+<span class="focus" id="focus"><span id="focus-t"></span><button class="btn" id="unfocus" type="button">Overview</button></span></div>
+<p id="scope-note" role="status"></p>
+<main><div><div class="map" id="map"><svg id="svg" role="img" aria-label="Dependency graph"><defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
+<marker id="arw-h" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
+<marker id="arw-x" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
+<marker id="arw-d" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker>
+<marker id="arw-u" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0.5 L9.5,5 L0,9.5 Z"/></marker></defs><g id="vp"><g id="eg"></g><g id="ng"></g></g></svg>
 <div class="zoom"><button class="btn" id="zi" type="button" aria-label="Zoom in">+</button><button class="btn" id="zo" type="button" aria-label="Zoom out">−</button><button class="btn" id="zf" type="button">Fit</button></div></div>
+<div class="legend"><span><i class="m"></i>main result</span><span><i></i>result</span><span><i class="d"></i>definition</span><span><i class="x"></i>cited result</span><span><i class="o"></i>conjecture</span>
+<span><s></s>S · statement</span><span><s class="pr"></s>P · proof</span><span><s class="both"></s>S+P · both</span><span><s class="ci"></s>citation</span><span>—·— path through hidden statements</span>
+<span><i class="st c"></i>certified by a proof assistant</span><span><i class="st p"></i>published</span><span><i class="st o"></i>only in preprints</span><span><i class="lean"></i>definition formalised in Lean</span></div>
+</div>
 <aside id="panel" aria-live="polite"><p class="empty">Loading the proof tree…</p></aside></main>
 <section class="below" id="below"></section>
 <script>
@@ -372,6 +480,7 @@ try {
 }
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const N=new Map(D.nodes.map(n=>[n.id,n]));
+const byTag=new Map(D.nodes.filter(n=>n.tag).map(n=>[n.tag,n.id]));
 const S={def:false,aside:false,ext:true,all:false,focus:null,sel:null,k:1,x:0,y:0};
 const nRes=D.nodes.filter(n=>n.fam==='result').length,nDef=D.nodes.filter(n=>n.fam==='definition').length,nExt=D.nodes.filter(n=>n.fam==='external').length;
 const mains=D.nodes.filter(n=>n.main);
@@ -381,19 +490,51 @@ const cv=document.createElement('canvas').getContext('2d');
 function tw(t,f){cv.font=f;return cv.measureText(t).width}
 function visibleBase(n){if(n.fam==='definition')return S.def;if(n.fam==='aside')return S.aside;if(n.fam==='external')return S.ext;return true}
 function closure(id,dir){const seen=new Set([id]),st=[id];while(st.length){const u=st.pop();for(const e of(dir==='up'?deps[u]:users[u])||[]){const w=dir==='up'?e.s:e.t;if(!seen.has(w)){seen.add(w);st.push(w)}}}return seen}
+// A full-corpus layout can expand into millions of intermediate SVG points.
+// In a large view draw only direct links at the selected item or a sample of
+// main results. The side lists and reachability queries still use every edge.
+function neighbourhood(ids){
+  const centre=S.focus?.id||(ids.has(S.sel)?S.sel:null);
+  const roots=centre?[centre]:D.nodes.filter(n=>n.main&&ids.has(n.id)).slice(0,12).map(n=>n.id);
+  if(!roots.length)roots.push([...ids][0]);
+  const keep=new Set(roots),edges=new Set();
+  for(const r of roots){
+    const es=S.focus?.dir==='down'?(users[r]||[]):S.sel&&!S.focus?[...(deps[r]||[]),...(users[r]||[])]:deps[r]||[];
+    for(const e of es){
+      if(!ids.has(e.s)||!ids.has(e.t))continue;
+      if(keep.size>=(S.sel&&!keep.has(S.sel)&&ids.has(S.sel)?499:500)||edges.size>=1000)break;
+      keep.add(e.s);keep.add(e.t);edges.add(e);
+    }
+  }
+  // A selected item reached from a long list may lie beyond the visible layer.
+  if(S.sel&&ids.has(S.sel))keep.add(S.sel);
+  const E=[...edges];
+  return {V:[...keep].map(i=>N.get(i)),E,All:E,omitted:[],scope:ids.size,centre};
+}
 function graph(){
   let ids=new Set(D.nodes.filter(visibleBase).map(n=>n.id));
   if(S.focus){const c=closure(S.focus.id,S.focus.dir);ids=new Set([...ids].filter(i=>c.has(i)));ids.add(S.focus.id)}
+  // Complete graph is an explicit opt-in, also restorable from the URL.
+  // Keep every declared arrow and isolated statement. Citations are separate.
+  if(!S.focus&&S.def&&S.aside&&!S.ext&&S.all){
+    const E=D.edges.filter(e=>ids.has(e.s)&&ids.has(e.t));
+    return {V:D.nodes.filter(visibleBase),E,All:E,omitted:[]};
+  }
+  if(ids.size>500)return neighbourhood(ids);
   const E=[],seen=new Set();
   for(const id of ids){
     const st=[[id,false]],vis=new Set([id]);
     while(st.length){const[u,hid]=st.pop();for(const e of deps[u]||[]){const w=e.s;if(vis.has(w))continue;vis.add(w);
-      if(ids.has(w)){const k=w+'\u0001'+id;if(!seen.has(k)){seen.add(k);E.push({s:w,t:id,via:e.via,basis:e.basis,hid:hid||u!==id})}}
-      else st.push([w,true])}}
+      if(ids.has(w)){const k=w+'\u0001'+id;if(!seen.has(k)){seen.add(k);E.push({s:w,t:id,via:e.via,both:e.both,basis:e.basis,hid:hid||u!==id})}}
+      else st.push([w,true]);
+      if(E.length>1600)return neighbourhood(ids)}}
   }
   let F=E;if(!S.all){const adj={};for(const e of E)(adj[e.s]??=new Set()).add(e.t);
-    F=E.filter(e=>{const st=[...(adj[e.s]||[])].filter(w=>w!==e.t),seen=new Set([e.s]);while(st.length){const w=st.pop();if(w===e.t)return false;if(seen.has(w))continue;seen.add(w);for(const x of adj[w]||[])if(!seen.has(x))st.push(x)}return true})}
-  return{V:[...ids].map(i=>N.get(i)).sort((a,b)=>a.order-b.order),E:F,All:E}
+    F=E.filter(e=>{
+      if(!e.hid&&S.focus&&(e.s===S.focus.id||e.t===S.focus.id))return true;
+      const st=[...(adj[e.s]||[])].filter(w=>w!==e.t),seen=new Set([e.s]);while(st.length){const w=st.pop();if(w===e.t)return false;if(seen.has(w))continue;seen.add(w);for(const x of adj[w]||[])if(!seen.has(x))st.push(x)}return true})}
+  const drawn=new Set(F);
+  return{V:[...ids].map(i=>N.get(i)).sort((a,b)=>a.order-b.order),E:F,All:E,omitted:E.filter(e=>!e.hid&&!drawn.has(e))}
 }
 function layout(V,E){
   const P=new Map(V.map(n=>[n.id,{n,id:n.id,w:0,h:0,r:0,x:0,ins:[],outs:[]}]));
@@ -406,8 +547,11 @@ function layout(V,E){
   const maxR=Math.max(0,...rank.values());
   const L=[];for(let r=0;r<=maxR;r++)L.push([]);
   for(const n of V){const p=P.get(n.id);p.r=rank.get(n.id);L[p.r].push(p)}
+  // The opt-in complete graph has tens of thousands of long arrows.
+  // Connect their endpoints directly, avoiding millions of intermediate points.
+  const compact=V.length>500;
   const segs=[];let dn=0;
-  for(const e of E){let a=P.get(e.s),b=P.get(e.t);if(b.r<=a.r){segs.push({e,pts:[a,b]});continue}const pts=[a];for(let r=a.r+1;r<b.r;r++){const d={id:'~'+(dn++),w:10,h:0,r,dummy:true,ins:[],outs:[]};L[r].push(d);pts.push(d)}pts.push(b);
+  for(const e of E){let a=P.get(e.s),b=P.get(e.t);if(b.r<=a.r){segs.push({e,pts:[a,b]});continue}const pts=[a];for(let r=a.r+1;!compact&&r<b.r;r++){const d={id:'~'+(dn++),w:10,h:0,r,dummy:true,ins:[],outs:[]};L[r].push(d);pts.push(d)}pts.push(b);
     for(let i=0;i+1<pts.length;i++){pts[i].outs2=(pts[i].outs2||[]);pts[i].outs2.push(pts[i+1]);pts[i+1].ins2=(pts[i+1].ins2||[]);pts[i+1].ins2.push(pts[i])}segs.push({e,pts})}
   L.forEach(l=>l.forEach((p,i)=>p.o=i));
   const bc=(p,nb)=>{const xs=(nb||[]).map(q=>q.o);return xs.length?xs.reduce((a,b)=>a+b,0)/xs.length:p.o};
@@ -428,16 +572,27 @@ function layout(V,E){
 function fitT(t,max){if(tw(t,'italic 11.5px Georgia')<=max)return t;let s=t;while(s.length>4&&tw(s+'…','italic 11.5px Georgia')>max)s=s.slice(0,-1);return s+'…'}
 let G=null,LY=null,drawn=false,redraw=0;
 // A large graph takes seconds to draw: boxes ticked one after the other share one redraw.
-function drawSoon(){clearTimeout(redraw);redraw=setTimeout(draw,G&&G.V.length>2000?400:0)}
+function drawSoon(){clearTimeout(redraw);redraw=setTimeout(draw,G&&(G.scope||G.V.length)>2000?400:0)}
+function role(e){return e.hid?'hid':e.basis==='cite'?'ci':e.both?'both':e.via==='statement'?'st':'pr'}
+const descriptions={st:'S · statement',pr:'P · proof',both:'S+P · statement and proof',ci:'Cited result',hid:'Path through hidden statements'};
+function edgeSVG(e,pts){
+  const ps=pts.map((p,i)=>({x:p.x,y:i===0?p.y-p.h/2:i===pts.length-1?p.y+p.h/2+2:p.y}));
+  let d=`M${ps[0].x},${ps[0].y}`;for(let i=1;i<ps.length;i++){const p=ps[i-1],q=ps[i],m=(p.y-q.y)/2;d+=` C${p.x},${p.y-m} ${q.x},${q.y+m} ${q.x},${q.y}`}
+  const k=role(e);
+  return `<path class="e ${k}" data-s="${esc(e.s)}" data-t="${esc(e.t)}" d="${d}"><title>${descriptions[k]}</title></path>`+
+    (k==='both'?`<path class="split" d="${d}"/>`:'');
+}
 function draw(){
   clearTimeout(redraw);
   G=graph();LY=layout(G.V,G.E);
+  $('#scope-note').textContent=G.scope?
+    'Large view. Showing '+G.V.length+' of '+G.scope+' items after filters, with direct links '+
+    (G.centre?'at '+N.get(G.centre).short:'at a sample of main results')+
+    '. Select a result to explore a branch. The lists retain all direct links.':'';
+  $('#t-all').disabled=!!G.scope&&!!S.focus;
   const eg=[],ng=[];
-  for(const{e,pts}of LY.segs){
-    const ps=pts.map((p,i)=>({x:p.x,y:i===0?p.y-p.h/2:i===pts.length-1?p.y+p.h/2+2:p.y}));
-    let d=`M${ps[0].x},${ps[0].y}`;for(let i=1;i<ps.length;i++){const p=ps[i-1],q=ps[i],m=(p.y-q.y)/2;d+=` C${p.x},${p.y-m} ${q.x},${q.y+m} ${q.x},${q.y}`}
-    const c=['e',e.via==='statement'?'st':'',e.basis==='cite'?'ci':'',e.hid?'hid':''].join(' ');
-    eg.push(`<path class="${c}" data-s="${esc(e.s)}" data-t="${esc(e.t)}" d="${d}"></path>`)}
+  for(const{e,pts}of LY.segs)eg.push(edgeSVG(e,pts));
+  eg.push('<g id="direct"></g>');
   for(const p of LY.P.values()){const n=p.n;const c=['n','k-'+n.kind,'f-'+n.fam,n.main?'main':'',n.st?'st-'+n.st:(n.lean?'lean lean-'+n.lean.s:'')].join(' ');
     ng.push(`<g class="${c}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.name+(n.title?' ('+n.title+')':''))}" transform="translate(${p.x},${p.y})"><title>${esc(n.name+(n.title?' — '+n.title:''))}</title><rect x="${-p.w/2}" y="${-p.h/2}" width="${p.w}" height="${p.h}" rx="${n.fam==='definition'?12:5}"></rect>${n.st?`<circle class="sm" cx="${p.w/2-6}" cy="${-p.h/2+6}" r="3.8"></circle>`:(n.lean?`<circle class="lm" cx="${p.w/2-6}" cy="${-p.h/2+6}" r="3.6"></circle>`:'')}<text text-anchor="middle" y="${p.t?-3:4}">${esc(n.short)}</text>${p.t?`<text class="t" text-anchor="middle" y="12">${esc(p.t)}</text>`:''}</g>`)}
   $('#eg').innerHTML=eg.join('');$('#ng').innerHTML=ng.join('');
@@ -459,9 +614,23 @@ function fit(first){const r=$('#map').getBoundingClientRect(),[a,b,c,d]=bbox(),p
 function apply(){$('#vp').classList.toggle('far',S.k<.2);$('#vp').setAttribute('transform',`translate(${S.x},${S.y}) scale(${S.k})`)}
 function zoom(f,cx,cy){const r=$('#map').getBoundingClientRect();cx??=r.width/2;cy??=r.height/2;const k=Math.max(.08,Math.min(4,S.k*f));S.x=cx-(cx-S.x)*k/S.k;S.y=cy-(cy-S.y)*k/S.k;S.k=k;apply()}
 function centre(id){const p=LY&&LY.P.get(id);if(!p)return;const r=$('#map').getBoundingClientRect();if(S.k<.7)S.k=.9;S.x=r.width/2-p.x*S.k;S.y=r.height/2-p.y*S.k;apply()}
-function setHash(){const h=S.focus&&S.focus.dir==='up'?'tree='+S.focus.id:(S.sel||'');try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch(e){}}
+const filters={def:false,aside:false,ext:true,all:false};
+function setHash(){
+  const parts=[],encode=id=>encodeURIComponent(id).replace(/%3A/g,':');
+  if(S.focus){
+    const {id,dir}=S.focus;
+    parts.push(dir==='down'?'users='+encode(id):S.focus.tag?'tag='+S.focus.tag:'tree='+encode(id));
+    if(S.sel&&S.sel!==id)parts.push('sel='+encode(S.sel));
+  }else if(S.sel)parts.push(encode(S.sel));
+  for(const [key,value] of Object.entries(filters))if(S[key]!==value)parts.push(key+'='+Number(S[key]));
+  try{history.replaceState(null,'',parts.length?'#'+parts.join('&'):location.pathname+location.search)}catch(e){}
+}
 function paint(){
   const sel=S.sel,dset=new Set(),uset=new Set();
+  // Reveal redundant direct inputs and uses without laying out the entire graph
+  // again or moving the selected node under the reader's pointer.
+  $('#direct').innerHTML=sel?G.omitted.filter(e=>e.s===sel||e.t===sel)
+    .map(e=>edgeSVG(e,[LY.P.get(e.s),LY.P.get(e.t)])).join(''):'';
   if(sel){for(const e of G.All){if(e.t===sel)dset.add(e.s);if(e.s===sel)uset.add(e.t)}}
   for(const g of document.querySelectorAll('#ng .n')){const id=g.dataset.id;g.classList.toggle('sel',id===sel);g.classList.toggle('dep',dset.has(id));g.classList.toggle('use',uset.has(id));g.classList.toggle('dim',!S.focus&&!!sel&&id!==sel&&!dset.has(id)&&!uset.has(id))}
   for(const p of document.querySelectorAll('#eg .e')){const s=p.dataset.s,t=p.dataset.t;const d=sel&&t===sel,u=sel&&s===sel;p.classList.toggle('dep',!!d);p.classList.toggle('use',!!u);p.classList.toggle('dim',!S.focus&&!!sel&&!d&&!u)}
@@ -470,29 +639,98 @@ function paint(){
 function origin(n){return{proved:'Proved here',cited:'Quoted from the literature',stated:n.fam==='result'?'No proof here':'',external:'Cited, not proved here'}[n.origin]||''}
 const ST={certified:'Certified by a proof assistant',published:'Published',preprint:'Only in preprints'};
 function chip(id,cls){const n=N.get(id);if(!n)return'';return`<button type="button" class="${cls}" data-go="${esc(id)}" title="${esc(n.name+(n.title?' — '+n.title:''))}">${esc(n.short)}</button>`}
-function chipGroups(es,key,cls,stLabel,prLabel){if(!es.length)return'<div class="chips"><span class="none">nothing</span></div>';const st=es.filter(e=>e.via==='statement'),pr=es.filter(e=>e.via!=='statement');
-  const row=(xs,l)=>xs.length?`${st.length&&pr.length?`<div class="via">${l}</div>`:''}<div class="chips">${xs.map(e=>chip(e[key],cls)).join('')}</div>`:'';return row(st,stLabel)+row(pr,prLabel)}
+function chipGroups(es,key,cls){
+  if(!es.length)return'<div class="chips"><span class="none">nothing</span></div>';
+  return ['st','pr','both','ci'].map(k=>{
+    const xs=es.filter(e=>role(e)===k);
+    return xs.length?`<div class="via">${k==='ci'&&key==='t'?'Cited by':descriptions[k]}</div><div class="chips">${xs.map(e=>chip(e[key],cls)).join('')}</div>`:'';
+  }).join('');
+}
+const previews=new Map();
+async function loadPreview(n){
+  if(n.loading)return;
+  const key=n.preview;
+  n.loading=true;
+  try{
+    if(!/^[0-9a-f]{64}$/.test(key))throw Error('Invalid preview identifier');
+    if(!previews.has(key))previews.set(key,fetch('./previews/'+key+'.json').then(r=>{
+      if(!r.ok)throw Error('Unavailable preview');
+      return r.json();
+    }));
+    const batch=await previews.get(key),record=batch[n.id];
+    if(!record||typeof record.html!=='string')throw Error('Missing preview');
+    Object.assign(n,record);
+    if(previews.size>8)previews.delete(previews.keys().next().value);
+  }catch(error){
+    previews.delete(key);n.unavailable=true;
+  }finally{
+    n.loading=false;
+    if(S.sel===n.id)panel();
+  }
+}
+function proofBlocks(n){
+  if(!n.proofs?.length)return n.proof?`<details><summary>Proof</summary><div class="proof">${n.proof}</div></details>`:'';
+  const routes=new Map();
+  for(const p of n.proofs){
+    if(!routes.has(p.route))routes.set(p.route,[]);
+    routes.get(p.route).push(p);
+  }
+  const note=routes.size>1?'Each route gives a proof. The graph combines all routes.':
+    routes.has(null)?'Proof blocks in document order.':'These parts together prove the result.';
+  return `<h3>Proof</h3><p class="empty">${note}</p>`+[...routes].map(([route,parts])=>{
+    const heading=routes.size>1?`<h3>Route ${esc(route)}${parts.length>1?' · all parts required':''}</h3>`:'';
+    return heading+parts.map((p,i)=>{
+      const name=route===null?'Block '+p.index:parts.length>1?'Part '+(i+1)+' of '+parts.length:'Proof';
+      const inputs=p.uses.map(id=>chip(id,'')).join('');
+      return `<details data-proof="${esc(p.index)}"><summary>${esc(name)}${p.title?' · '+esc(p.title):''}</summary>
+        ${inputs?'<h3>Inputs of this block</h3><div class="chips">'+inputs+'</div>':''}
+        <div class="proof">${p.html}</div></details>`;
+    }).join('');
+  }).join('');
+}
 function panel(){
   const n=S.sel&&N.get(S.sel),el=$('#panel');
   if(!n){const m=mains.map(x=>`<button type="button" data-go="${esc(x.id)}" title="${esc(x.name)}">${esc(x.short)}${x.title?` <i>${esc(x.title)}</i>`:''}</button>`).join('')||'<span class="none">none</span>';
     el.innerHTML=`<h2>Reading the map</h2><p class="empty">Main results sit at the top, the statements they rest on below them. <b>Select a box</b> to read the statement: what it rests on turns blue, what uses it turns red. <b>Double-click</b> a box, or choose "Show what it rests on", to keep only its proof tree, the part of the map below it. The <a href="../depgraph/">dependency graph of each area</a> draws the same map area by area, with what rests on each statement as well. Definitions and remarks are hidden until you tick them above.</p><h3>Main results</h3><div class="chips mains">${m}</div><p class="links"><a href="main/">Their proof trees, one by one</a></p>`;return}
   const ds=(deps[n.id]||[]).filter(e=>N.get(e.s)),us=(users[n.id]||[]).filter(e=>N.get(e.t));
   const links=(n.links||[]).map(([t,h])=>`<a href="${esc(h)}">${esc(t)}</a>`).join('');
+  const pending=n.preview&&n.html===undefined;
+  if(pending&&!n.unavailable)loadPreview(n);
   el.innerHTML=`<h2>${esc(n.name)}${n.title?` <span style="font-weight:400;font-style:italic">(${esc(n.title)})</span>`:''}</h2>
   <p class="meta">${n.main?'<span class="badge m">Main result</span>':''}${origin(n)?`<span class="badge">${esc(origin(n))}</span>`:''}${n.st?`<span class="badge st-${n.st}">${esc(ST[n.st])}</span>`:''}${n.lean?`<span class="badge lean">${esc(n.lean.p)} in Lean</span>`:''}</p>
   ${links?`<p class="links">${links}</p>`:''}
-  <div class="stmt">${n.html||''}</div>
+  <div class="stmt">${pending?(n.unavailable?'Preview unavailable. Open the source links above or reload the page.':'Loading preview…'):n.html||''}</div>
+  ${n.proofs?.length?proofBlocks(n):''}
   <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="f-up">Show what it rests on</button><button class="btn" type="button" id="f-dn">Show what uses it</button></div>
-  <h3>Rests on (${ds.length})</h3>${chipGroups(ds,'s','','In the statement','In the proof')}
-  <h3>Used by (${us.length})</h3>${chipGroups(us,'t','u','In their statements','In their proofs')}
-  ${n.proof?`<details><summary>Proof</summary><div class="proof">${n.proof}</div></details>`:''}`;
+  <p class="empty">The lists include every direct link, even if its other endpoint is hidden. A dash-dot arrow crosses one or more hidden statements.</p>
+  <h3>Rests on (${ds.length})</h3>${chipGroups(ds,'s','')}
+  <h3>Used by (${us.length})</h3>${chipGroups(us,'t','u')}
+  ${n.proofs?.length?'':proofBlocks(n)}`;
   $('#f-up').onclick=()=>{S.focus={id:n.id,dir:'up'};draw()};$('#f-dn').onclick=()=>{S.focus={id:n.id,dir:'down'};draw()};
   if(window.MathJax&&MathJax.typesetPromise)MathJax.typesetPromise([el]).catch(()=>{});
 }
-function select(id,c){S.sel=id;if(id&&!LY.P.has(id)){S.focus=null;const n=N.get(id);if(n.fam==='definition'){S.def=true;$('#t-def').checked=true}if(n.fam==='aside'){S.aside=true;$('#t-aside').checked=true}if(n.fam==='external'){S.ext=true;$('#t-ext').checked=true}draw()}paint();if(c)centre(id)}
-function fromHash(){let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}const m=h.match(/^tree=(.+)$/),id=m?m[1]:h;if(!id||!N.has(id))return false;const n=N.get(id);
-  if(n.fam==='definition'){S.def=true;$('#t-def').checked=true}if(n.fam==='aside'){S.aside=true;$('#t-aside').checked=true}
-  if(m){S.focus={id,dir:'up'};S.sel=id;draw()}else{S.focus=null;draw();select(id,true)}return true}
+function select(id,c){S.sel=id;if(id&&!LY.P.has(id)){S.focus=null;const n=N.get(id);if(n.fam==='definition'){S.def=true;$('#t-def').checked=true}if(n.fam==='aside'){S.aside=true;$('#t-aside').checked=true}if(n.fam==='external'){S.ext=true;$('#t-ext').checked=true}draw()}else if(G.scope&&!S.focus)draw();else paint();if(c)centre(id)}
+function fromHash(){
+  const h=location.hash.slice(1),p=new URLSearchParams(h);
+  const tag=(p.get('tag')||'').toUpperCase(),tagged=byTag.get(tag);
+  const ref=p.get('tree')||p.get('users');
+  const root=tagged||(N.has(ref)?ref:byTag.get((ref||'').toUpperCase()));
+  let legacy='';
+  try{
+    const full=decodeURIComponent(h);
+    legacy=N.has(full)?full:decodeURIComponent(h.split('&')[0]);
+  }catch(e){}
+  S.focus=N.has(root)?{id:root,dir:!tagged&&!p.has('tree')?'down':'up',tag:tagged?tag:null}:null;
+  S.sel=S.focus?(N.has(p.get('sel'))?p.get('sel'):root):N.has(legacy)?legacy:null;
+  const family=N.get(S.sel)?.fam;
+  for(const [key,value] of Object.entries(filters)){
+    const required={def:'definition',aside:'aside',ext:'external'}[key];
+    S[key]=!!required&&required===family|| (p.has(key)?p.get(key)==='1':value);
+    $('#t-'+key).checked=S[key];
+  }
+  draw();
+  if(S.sel&&!S.focus)centre(S.sel);
+}
 const svg=$('#svg');let drag=null,lastNode=null;
 svg.addEventListener('pointerdown',ev=>{const g=ev.target.closest('.n');lastNode=g?g.dataset.id:null;drag={x:ev.clientX,y:ev.clientY,sx:S.x,sy:S.y,moved:false,node:lastNode,pid:ev.pointerId}});
 svg.addEventListener('pointermove',ev=>{if(!drag)return;const dx=ev.clientX-drag.x,dy=ev.clientY-drag.y;if(!drag.moved&&Math.abs(dx)+Math.abs(dy)>4){drag.moved=true;svg.classList.add('drag');try{svg.setPointerCapture(drag.pid)}catch(e){}}if(drag.moved){S.x=drag.sx+dx;S.y=drag.sy+dy;apply()}});
@@ -502,10 +740,10 @@ svg.addEventListener('wheel',ev=>{ev.preventDefault();const r=svg.getBoundingCli
 svg.addEventListener('keydown',ev=>{const g=ev.target.closest&&ev.target.closest('.n');if(g&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();select(g.dataset.id)}});
 document.addEventListener('keydown',ev=>{if(ev.target.tagName==='INPUT')return;if(ev.key==='Escape'){S.sel=null;paint()}if(ev.key==='+'||ev.key==='=')zoom(1.25);if(ev.key==='-')zoom(.8);if(ev.key==='f')fit()});
 $('#zi').onclick=()=>zoom(1.25);$('#zo').onclick=()=>zoom(.8);$('#zf').onclick=()=>fit();
-$('#unfocus').onclick=()=>{S.focus=null;draw()};
+$('#unfocus').onclick=()=>{S.focus=null;S.sel=null;draw()};
 const boxes=[['#t-def','def'],['#t-aside','aside'],['#t-ext','ext'],['#t-all','all']];
 for(const[id,key]of boxes)$(id).onchange=e=>{S[key]=e.target.checked;drawSoon()};
-$('#whole').onclick=()=>{Object.assign(S,{def:true,aside:true,ext:false,all:true,focus:null});for(const[id,key]of boxes)$(id).checked=S[key];drawSoon()};
+$('#whole').onclick=()=>{if(S.sel&&N.get(S.sel)?.fam==='external')S.sel=null;Object.assign(S,{def:true,aside:true,ext:false,all:true,focus:null});for(const[id,key]of boxes)$(id).checked=S[key];drawSoon()};
 document.addEventListener('click',ev=>{const b=ev.target.closest('[data-go],a.ref[data-id]');if(!b)return;ev.preventDefault();select(b.dataset.go||b.dataset.id,true)});
 const q=$('#q');const hits=()=>{const s=q.value.trim().toLowerCase();return s?D.nodes.filter(n=>(n.name+' '+n.short+' '+(n.title||'')+' '+n.id).toLowerCase().includes(s)):[]};
 const light=ids=>{const h=new Set(ids);for(const g of document.querySelectorAll('#ng .n'))g.classList.toggle('hit',h.has(g.dataset.id))};
@@ -518,8 +756,8 @@ function below(){
   $('#below').innerHTML=`<div><h3>Results of other works that the proofs rely on (${ext.length})</h3><div class="chips">${ext.map(n=>chip(n.id,'')).join('')||'<span class="none">none</span>'}</div></div>`+
    `<div><h3>How this page is made</h3><p>Each statement lists what it uses with <code>\\uses</code> in the LaTeX sources, in its statement or in its proof. The build reads these lists, and the citations with a precise locator, at every update of the encyclopaedia. The same data give the proof tree on each <a href="../latex/">tag page</a>, the <a href="../depgraph/">dependency graph of each area</a>, and the <a href="../latex/graph.html">dependency graph of the areas</a>.</p></div>`;
 }
-let lastW=0;new ResizeObserver(()=>{const w=$('#map').getBoundingClientRect().width;if(LY&&Math.abs(w-lastW)>40){lastW=w;fit(true)}}).observe($('#map'));
-const h0=location.hash;draw();below();try{if(h0)history.replaceState(null,'',h0)}catch(e){}if(!fromHash())panel();
+let lastW=$('#map').getBoundingClientRect().width;new ResizeObserver(()=>{const w=$('#map').getBoundingClientRect().width;if(LY&&Math.abs(w-lastW)>40){lastW=w;fit(!S.focus);if(S.sel&&!S.focus)centre(S.sel)}}).observe($('#map'));
+fromHash();below();
 window.addEventListener('hashchange',fromHash);
 </script>
 <script src="../libraries/mathjax@3.2.2/es5/tex-svg.js" async></script>
@@ -563,7 +801,7 @@ th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right;font-variant
 <nav><a href="../../">ModernMath</a><a href="../../latex/">LaTeX version</a><a href="../">Interactive proof tree</a><a href="../../latex/graph.html">Dependency graph of the areas</a><a href="../../privacy/">Privacy</a><form class="mm-search" action="../../search/" role="search" data-here="tree" style="margin-left:auto;width:min(20rem,100%)"><input type="search" placeholder="Search ModernMath (/)" aria-label="Search ModernMath"></form></nav>
 <div class="page">
 <h1>Proof trees of the main results</h1>
-<p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each one appears below with its statement and its proof tree, the part of the dependency graph of ModernMath that lies below it: everything it rests on, directly or through other statements and in whatever area, as declared in its source and in the sources of its proof. An arrow means that the second item uses the first; implied arrows are left out. Dashed boxes are results of other works that these statements and proofs cite. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>
+<p class="intro">The main results are the __COUNT__ theorems of the encyclopaedia that no other statement uses. Each tree shows what a theorem rests on across all areas. Arrows point from an input to what uses it. Solid lines show statement uses (S), dashed lines proof uses (P), double lines both (S+P), and dotted lines citations of other works. Each tree retains every visible direct input of the main result and hides other implied arrows. Click a box to open its tag page. This page is rebuilt at every update of the encyclopaedia.</p>
 <p class="legend">__LEGEND__</p>
 <div class="toc"><table><thead><tr><th>Main result</th><th>Page</th><th class="num">Results</th><th class="num">Definitions</th><th class="num">Cited</th></tr></thead><tbody>__ROWS__</tbody></table></div>
 __BLOCKS__

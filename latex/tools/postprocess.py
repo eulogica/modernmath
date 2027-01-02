@@ -68,6 +68,7 @@ import page_tags
 import proof_tree_page
 import site_map
 import statement_sources
+from result_citations import result_cites
 import status as result_status
 from proof_tree_page import by_id
 import depgraph
@@ -309,10 +310,6 @@ ENV_RE = re.compile(r"\\begin\{(definition|theorem|proposition|corollary|lemma|c
                     r"example|remark|proof)\}(.*?)\\end\{\1\}", re.S)
 USES_RE = re.compile(r"\\uses\{([^}]*)\}")
 PROVES_RE = re.compile(r"\\proves\{([^}]*)\}")
-CITE_RE = re.compile(r"\\cite\[([^\]]*)\]\{([^}]*)\}")
-RESULT_LOCATOR = re.compile(r"\b(Theorems?|Lemmas?|Propositions?|Corollar(?:y|ies)|Facts?|Claims?)\b")
-POINTER_BEFORE = re.compile(r"see also|compare|\bcf\.|fuller|for (?:a|another) (?:different|second)|"
-                            r"history|in contrast|unlike", re.I)
 # Items with a tag that are not statements: no proof tree, no links after them.
 # A "Page" is the \\section of a file, which readers know by its label (layout.page_labels()),
 # and a "Section" is a \\subsection or a \\subsubsection of a page.
@@ -851,33 +848,17 @@ def skip_optional_arg(body):
     return body
 
 
-def result_cites(text):
-    """(key, locator) of each citation of a numbered result of another work, not of pointers.
-    The locators are plain text, since the proof trees show them as they are."""
-    out = []
-    for m in CITE_RE.finditer(text):
-        loc = " ".join(m.group(1).replace("~", " ").split())
-        if not RESULT_LOCATOR.search(loc):
-            continue
-        before = text[max(0, m.start() - 60):m.start()]
-        before = before[max(before.rfind(". "), before.rfind(";")) + 1:]
-        if POINTER_BEFORE.search(before):
-            continue
-        for key in m.group(2).split(","):
-            if key.strip():
-                out.append((key.strip(), site_map.locator(loc)))
-    return out
-
-
-def source_dependencies():
+def source_dependencies(aliases=None):
     """For each statement label: the labels its statement and its proof declare with
     \\uses, and the results of other works that they rely on (\\source, and none of the lines
     that say where the literature has the statement, such as \\origin); quoted says that its
     statement gives where it is from (\\origin or \\earliest)."""
+    aliases = aliases or {}
     deps = {}
     for path in [ROOT / "entries" / f"{stem}.tex" for stem in layout.stems(ROOT)]:
         last = None
-        for m in ENV_RE.finditer(path.read_text(encoding="utf-8")):
+        source = re.sub(r"(?<!\\)%.*", "", path.read_text(encoding="utf-8"))
+        for m in ENV_RE.finditer(source):
             env, body = m.group(1), m.group(2)
             if env != "proof":
                 lab = LABEL_RE.search(body)
@@ -891,12 +872,13 @@ def source_dependencies():
                 if target is None:
                     continue
                 where, text = "proof", body
+            target = aliases.get(target, target)
             d = deps.setdefault(target, {"statement": [], "proof": [], "cites": [], "quoted": False})
             d["quoted"] |= bool(site_map.QUOTED.search(text))
             text = site_map.without_literature(text, statement_sources.ROWS)
             for u in USES_RE.findall(text):
                 for x in u.split(","):
-                    x = x.strip()
+                    x = aliases.get(x.strip(), x.strip())
                     if x and x != target and x not in d[where]:
                         d[where].append(x)
             for c in result_cites(text):
@@ -973,6 +955,13 @@ def transitive_reduction(edges):
             and not another_way(place[a], place[b])}
 
 
+def use_role(u, item):
+    """The statement (S) and proof (P) declarations for one direct dependency."""
+    if u not in item.get("uses_proof", ()):
+        return "S"
+    return "S+P" if u in item.get("uses", ()) else "P"
+
+
 def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_prefix="../"):
     """SVG of what the statement `root` rests on, or None if it rests on nothing. Its boxes
     link to tag_prefix + "XXXX.html" and to bib_prefix + the bibliography entry; the
@@ -1014,8 +1003,17 @@ def proof_tree_svg(root, items, uses, cites, bib, name_of, tag_prefix="", bib_pr
         href, num = bib[key]
         lines.append(f'"{cid}" [label="[{num}, {loc}]", shape=box, style="dashed", '
                      f'URL="{bib_prefix}{href}", target="_top", tooltip="Cited result: [{num}, {loc}]"];')
-    for u, v in sorted(transitive_reduction(edges)):
-        lines.append(f'"{u}" -> "{v}"{" [style=dashed]" if u.startswith("cite:") else ""};')
+    # Keep every direct input of the root, including a source also cited below.
+    shown = transitive_reduction(edges) | {(u, v) for u, v in edges if v == root}
+    styles = {
+        "S": 'style=solid, tooltip="S: statement"',
+        "P": 'style=dashed, tooltip="P: proof"',
+        "S+P": 'color="#6b7785:#6b7785", tooltip="S+P: statement and proof"',
+        "cite": 'style=dotted, tooltip="Cited result"',
+    }
+    for u, v in sorted(shown):
+        role = "cite" if u.startswith("cite:") else use_role(u, items[v])
+        lines.append(f'"{u}" -> "{v}" [{styles[role]}];')
     lines.append("}")
     dot = "\n".join(lines)
     drawn = draw(dot, f"the proof tree of {root}")
@@ -1216,25 +1214,23 @@ def main():
             items[label].update(tag=tag, short=tag_of[label])
     # What each statement uses, in its statement and in its proof. plastexdepgraph
     # shows only the first on the pages, so both are read from the sources.
-    src = source_dependencies()
+    src = source_dependencies(sources["aliases"])
     bib = bibliography_links(pages)
     for label, it in items.items():
         d = src.get(label, {})
-        stmt = [u for u in it["uses"] + d.get("statement", []) if u in items and u != label]
-        it["uses"] = list(dict.fromkeys(stmt))
+        stmt = (sources["aliases"].get(u, u) for u in it["uses"] + d.get("statement", []))
+        it["uses"] = [u for u in dict.fromkeys(stmt) if u in items and u != label]
+        # Preserve both declarations. Deduplicate only the untyped adjacency list.
         it["uses_proof"] = [u for u in dict.fromkeys(d.get("proof", []))
-                            if u in items and u != label and u not in it["uses"]]
-    uses_all = {label: it["uses"] + it["uses_proof"] for label, it in items.items()}
+                            if u in items and u != label]
+    uses_all = {label: list(dict.fromkeys(it["uses"] + it["uses_proof"])) for label, it in items.items()}
     cites = {label: d["cites"] for label, d in src.items()}
     quoted = {label for label, d in src.items() if d["quoted"]}
     used_by = {label: [] for label in items}
-    in_proof_of = set()
     for label, it in items.items():
         for u in uses_all[label]:
             if label not in used_by[u]:
                 used_by[u].append(label)
-            if u in it["uses_proof"]:
-                in_proof_of.add((u, label))
     # The label and the title of each page, by its file on the site.
     label_of_page = {}
     for it in items.values():
@@ -1607,15 +1603,19 @@ def main():
         if label in locs:
             path, line = locs[label]
             nodes += frag(f'<p class="source-links">Source: {file_links(path, line)}, line {line}.</p>')
-        def listing(labels, heading, in_proof):
+        def listing(labels, heading, role):
             if not labels:
                 return f"<h2>{heading}</h2><p>Nothing yet.</p>"
             lis = "".join(f'<li><a href="tag/{items[l]["tag"]}.html">Tag {items[l]["tag"]}</a>: '
-                          f'{html.escape(name_of(l))}{" (in the proof)" if in_proof(l) else ""}</li>'
+                          f'{html.escape(name_of(l))} ({role(l)})</li>'
                           for l in labels if l in items)
             return f"<h2>{heading}</h2><ul>{lis}</ul>"
-        nodes += frag(listing(uses_all[label], "Uses", lambda l: l in it["uses_proof"]))
-        nodes += frag(listing(used_by[label], "Used by", lambda l: (label, l) in in_proof_of))
+        if it["kind"] not in NOT_STATEMENTS:
+            nodes += frag(f'<p class="source-links"><a href="../explore/#tag={it["tag"]}">Explore this tag</a></p>')
+        if uses_all[label] or used_by[label]:
+            nodes += frag('<p class="tree-note">S means used in the statement, P in the proof and S+P in both.</p>')
+        nodes += frag(listing(uses_all[label], "Uses", lambda l: use_role(l, it)))
+        nodes += frag(listing(used_by[label], "Used by", lambda l: use_role(label, items[l])))
         if label in F.links:
             nodes += frag(formal_section(label))
         if label in CERTS:
@@ -1651,8 +1651,10 @@ def main():
                 nodes += frag(
                     f'<h2>{heading}</h2><p class="tree-note">Everything this statement rests on, '
                     'directly or through other statements, as declared in its source and in the '
-                    'sources of its proof. An arrow means that the second item uses the first; '
-                    'implied arrows are left out. Dashed boxes are results of other works that '
+                    'sources of its proof. Arrows point from an input to what uses it. Solid lines '
+                    'show S, dashed lines P, double lines S+P and dotted lines citations. All direct '
+                    'inputs among visible statements are shown. Remarks and examples are omitted. See Uses for the full list. '
+                    'Other implied arrows are hidden. Dashed boxes are results of other works that '
                     f'these statements and proofs cite. This is {below}. Click a node to open its tag, '
                     f'or {interactive}.</p>'
                     f'<p class="graph-legend">{legend}</p>')
@@ -2119,6 +2121,10 @@ def main():
                           for k, c in KIND_FILL.items() if k != "Lemma")
     tree_legend += ('<span><i class="cited"></i>Cited result</span>'
                     '<span><i class="this"></i>The main result</span>')
+    import proof_groups
+    groups = proof_groups.classify(sources)
+    wrapper_of, page_of_proof, proof_parts = proof_tree_page.rendered_proofs(
+        sources, groups, pages, page_of_file)
     count = proof_tree_page.write(
         out, items, {l: it["uses"] for l, it in items.items()},
         {l: it["uses_proof"] for l, it in items.items()}, cites, bib, pages, locs,
@@ -2126,7 +2132,7 @@ def main():
         trees=main_trees.get,
         legend=tree_legend + STATUS_LEGEND, labels=label_of_page, formal_of=formal_of,
         status_of=lambda label: STATUS.get(label), too_large=too_large_tree,
-        quoted=quoted)
+        quoted=quoted, proof_parts=proof_parts)
     print("interactive proof tree: %d nodes, %d dependencies, %d main results, in %s" % (count + (out,)))
 
     # The box after every statement on its page, as on the MyST site (block() in
@@ -2164,9 +2170,18 @@ def main():
         nxt = el.find_next_sibling() if el else None
         if not el or (nxt is not None and "dep-links" in (nxt.get("class") or [])):
             continue
-        rows = [f"<b>{title}</b> {listing(ls, label)}" for title, ls in (
-            ("Uses", it["uses"]), ("Its proof uses", it["uses_proof"]), ("Used by", used_by[label]))
-            if listing(ls, label)]
+        rows = []
+        if inputs := listing(it["uses"], label):
+            rows.append(f"<b>Uses</b> {inputs}")
+        if len(parts := groups.get(label, [])) > 1:
+            for part in parts:
+                inputs = listing(part["uses"], label) or "No direct inputs listed."
+                title = html.escape(part["title"])
+                rows.append(f'<b>Route {part["route"]}, P{part["index"]} ({title})</b> {inputs}')
+        elif inputs := listing(parts[0]["uses"] if parts else it["uses_proof"], label):
+            rows.append(f"<b>Its proof uses</b> {inputs}")
+        if users := listing(used_by[label], label):
+            rows.append(f"<b>Used by</b> {users}")
         # (Every proof is shown under its statement, so no link to it is needed here.)
         last = []
         figs = [f'<a href="{items[fig]["page"]}#{html.escape(fig)}">Fig.&nbsp;{items[fig]["num"]}</a>'
@@ -2174,6 +2189,7 @@ def main():
         if figs:
             last.insert(0, "Illustrated in " + layout.series(figs))
         last.append(f'<a href="../proof-tree/#tree={html.escape(label)}">Proof tree</a>')
+        last.append(f'<a href="../explore/#tag={it["tag"]}">Explore</a>')
         if label in file_of and depgraph.has_graph(file_of[label]):
             last.append(f'<a href="{html.escape(depgraph.graph_url(file_of[label], label, base=".."))}">'
                         'Dependency graph</a>')
@@ -2210,21 +2226,9 @@ def main():
     # short note stays where it was. A proof cites the statements it uses by link, as
     # everywhere in ModernMath.
     src = sources
-    wrapper_of, page_of_proof = {}, {}
-    for stem, name in page_of_file.items():
-        soup = pages.get(name)
-        if soup is None:
-            continue
-        wrappers = soup.select("div.proof_wrapper")
-        indices = [i for i, p in enumerate(src["proofs"]) if p["file"] == stem]
-        if len(wrappers) != len(indices):
-            print(f"{stem}: {len(wrappers)} proofs on the page, {len(indices)} in the source; "
-                  "its proofs are left as they are")
-            continue
-        for i, w in zip(indices, wrappers):
-            wrapper_of[i], page_of_proof[i] = w, name
     # The proofs given away from their statements, moved under them.
     moved = 0
+    immediate = {p["target"]: i for i, p in enumerate(src["proofs"]) if p["follows"]}
     for target, found in site_map.relocated(src).items():
         if target not in items:
             continue
@@ -2234,7 +2238,11 @@ def main():
             continue
         after = el.find_next_sibling()
         anchor = after if after is not None and "dep-links" in (after.get("class") or []) else el
+        attached = immediate.get(target)
         for i, p in found:
+            if attached is not None and attached < i:
+                anchor = wrapper_of[attached]
+                attached = None
             w = wrapper_of.get(i)
             if w is None:
                 continue

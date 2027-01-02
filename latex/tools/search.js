@@ -399,6 +399,7 @@
       out.push(["read", "Read", u(`${e[6] || ""}#${label.replace(":", "-").toLowerCase()}`)]);
       if (tag) out.push(["latex", `Tag ${tag}`, u(`latex/tag/${tag}.html`)]);
       out.push(["tree", "Proof tree", u(`proof-tree/#tree=${encodeURIComponent(label)}`)]);
+      if (tag) out.push(["explore", "Explore", u(`explore/#tag=${encodeURIComponent(tag)}`)]);
       if (ar && !e[8]) {
         out.push(["graph", "Dependency graph", u(`depgraph/${ar[0]}/#s=${encodeURIComponent(label)}`)]);
         if (e[4]) out.push(["msc", "In the tree", u(`msc/${e[4]}/`)]);
