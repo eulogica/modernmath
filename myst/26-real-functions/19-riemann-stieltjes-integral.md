@@ -465,9 +465,9 @@ So $y=z$.
 :::{prf:theorem} Chain rule for functions with jumps
 :label: thm-chain-rule-for-functions-of-bounded-variation-with-jumps
 
-Let $g=(g_1,\dots,g_d)\colon[a,b]\to\mathbb{R}^d$ be right-continuous, with components of bounded variation, and let
-$U\subseteq\mathbb{R}^d$ be an open set that contains the closure of $g([a,b])$. Let $F\colon U\to\mathbb{R}$ be continuously
-differentiable. Then $F\circ g$ is right-continuous and of bounded variation, and
+Let $g\colon[a,b]\to\mathbb{R}^d$ be right-continuous, with components $g_1,\dots,g_d$ of bounded variation. Let $U\subseteq\mathbb{R}^d$
+be an open set that contains the closure of $g([a,b])$, and let $F\colon U\to\mathbb{R}$ be continuously differentiable. Then $F\circ g$
+is right-continuous and of bounded variation, and
 
 $$
 \begin{aligned}
@@ -561,8 +561,8 @@ with jumps is the simplest case of the substitution rule for semimartingales, fo
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. Both libraries treat integrals with respect to the vector measure
-of a function of bounded variation, in the files `Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean` and
-`Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean`, and in the directory `TauCeti/MeasureTheory/VectorMeasure`. There the file
-`RiemannSums.lean` contains the convergence of the Riemann–Stieltjes sums for a right-continuous function of bounded variation. The sums
-of products of increments are in the file `TauCeti/Analysis/QuadraticSums/BoundedVariation.lean`. A definition of the integral as the
-limit of these sums was not found in either library at these commits.
+of a function of bounded variation, in the directories `Mathlib/MeasureTheory/VectorMeasure` (files `BoundedVariation.lean` and
+`IntegrationByParts.lean`) and `TauCeti/MeasureTheory/VectorMeasure`. In the second one the file `RiemannSums.lean` contains the
+convergence of the Riemann–Stieltjes sums for a right-continuous function of bounded variation. The sums of products of increments are in
+the file `TauCeti/Analysis/QuadraticSums/BoundedVariation.lean`. A definition of the integral as the limit of these sums was not found in
+either library at these commits.

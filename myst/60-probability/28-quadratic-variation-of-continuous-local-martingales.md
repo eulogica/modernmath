@@ -348,14 +348,18 @@ $M^2-[M]$ is dominated by the integrable random variable $\sup_tM_t^2+[M]_\infty
 :::{prf:proposition} Size of a local martingale and its quadratic variation
 :label: prop-size-of-a-local-martingale-and-quadratic-variation
 
-1. Let $M$ be a continuous local martingale with $M_0=0$, and let $t\geq0$ and $\delta,\varepsilon>0$. Then
+Let $t\geq0$.
+
+1. Let $M$ be a continuous local martingale with $M_0=0$. For all $\delta>0$ and $\varepsilon>0$
 
    $$
-   P\Bigl(\sup_{s\leq t}|M_s|\geq\delta,\ [M]_t<\varepsilon\Bigr)\leq\frac\varepsilon{\delta^2},\qquad
-   P\Bigl([M]_t\geq\varepsilon,\ \sup_{s\leq t}|M_s|<\delta\Bigr)\leq\frac{\delta^2}\varepsilon.
+   \begin{aligned}
+   P\Bigl(\sup_{s\leq t}|M_s|\geq\delta,\ [M]_t<\varepsilon\Bigr)&\leq\frac\varepsilon{\delta^2},\\
+   P\Bigl([M]_t\geq\varepsilon,\ \sup_{s\leq t}|M_s|<\delta\Bigr)&\leq\frac{\delta^2}\varepsilon.
+   \end{aligned}
    $$
-1. Let $M^1,M^2,\dots$ be continuous local martingales with $M^n_0=0$, and let $t\geq0$. Then $\sup_{s\leq t}|M^n_s|\to0$ in probability
-   if and only if $[M^n]_t\to0$ in probability.
+1. Let $M^1,M^2,\dots$ be continuous local martingales with $M^n_0=0$. Then $\sup_{s\leq t}|M^n_s|\to0$ in probability if and only if
+   $[M^n]_t\to0$ in probability.
 :::
 
 :::{prf:proof}

@@ -447,8 +447,8 @@ So $y=z$.
 \uses{thm:measure-of-a-function-of-bounded-variation, def:differentiability-normed-spaces, def:one-sided-limits}
 \otherhypotheses{\cite[Theorem~20.7, pp.~446--447]{Kallenberg2021} (for semimartingales $g$ and twice continuously differentiable functions $F$
   on $\mathbb{R}^d$)}
-Let $g=(g_1,\dots,g_d)\colon[a,b]\to\mathbb{R}^d$ be right-continuous, with components of bounded variation, and let
-$U\subseteq\mathbb{R}^d$ be an open set that contains the closure of $g([a,b])$. Let $F\colon U\to\mathbb{R}$ be continuously differentiable.
+Let $g\colon[a,b]\to\mathbb{R}^d$ be right-continuous, with components $g_1,\dots,g_d$ of bounded variation. Let
+$U\subseteq\mathbb{R}^d$ be an open set that contains the closure of $g([a,b])$, and let $F\colon U\to\mathbb{R}$ be continuously differentiable.
 Then $F\circ g$ is right-continuous and of bounded variation, and
 \[
 \begin{aligned}
@@ -532,9 +532,9 @@ above does not need second derivatives.
 % formalisation-note
 
 The formalisation links on this page point to Mathlib and to Tau Ceti. Both libraries treat integrals with respect to the vector measure of a
-function of bounded variation, in the files \nolinkurl{Mathlib/MeasureTheory/VectorMeasure/BoundedVariation.lean} and
-\nolinkurl{Mathlib/MeasureTheory/VectorMeasure/IntegrationByParts.lean}, and in the directory
-\nolinkurl{TauCeti/MeasureTheory/VectorMeasure}. There the file \nolinkurl{RiemannSums.lean} contains the convergence of the
+function of bounded variation, in the directories \nolinkurl{Mathlib/MeasureTheory/VectorMeasure} (files
+\nolinkurl{BoundedVariation.lean} and \nolinkurl{IntegrationByParts.lean}) and \nolinkurl{TauCeti/MeasureTheory/VectorMeasure}. In the
+second one the file \nolinkurl{RiemannSums.lean} contains the convergence of the
 Riemann--Stieltjes sums for a right-continuous function of bounded variation. The sums of products of increments are in the file
 \nolinkurl{TauCeti/Analysis/QuadraticSums/BoundedVariation.lean}. A definition of the integral as the limit of these sums was not found in
 either library at these commits.
