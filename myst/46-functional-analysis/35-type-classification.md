@@ -166,8 +166,8 @@ Whether factors of type III exist was left open, and von Neumann settled it in 1
 {cite:p}`vonNeumann1940Rings`.
 
 For algebras that are not factors, von Neumann's reduction theory, published in 1949, writes an
-algebra on a separable space as a direct integral of factors {cite:p}`vonNeumann1949`. Dixmier
-worked without this theory and without separability. The paper of 1949 on rings of finite class
+algebra on a separable space as a direct integral of factors ({cite}`vonNeumann1949`; see p. 460
+of {cite}`Kaplansky1952`). Dixmier worked without this theory and without separability. The paper of 1949 on rings of finite class
 introduces the abelian projections, under the name of irreducible subspaces
 ({cite}`Dixmier1949`; 5.5.14 of {cite}`Pedersen2018`). Kaplansky defined the types I, II, and III
 by abelian and finite projections in 1951, and proved that every AW*-algebra is a direct sum of
