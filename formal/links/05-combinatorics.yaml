@@ -4138,7 +4138,7 @@ thm:nordhaus-gaddum:
       the inequality of the arithmetic and the geometric mean, but they are not stated.
     checked: 2027-01-02
 
-thm:mycielski:
+thm:mycielski-construction:
   - decl: [SimpleGraph.mycielskian, SimpleGraph.chromaticNumber_mycielskian, SimpleGraph.cliqueFree_mycielskian_iff,
       TauCeti.exists_cliqueFree_three_chromaticNumber_eq]
     source: tauceti

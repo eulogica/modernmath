@@ -20,7 +20,7 @@ This page contains the following statements.
 * {prf:ref}`thm-brooks`: Brooks's theorem.
 * {prf:ref}`prop-chromatic-number-edges`: the chromatic number and the number of edges.
 * {prf:ref}`thm-nordhaus-gaddum`: the chromatic numbers of a graph and of its complement.
-* {prf:ref}`thm-mycielski`: graphs without triangles and with large chromatic number.
+* {prf:ref}`thm-mycielski-construction`: graphs without triangles and with large chromatic number.
 * {prf:ref}`thm-gallai-roy`: the chromatic number and directed paths.
 * {prf:ref}`cor-tournament-hamiltonian-path`: every tournament has a directed path through all its vertices.
 * {prf:ref}`def-fractional-chromatic-number`: colouring as an integer program, and the fractional chromatic
@@ -230,7 +230,7 @@ divided into $q$ classes with $q$ elements, and let two vertices be adjacent if 
 $\chi(G)=q$, and $\overline G$ consists of $q$ complete graphs with $q$ vertices, so $\chi(\overline G)=q$.
 
 :::{prf:theorem} Mycielski's construction
-:label: thm-mycielski
+:label: thm-mycielski-construction
 
 Let $G$ be a graph with the vertices $v_1,\dots,v_n$. Let $M(G)$ be the graph with the vertices
 $v_1,\dots,v_n,u_1,\dots,u_n,w$ whose edges are the edges of $G$, the edges $u_iv_j$ for all $i$ and $j$ such that

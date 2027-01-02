@@ -25739,8 +25739,8 @@ group.
 | `SimpleGraph.card_le_encard_of_not_reachable_deleteEdges` | Tau Ceti | theorem | `TauCeti/Combinatorics/Graph/Connectivity/Menger/Edge.lean`, line 365 | `cor:menger-paths` | Tau Ceti |  |
 | `SimpleGraph.chromaticIndex` | Tau Ceti | abbrev | `TauCeti/Combinatorics/SimpleGraph/Coloring/Edge.lean`, line 99 | `def:edge-colouring` | Tau Ceti |  |
 | `SimpleGraph.chromaticNumber_add_chromaticNumber_compl_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Compl.lean`, line 108 | `thm:nordhaus-gaddum` | Tau Ceti |  |
-| `SimpleGraph.chromaticNumber_mycielskian` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 195 | `thm:mycielski` | Tau Ceti |  |
-| `SimpleGraph.cliqueFree_mycielskian_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 228 | `thm:mycielski` | Tau Ceti |  |
+| `SimpleGraph.chromaticNumber_mycielskian` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 195 | `thm:mycielski-construction` | Tau Ceti |  |
+| `SimpleGraph.cliqueFree_mycielskian_iff` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 228 | `thm:mycielski-construction` | Tau Ceti |  |
 | `SimpleGraph.colorable_maxDegree_add_one` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Degeneracy.lean`, line 79 | `prop:greedy-colouring` | Tau Ceti |  |
 | `SimpleGraph.colorable_succ_of_forall_exists_card_le` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Degeneracy.lean`, line 65 | `thm:colouring-number` | Tau Ceti |  |
 | `SimpleGraph.connected_iff_exists_pair_connected_induce_compl_singleton` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/VertexDeletion.lean`, line 31 | `prop:cut-vertex` | Tau Ceti |  |
@@ -25774,7 +25774,7 @@ group.
 | `SimpleGraph.isVertexConnected_two_iff_exists_isOpen_earDecomposition` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/Ear/Open.lean`, line 309 | `thm:two-connected-graphs` | Tau Ceti |  |
 | `SimpleGraph.isVertexConnected_two_iff_forall_exists_isCycle_mem_edges_mem_edges` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/CommonCycle.lean`, line 208 | `thm:two-connected-graphs` | Tau Ceti |  |
 | `SimpleGraph.isVertexConnected_two_iff_forall_exists_isCycle_mem_support` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Connectivity/CommonCycle.lean`, line 54 | `thm:two-connected-graphs` | Tau Ceti |  |
-| `SimpleGraph.mycielskian` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 52 | `thm:mycielski` | Tau Ceti |  |
+| `SimpleGraph.mycielskian` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 52 | `thm:mycielski-construction` | Tau Ceti |  |
 | `SimpleGraph.neg_two_le_adjEigenvalues_lineGraph` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean`, line 123 | `thm:line-graph-incidence-matrix` | Tau Ceti |  |
 | `SimpleGraph.transpose_mul_unsignedIncMatrix` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/LineGraph/Spectrum.lean`, line 64 | `thm:line-graph-incidence-matrix` | Tau Ceti |  |
 | `SimpleGraph.unsignedIncMatrix` | Tau Ceti | def | `TauCeti/Combinatorics/SimpleGraph/IncMatrix.lean`, line 54 | `thm:line-graph-incidence-matrix` | Tau Ceti |  |
@@ -30071,7 +30071,7 @@ group.
 | `TauCeti.exists_bundleDiffeomorph_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/VectorBundle/Hom/Basic.lean`, line 855 | `prop:smooth-bundle-homomorphisms` | Tau Ceti |  |
 | `TauCeti.exists_card_closure_eq_hilbertPoly_eval` | Tau Ceti | theorem | `TauCeti/RingTheory/MvPolynomial/ToricIdeal/HilbertSeries.lean`, line 98 | `ex:veronese-and-segre-rings` | Tau Ceti |  |
 | `TauCeti.exists_chvatalGraph_of_not_chvatalCondition` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Hamiltonian/Extremal.lean`, line 185 | `thm:chvatal-degree-condition` | Tau Ceti |  |
-| `TauCeti.exists_cliqueFree_three_chromaticNumber_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 257 | `thm:mycielski` | Tau Ceti |  |
+| `TauCeti.exists_cliqueFree_three_chromaticNumber_eq` | Tau Ceti | theorem | `TauCeti/Combinatorics/SimpleGraph/Coloring/Mycielskian.lean`, line 257 | `thm:mycielski-construction` | Tau Ceti |  |
 | `TauCeti.exists_connectedPointedCoverClass_equiv_index` | Tau Ceti | theorem | `TauCeti/AlgebraicTopology/UniversalCover/Classification/Pointed/Equivalence.lean`, line 317 | `prop:coverings-with-finitely-many-sheets` | Tau Ceti |  |
 | `TauCeti.exists_constantRankFiber_smoothEmbedding` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/ConstantRank/Level.lean`, line 151 | `thm:regular-level-sets` | Tau Ceti |  |
 | `TauCeti.exists_contDiffOn_ae_eq_of_forall_wkp` | Tau Ceti | theorem | `TauCeti/Analysis/Sobolev/Wkp/ContDiffRepresentative.lean`, line 184 | `prop:sobolev-interior-continuity` | Tau Ceti |  |

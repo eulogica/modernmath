@@ -336688,7 +336688,7 @@
   "kind": "theorem",
   "line": 195,
   "labels": [
-   "thm:mycielski"
+   "thm:mycielski-construction"
   ],
   "sha256": null,
   "group": 2,
@@ -336701,7 +336701,7 @@
   "kind": "theorem",
   "line": 228,
   "labels": [
-   "thm:mycielski"
+   "thm:mycielski-construction"
   ],
   "sha256": null,
   "group": 2,
@@ -337144,7 +337144,7 @@
   "kind": "def",
   "line": 52,
   "labels": [
-   "thm:mycielski"
+   "thm:mycielski-construction"
   ],
   "sha256": null,
   "group": 2,
@@ -393375,7 +393375,7 @@
   "kind": "theorem",
   "line": 257,
   "labels": [
-   "thm:mycielski"
+   "thm:mycielski-construction"
   ],
   "sha256": null,
   "group": 2,
