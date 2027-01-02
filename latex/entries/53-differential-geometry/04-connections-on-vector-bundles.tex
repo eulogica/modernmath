@@ -42,6 +42,7 @@ $\operatorname{End}E$ we mean the bundle $\mathcal{L}(E,E)$ of the endomorphisms
 
 \begin{definition}[Connection on a vector bundle]\label{def:connection-on-a-vector-bundle}
 \uses{def:smooth-vector-bundle, prop:smooth-sections-frames, def:vector-field-manifold, def:levi-civita-connection}
+\earliest{\cite[\S6, pp.~56--57]{Christoffel1869} (the covariant derivative of a covariant tensor field for the Levi-Civita connection, by components)}
 \origin{\cite[pp.~88--89]{Lee2018}; \cite[11.11 and~11.12, p.~110]{KolarMichorSlovak1993}; \cite[Chapter~19, Definition~2.1, p.~284, and Remark~6.3, p.~292]{Husemoller1994}; \cite[Appendix~C]{MilnorStasheff1974}}
 \othername{\cite[p.~89]{Lee2018}: \emph{Koszul connection}}
 \othername{\cite[Chapter~2, Definition~2.1, p.~50]{DoCarmo1992}: \emph{affine connection}, for the tangent bundle}
@@ -424,7 +425,7 @@ X\langle s,s'\rangle=\langle\nabla_Xs,s'\rangle+\langle s,\nabla_Xs'\rangle\qqua
 
 \begin{proposition}[Properties of metric connections]\label{prop:metric-connections}
 \uses{def:connection-compatible-with-a-metric, prop:local-form-of-a-connection, thm:parallel-transport, prop:curvature-is-a-two-form, def:smooth-subbundle}
-\earliest{\cite[Section~6]{LeviCivita1917} (that parallel transport for the Levi-Civita connection preserves lengths and angles)}
+\earliest{\cite[\S5, p.~54]{Christoffel1869} (item (3) for the Levi-Civita connection, by components); \cite[Section~6]{LeviCivita1917} (that parallel transport for the Levi-Civita connection preserves lengths and angles)}
 \origin{\cite[Proposition~5.5, pp.~118--119]{Lee2018} (for (1), for the tangent bundle); \cite[Appendix~C, Lemma~C.8]{MilnorStasheff1974} (for the implication from (a) to (b))}
 Let $\langle\cdot,\cdot\rangle$ be a smooth metric on $E$.
 \begin{enumerate}
@@ -494,6 +495,7 @@ The connection is \emph{torsion-free} if $T=0$.
 
 \begin{proposition}[Torsion, structure equation, and first Bianchi identity]\label{prop:rules-for-the-torsion}
 \uses{def:torsion-of-a-connection, prop:local-form-of-a-connection, def:curvature-of-a-connection, prop:induced-connections, prop:curvature-is-a-two-form, def:differential-forms-on-a-manifold, thm:exterior-derivative-on-manifolds}
+\earliest{\cite[\S5, p.~55]{Christoffel1869} (the last equation in (3) for the Levi-Civita connection, by components)}
 \origin{\cite[Chapter~4, Proposition~2.4]{DoCarmo1992}; \cite[Proposition~7.12, p.~202]{Lee2018} (both for the last equation in (3)); \cite[Lemma~6.2, p.~154]{Lee2018} (for (4)) (all for the Levi-Civita connection)}
 Let $\nabla$ be a connection on $TM$ with curvature $R$ and torsion $T$.
 \begin{enumerate}
@@ -616,7 +618,7 @@ Let $n\ge1$, and let $S^n\subseteq\mathbb{R}^{n+1}$ have the metric induced by t
 \uses{def:connection-on-a-vector-bundle, prop:local-form-of-a-connection, def:curvature-of-a-connection, prop:curvature-is-a-two-form, thm:parallel-transport, thm:flat-connections, prop:metric-connections, def:banach-exponential, thm:stokes-theorem-on-manifolds}
 \begin{enumerate}
 \item Let $d\theta$ be the one-form on the circle $S^1\subseteq\mathbb{C}$ with $d\theta(c')=1$ for $c(t)=e^{it}$, and let $B\in\mathbb{K}^{r\times r}$. Let $\nabla$ be the connection on $S^1\times\mathbb{K}^r$ that has the connection matrix $B\,d\theta$ in the standard frame. It is flat, since every two-form on $S^1$ is $0$. A section $s$ along $c$ is parallel if and only if
-  $s'=-Bs$, that is, $s(t)=\exp(-tB)s(0)$. So the parallel transport once around the circle is $\exp(-2\pi B)$. A vector $w$ is the value of a parallel section over $S^1$ at the point $1$ if and only if $\exp(2\pi B)w=w$. So there is a parallel frame over $S^1$ if and only if $\exp(2\pi B)$ is the identity matrix. For $r=1$ and $\mathbb{K}=\mathbb{C}$ this holds if and only if $B=ik$ with $k\in\mathbb{Z}$.
+  $s'=-Bs$. Then $s(t)=\exp(-tB)s(0)$. So the parallel transport once around the circle is $\exp(-2\pi B)$. There is a parallel section over $S^1$ with the value $w$ at the point $1$ if and only if $\exp(2\pi B)w=w$, and there is a parallel frame over $S^1$ if and only if $\exp(2\pi B)$ is the identity matrix. For $r=1$ and $\mathbb{K}=\mathbb{C}$ this holds if and only if $B=ik$ with $k\in\mathbb{Z}$.
 \item The \emph{Möbius bundle} is the real line bundle $E=\{(e^{it},ae^{it/2}):t,a\in\mathbb{R}\}$ over $S^1$. It is a smooth subbundle of $S^1\times\mathbb{C}$, where $\mathbb{C}$ is regarded as a real vector space. Let $\nabla$ be the connection on $E$ that arises from the product connection by the orthogonal projection (Proposition~\ref{prop:metric-connections}(4)).
   For a section $s(t)=a(t)e^{it/2}$ along $c(t)=e^{it}$ the derivative is $a'e^{it/2}+\tfrac12iae^{it/2}$, and its projection to $E_{c(t)}$ is $a'e^{it/2}$. So $s$ is parallel if and only if $a$ is constant. The connection is flat, and the parallel transport once around the circle is $-1$, since $e^{i\pi}=-1$. The bundle $E$ is not trivial. Indeed a
   continuous section $s$ over $S^1$ gives a continuous function $a\colon\mathbb{R}\to\mathbb{R}$ with $s(e^{it})=(e^{it},a(t)e^{it/2})$ and $a(t+2\pi)=-a(t)$, and $a$ has a zero.
@@ -632,13 +634,14 @@ Let $n\ge1$, and let $S^n\subseteq\mathbb{R}^{n+1}$ have the metric induced by t
 \history
 
 Ricci and Levi-Civita form from a covariant system of functions, with the help of the coefficients of a quadratic differential form, a covariant system with one more index \cite[Chapitre~I, pp.~138--139]{RicciLeviCivita1900}. They write that the algorithm of their absolute differential calculus is contained in a remark of
-Christoffel from 1869 \cite[p.~127]{RicciLeviCivita1900}. This is the covariant derivative for the tangent bundle in terms of components.
+Christoffel from 1869 \cite[p.~127]{RicciLeviCivita1900}. The remark is a theorem that gives the components of this new system by the derivatives and the symbols that are named after Christoffel \cite[\S6, pp.~56--57]{Christoffel1869}. In the language of this page it is the covariant derivative of a covariant tensor field for the Levi-Civita connection.
+Christoffel also has the components of the curvature and their symmetries, among them the first Bianchi identity \cite[\S5, pp.~54--55]{Christoffel1869}.
 
 In 1917 Levi-Civita defined parallel directions along a curve. He considers a Riemannian manifold as a submanifold of a Euclidean space and demands that the derivative of the direction is orthogonal to the submanifold \cite[Section~2]{LeviCivita1917}. Then he derives from this the linear differential equation with the Christoffel symbols, which does not
 contain the ambient space \cite[Section~3]{LeviCivita1917}, and shows that parallel transport preserves angles \cite[Section~6]{LeviCivita1917}. The English translation of the paper \cite{LeviCivita1917} was used here.
 
 Marle describes the next steps: Weyl used a connection in a less general setting, and around 1923 Élie Cartan introduced affine connections on manifolds and defined their curvature and their torsion \cite[Section~1]{Marle2007}. Lee ascribes the structure equations in Propositions~\ref{prop:curvature-is-a-two-form}(2)
-and~\ref{prop:rules-for-the-torsion}(2) to Élie Cartan \cite[pp.~113 and~222]{Lee2018}. The papers of Christoffel, Weyl, and Cartan were not available for this page.
+and~\ref{prop:rules-for-the-torsion}(2) to Élie Cartan \cite[pp.~113 and~222]{Lee2018}. The papers of Weyl and Cartan were not available for this page.
 
 In a talk of 1950 Ehresmann defined connections in fibre bundles by a field of subspaces that are complementary to the tangent spaces of the fibres, with the condition that curves in the base can be lifted \cite[no.~3, p.~157]{Ehresmann1952}. He calls a connection integrable if this field is completely integrable. He states that such a connection gives a homomorphism
 from the fundamental group of the base to a group of transformations of the fibre, and that the bundle is determined by this homomorphism \cite[no.~3, p.~158]{Ehresmann1952}. For vector bundles this is the situation of Theorem~\ref{thm:flat-connections}(2).

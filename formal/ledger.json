@@ -357341,7 +357341,7 @@
   "kind": "theorem",
   "line": 505,
   "labels": [
-   "thm:frobenius"
+   "thm:frobenius-integrability"
   ],
   "sha256": null,
   "group": 2,
@@ -359407,7 +359407,7 @@
   "kind": "theorem",
   "line": 201,
   "labels": [
-   "thm:frobenius"
+   "thm:frobenius-integrability"
   ],
   "sha256": null,
   "group": 2,

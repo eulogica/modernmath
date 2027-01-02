@@ -695,7 +695,7 @@ Let $n\ge1$, and let $S^n\subseteq\mathbb{R}^{n+1}$ have the metric induced by t
 :label: ex-flat-connections-on-the-circle
 
 1. Let $d\theta$ be the one-form on the circle $S^1\subseteq\mathbb{C}$ with $d\theta(c')=1$ for $c(t)=e^{it}$, and let $B\in\mathbb{K}^{r\times r}$. Let $\nabla$ be the connection on $S^1\times\mathbb{K}^r$ that has the connection matrix $B\,d\theta$ in the standard frame. It is flat, since every two-form on $S^1$ is $0$. A section $s$ along $c$ is parallel if and only if
-   $s'=-Bs$, that is, $s(t)=\exp(-tB)s(0)$. So the parallel transport once around the circle is $\exp(-2\pi B)$. A vector $w$ is the value of a parallel section over $S^1$ at the point $1$ if and only if $\exp(2\pi B)w=w$. So there is a parallel frame over $S^1$ if and only if $\exp(2\pi B)$ is the identity matrix. For $r=1$ and $\mathbb{K}=\mathbb{C}$ this holds if and only if $B=ik$ with $k\in\mathbb{Z}$.
+   $s'=-Bs$. Then $s(t)=\exp(-tB)s(0)$. So the parallel transport once around the circle is $\exp(-2\pi B)$. There is a parallel section over $S^1$ with the value $w$ at the point $1$ if and only if $\exp(2\pi B)w=w$, and there is a parallel frame over $S^1$ if and only if $\exp(2\pi B)$ is the identity matrix. For $r=1$ and $\mathbb{K}=\mathbb{C}$ this holds if and only if $B=ik$ with $k\in\mathbb{Z}$.
 1. The *Möbius bundle* is the real line bundle $E=\{(e^{it},ae^{it/2}):t,a\in\mathbb{R}\}$ over $S^1$. It is a smooth subbundle of $S^1\times\mathbb{C}$, where $\mathbb{C}$ is regarded as a real vector space. Let $\nabla$ be the connection on $E$ that arises from the product connection by the orthogonal projection ({prf:ref}`prop-metric-connections`(4)).
    For a section $s(t)=a(t)e^{it/2}$ along $c(t)=e^{it}$ the derivative is $a'e^{it/2}+\tfrac12iae^{it/2}$, and its projection to $E_{c(t)}$ is $a'e^{it/2}$. So $s$ is parallel if and only if $a$ is constant. The connection is flat, and the parallel transport once around the circle is $-1$, since $e^{i\pi}=-1$. The bundle $E$ is not trivial. Indeed a
    continuous section $s$ over $S^1$ gives a continuous function $a\colon\mathbb{R}\to\mathbb{R}$ with $s(e^{it})=(e^{it},a(t)e^{it/2})$ and $a(t+2\pi)=-a(t)$, and $a$ has a zero.
@@ -715,8 +715,12 @@ Ricci and Levi-Civita form from a covariant system of functions, with the help o
 of a quadratic differential form, a covariant system with one more index (Chapitre I, pp. 138–139
 of {cite}`RicciLeviCivita1900`). They write that the algorithm of their absolute differential
 calculus is contained in a remark of Christoffel from 1869 (p. 127 of
-{cite}`RicciLeviCivita1900`). This is the covariant derivative for the tangent bundle in terms of
-components.
+{cite}`RicciLeviCivita1900`). The remark is a theorem that gives the components of this new system
+by the derivatives and the symbols that are named after Christoffel (§6, pp. 56–57 of
+{cite}`Christoffel1869`). In the language of this page it is the covariant derivative of a
+covariant tensor field for the Levi-Civita connection. Christoffel also has the components of the
+curvature and their symmetries, among them the first Bianchi identity (§5, pp. 54–55 of
+{cite}`Christoffel1869`).
 
 In 1917 Levi-Civita defined parallel directions along a curve. He considers a Riemannian manifold
 as a submanifold of a Euclidean space and demands that the derivative of the direction is
@@ -730,8 +734,8 @@ Marle describes the next steps: Weyl used a connection in a less general setting
 Élie Cartan introduced affine connections on manifolds and defined their curvature and their
 torsion (Section 1 of {cite}`Marle2007`). Lee ascribes the structure equations in
 {prf:ref}`prop-curvature-is-a-two-form`(2) and {prf:ref}`prop-rules-for-the-torsion`(2) to Élie
-Cartan (pp. 113 and 222 of {cite}`Lee2018`). The papers of Christoffel, Weyl, and Cartan were not
-available for this page.
+Cartan (pp. 113 and 222 of {cite}`Lee2018`). The papers of Weyl and Cartan were not available for
+this page.
 
 In a talk of 1950 Ehresmann defined connections in fibre bundles by a field of subspaces that are
 complementary to the tangent spaces of the fibres, with the condition that curves in the base can

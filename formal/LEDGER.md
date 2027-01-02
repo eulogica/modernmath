@@ -27318,7 +27318,7 @@ group.
 | `TauCeti.IsCompositionFactorAt` | Tau Ceti | def | `TauCeti/RingTheory/CompositionSeries/Multiplicity.lean`, line 93 | `def:composition-factors-of-a-module` | Tau Ceti |  |
 | `TauCeti.IsConsistentScheme` | Tau Ceti | def | `TauCeti/Analysis/Semigroups/LaxEquivalence.lean`, line 123 | `def:one-step-scheme` | Tau Ceti |  |
 | `TauCeti.IsContMDiffDistribution` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Distribution.lean`, line 279 | `def:distribution-of-planes` | Tau Ceti |  |
-| `TauCeti.IsContMDiffDistribution.isInvolutiveDistribution_iff_forall_exists_integralManifold` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean`, line 505 | `thm:frobenius` | Tau Ceti |  |
+| `TauCeti.IsContMDiffDistribution.isInvolutiveDistribution_iff_forall_exists_integralManifold` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean`, line 505 | `thm:frobenius-integrability` | Tau Ceti |  |
 | `TauCeti.IsContMDiffDistribution.isInvolutiveDistribution_of_forall_exists_integralManifold` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Involutive.lean`, line 53 | `prop:tests-for-involutive-distributions` | Tau Ceti |  |
 | `TauCeti.IsContMDiffDistribution.orthogonal` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/Complement.lean`, line 66 | `cor:smooth-complements` | Tau Ceti |  |
 | `TauCeti.IsContinuousCompletelyMonotoneOnIoi` | Tau Ceti | def | `TauCeti/Analysis/CompletelyMonotone/Basic.lean`, line 480 | `def:completely-monotone` | Tau Ceti |  |
@@ -27476,7 +27476,7 @@ group.
 | `TauCeti.IsInvolutiveDistribution.existsUnique_contMDiff_factor_leaf` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean`, line 469 | `thm:leaves-of-a-distribution` | Tau Ceti |  |
 | `TauCeti.IsInvolutiveDistribution.existsUnique_contMDiff_factor_leaf_of_isHorizontalMap` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean`, line 448 | `thm:leaves-of-a-distribution` | Tau Ceti |  |
 | `TauCeti.IsInvolutiveDistribution.exists_diffeomorph_leaf_of_maximal` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean`, line 430 | `thm:leaves-of-a-distribution` | Tau Ceti |  |
-| `TauCeti.IsInvolutiveDistribution.exists_flatChart` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/FlatChart.lean`, line 201 | `thm:frobenius` | Tau Ceti |  |
+| `TauCeti.IsInvolutiveDistribution.exists_flatChart` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/FlatChart.lean`, line 201 | `thm:frobenius-integrability` | Tau Ceti |  |
 | `TauCeti.IsInvolutiveDistribution.exists_leaf` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean`, line 490 | `thm:leaves-of-a-distribution` | Tau Ceti |  |
 | `TauCeti.IsInvolutiveDistribution.leaf` | Tau Ceti | def | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean`, line 164 | `thm:leaves-of-a-distribution` | Tau Ceti |  |
 | `TauCeti.IsInvolutiveDistribution.range_leaf_eq_iff` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/Distribution/IntegralManifold/Leaf.lean`, line 376 | `thm:leaves-of-a-distribution` | Tau Ceti |  |

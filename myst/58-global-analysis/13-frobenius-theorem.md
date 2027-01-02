@@ -13,7 +13,7 @@ This page contains the following statements.
 
 * {prf:ref}`def-distribution-of-planes`: distributions, integral manifolds, and involutive distributions.
 * {prf:ref}`prop-tests-for-involutive-distributions`: tests, and integrable distributions are involutive.
-* {prf:ref}`thm-frobenius`: Frobenius' theorem.
+* {prf:ref}`thm-frobenius-integrability`: Frobenius' theorem.
 * {prf:ref}`cor-first-integrals-of-a-distribution`: first integrals of a distribution.
 * {prf:ref}`thm-overdetermined-systems`: systems that prescribe all partial derivatives.
 * {prf:ref}`thm-frobenius-for-one-forms`: the condition for one-forms.
@@ -77,7 +77,7 @@ find a vector field $Y'$ that is $j$-related to $Y$. By {prf:ref}`prop-related-v
 ## Frobenius' theorem
 
 :::{prf:theorem} Frobenius' theorem
-:label: thm-frobenius
+:label: thm-frobenius-integrability
 
 Let $D$ be a distribution of rank $k$ on a smooth manifold $M$. The following are equivalent.
 
@@ -148,7 +148,7 @@ A vector $(0,w)$ belongs to $D_{(x,y)}$ only if $w=0$. So (b) holds if and only 
 
 Assume (a). If $u$ is a solution on $V$, then its graph $\{(x,u(x)):x\in V\}$ is an embedded submanifold, and its tangent space at $(x,u(x))$ is spanned by the vectors $(e_i,\partial_iu(x))=X_i(x,u(x))$. So the graph is an integral manifold of $D$. By (a) $D$ is integrable, and by {prf:ref}`prop-tests-for-involutive-distributions`(4) it is involutive.
 
-Assume (b). By {prf:ref}`thm-frobenius` there is an embedded integral manifold $S$ of $D$ with $(x_0,y_0)\in S$. Let $\pi\colon S\to\mathbb{R}^k$ be the map $(x,y)\mapsto x$. Its derivative at $(x_0,y_0)$ takes $X_i(x_0,y_0)$ to $e_i$, so it is an isomorphism. By {prf:ref}`thm-inverse-function-manifolds` the restriction of $\pi$ to an open neighbourhood $S'$ of $(x_0,y_0)$ in $S$ is a diffeomorphism onto an open set $V$. Its inverse has the form $x\mapsto(x,u(x))$ with a smooth map $u$, and $u(x_0)=y_0$. The vector $(e_i,\partial_iu(x))$ is tangent to
+Assume (b). By {prf:ref}`thm-frobenius-integrability` there is an embedded integral manifold $S$ of $D$ with $(x_0,y_0)\in S$. Let $\pi\colon S\to\mathbb{R}^k$ be the map $(x,y)\mapsto x$. Its derivative at $(x_0,y_0)$ takes $X_i(x_0,y_0)$ to $e_i$, so it is an isomorphism. By {prf:ref}`thm-inverse-function-manifolds` the restriction of $\pi$ to an open neighbourhood $S'$ of $(x_0,y_0)$ in $S$ is a diffeomorphism onto an open set $V$. Its inverse has the form $x\mapsto(x,u(x))$ with a smooth map $u$, and $u(x_0)=y_0$. The vector $(e_i,\partial_iu(x))$ is tangent to
 $S$ at $(x,u(x))$. So it is an element of $D_{(x,u(x))}$ with the first component $e_i$, and hence it is $(e_i,F_i(x,u(x)))$. So $u$ is a solution.
 
 (2) Let $u$ and $v$ be solutions on $V$. The set of the points at which they agree is closed in $V$. Let $u(x_1)=v(x_1)$, and let $x$ be a point of an open ball in $V$ with the centre $x_1$. For $t\in[0,1]$ let $w(t)=u(x_1+t(x-x_1))$. Then $w$ is a solution of the ordinary differential equation $w'(t)=\sum_i(x-x_1)_iF_i(x_1+t(x-x_1),w(t))$, and so is the corresponding map for $v$, with the same value at $t=0$. By {prf:ref}`thm-ode-uniqueness` they are equal, so $u(x)=v(x)$. Hence the set is open. Since $V$ is connected, it is empty or equal to $V$.
@@ -232,7 +232,7 @@ Let $D$ be an involutive distribution of rank $k$ on a smooth manifold $M$. The 
 :::
 
 :::{prf:proof}
-By {prf:ref}`thm-frobenius` the domains of the flat charts cover $M$. We begin with two remarks.
+By {prf:ref}`thm-frobenius-integrability` the domains of the flat charts cover $M$. We begin with two remarks.
 
 (A) Let $\varphi=(x_1,\dots,x_n)$ be a flat chart on $U$. Let $f\colon N\to U$ be a smooth map from a connected smooth manifold with $df_q(T_qN)\subseteq D_{f(q)}$ for all $q\in N$, or a piecewise continuously differentiable curve with velocities in $D$. Then the functions $x_{k+1}\circ f,\dots,x_n\circ f$ have the derivative $0$, so they are constant. Hence $f(N)$ is contained in one plaque.
 
@@ -300,23 +300,33 @@ manifold $L$, because its derivative on $L$ is $0$. So $L$ is a connected subset
 % history
 
 The theorem grew out of the study of differential equations $\omega_1=\dots=\omega_m=0$ for
-one-forms, which goes back to Pfaff. Samelson describes the history. Jacobi treated the case of
-vector fields whose brackets are zero. Clebsch tried to reduce the general case to that of Jacobi.
-In his long paper of 1877 Frobenius reviewed the earlier work and gave his own proof, with the
-bilinear form that is now called the exterior derivative of a one-form. He noted that Deahna had
-proved the theorem already in 1840, and Samelson concludes that the theorem is Deahna's (pp.
-524–525 of {cite}`Samelson2001`). The papers of Deahna, Clebsch, and Frobenius were not available
-for this page.
+one-forms, which goes back to Pfaff. In 1840 Deahna considers a system of linear equations that
+expresses the differentials of some variables by those of the others. He proves that it can be
+integrated by the same number of finite equations with arbitrary constants if and only if the
+variations of the equations vanish, and he computes these conditions (§2, pp. 343–349 of
+{cite}`Deahna1840`). They are the equations in {prf:ref}`thm-overdetermined-systems`(1)(b). In
+1866 Clebsch studies systems $X_1f=\dots=X_kf=0$. He calls a system complete if all brackets of
+the $X_i$ are linear combinations of the $X_i$. He shows that linear combinations of the equations
+of a complete system form again a complete system, and that one can choose them in such a way that
+all brackets are zero, which is a case that Jacobi had treated (§§1–3, pp. 257–262 of
+{cite}`Clebsch1866`).
+
+Samelson describes the further history. In his long paper of 1877 Frobenius reviewed the earlier
+work and gave his own proof, with the bilinear form that is now called the exterior derivative of
+a one-form. He noted that Deahna had proved the theorem already in 1840, and Samelson concludes
+that the theorem is Deahna's (pp. 524–525 of {cite}`Samelson2001`). The paper of Frobenius was not
+available for this page.
 
 Lie and Engel prove for analytic coefficients that a complete system of $q$ linear equations
 $X_1f=\dots=X_qf=0$ in $n$ variables has $n-q$ independent solutions (Chapter 5, §24, Theorem 12
 of {cite}`LieEngel1888`). Chevalley calls a field of planes a distribution and gives the theorem
 its geometric form with integral manifolds. He also constructs the maximal integral manifolds and
 shows that they have a countable base (Chapter III, §§ VI–IX, pp. 86–96 of {cite}`Chevalley1946`).
-The proof on this page, which reduces the theorem to commuting vector fields, is that of Spivak
-(Chapter 6, Theorem 5 of {cite}`Spivak1999`) and Lee (Theorem 19.12 of {cite}`Lee2013`). Kolář,
-Michor, and Slovák treat distributions whose dimension may vary, for which the condition on
-brackets is not sufficient (3.18–3.25, pp. 24–29 of {cite}`KolarMichorSlovak1993`).
+The proof on this page, which reduces the theorem to commuting vector fields, is that of Clebsch,
+in the form that it has in the books of Spivak (Chapter 6, Theorem 5 of {cite}`Spivak1999`) and
+Lee (Theorem 19.12 of {cite}`Lee2013`). Kolář, Michor, and Slovák treat distributions whose
+dimension may vary, for which the condition on brackets is not sufficient (3.18–3.25, pp. 24–29 of
+{cite}`KolarMichorSlovak1993`).
 
 Spivak states the theorem on systems of differential equations for one initial value and leaves
 the necessity of the condition to the reader (Chapter 6, Theorem 1, p. 187 of {cite}`Spivak1999`).

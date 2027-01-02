@@ -2192,7 +2192,7 @@ prop:tests-for-involutive-distributions:
       included.
     checked: 2027-01-02
 
-thm:frobenius:
+thm:frobenius-integrability:
   - decl: [TauCeti.IsContMDiffDistribution.isInvolutiveDistribution_iff_forall_exists_integralManifold, TauCeti.IsInvolutiveDistribution.exists_flatChart]
     source: tauceti
     match: general

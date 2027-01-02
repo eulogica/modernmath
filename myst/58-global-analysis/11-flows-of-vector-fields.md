@@ -270,7 +270,7 @@ Let $X$ be a vector field on a smooth manifold $M$, and let $p\in M$ with $X_p\n
 This is {prf:ref}`thm-commuting-fields-are-coordinate-fields` for $k=1$, since $[X,X]=0$. The last statement in (1) says that the coordinate vector of $c'(t)$ is $(1,0,\dots,0)$.
 :::
 
-(sec-time-dependent-vector-fields)=
+(sec-time-dependent-vector-fields-on-manifolds)=
 ## Time-dependent vector fields
 
 :::{prf:definition} Time-dependent vector field
