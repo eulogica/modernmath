@@ -27,6 +27,15 @@
       of a manifold form a [smooth vector bundle](58-global-analysis/09-smooth-vector-bundles).
       [Differential forms](58-global-analysis/10-differential-forms) on open sets are
       multiplied, differentiated, and pulled back.
+    - >-
+      The [flow](58-global-analysis/11-flows-of-vector-fields) of a vector field moves the
+      points of a manifold along the integral curves.
+      [Tensor fields](58-global-analysis/12-tensor-fields) can be differentiated along a flow.
+      [Frobenius' theorem](58-global-analysis/13-frobenius-theorem) says when a family of
+      tangent planes consists of the tangent planes of submanifolds.
+      [Forms on oriented manifolds](58-global-analysis/14-differential-forms-on-manifolds)
+      have integrals, and Stokes' theorem compares the integral over a domain with an integral
+      over its boundary.
 58Axx:
   title: General theory of differentiable manifolds
   topics: smooth manifolds, submanifolds, and differential forms
@@ -53,10 +62,19 @@
       \(\mathbb{R}^n\) a [differential form](58-global-analysis/10-differential-forms)
       \(\omega\) has an exterior derivative \(d\omega\), and \(d(d\omega)=0\). On a
       star-shaped set every closed form of positive degree is exact.
+      [Forms on manifolds](58-global-analysis/14-differential-forms-on-manifolds) are
+      integrated over oriented manifolds, and \(\int_Dd\omega=\int_{\partial D}\omega\) is the
+      theorem of Stokes.
     - >-
-      This sub-area is also for forms on manifolds, de Rham and Hodge theory, exterior
-      differential systems, jets, currents, distributions of subspaces, stratified sets, and
-      supermanifolds.
+      The [flow of a vector field](58-global-analysis/11-flows-of-vector-fields) gives the Lie
+      bracket and the Lie derivative of
+      [tensor fields](58-global-analysis/12-tensor-fields). By
+      [Frobenius' theorem](58-global-analysis/13-frobenius-theorem) a family of tangent
+      subspaces has integral manifolds through all points if and only if it is closed under
+      the Lie bracket.
+    - >-
+      This sub-area is also for de Rham and Hodge theory, exterior differential systems, jets,
+      currents, stratified sets, and supermanifolds.
   start:
     - heading: Manifolds and maps
       entries:
@@ -83,11 +101,23 @@
         - entry: 58-global-analysis/05-vector-fields-integral-curves
           text: Vector fields and integral curves
           about: Lie brackets and differential equations on manifolds.
+        - entry: 58-global-analysis/11-flows-of-vector-fields
+          text: Flows of vector fields
+          about: The Lie derivative, commuting fields, and straightening.
+        - entry: 58-global-analysis/12-tensor-fields
+          text: Tensor fields
+          about: Components, pullbacks, and Lie derivatives.
+        - entry: 58-global-analysis/13-frobenius-theorem
+          text: Frobenius' theorem
+          about: Involutive distributions, foliations, and systems of differential equations.
     - heading: Differential forms
       entries:
         - entry: 58-global-analysis/10-differential-forms
           text: Differential forms
           about: The exterior derivative, vector calculus, and the Poincaré lemma.
+        - entry: 58-global-analysis/14-differential-forms-on-manifolds
+          text: Differential forms on manifolds
+          about: Cartan's formula, orientations, integrals, and the theorem of Stokes.
 58Bxx:
   title: Infinite-dimensional manifolds
   topics: MSC2020 subjects

@@ -2281,7 +2281,7 @@ prop:forms-on-manifolds-in-charts:
     checked: 2027-01-02
 
 thm:exterior-derivative-on-manifolds:
-  - decl: [TauCeti.mextDeriv, TauCeti.inChartAt_mextDeriv, TauCeti.mextDeriv_wedge, TauCeti.SmoothForm.mextDeriv_mextDeriv, TauCeti.mpullback_mextDeriv, TauCeti.SmoothForm.mextDeriv_apply_vectorField]
+  - decl: [TauCeti.mextDeriv, TauCeti.RoughForm.inChartAt_mextDeriv, TauCeti.mextDeriv_wedge, TauCeti.SmoothForm.mextDeriv_mextDeriv, TauCeti.mpullback_mextDeriv, TauCeti.SmoothForm.mextDeriv_apply_vectorField]
     source: tauceti
     match: partial
     note: >-
@@ -2291,7 +2291,7 @@ thm:exterior-derivative-on-manifolds:
     checked: 2027-01-02
 
 thm:cartan-formula:
-  - decl: [TauCeti.mlieDerivForm, TauCeti.mlieDerivForm_eq_interior_mextDeriv_add, TauCeti.mextDeriv_mlieDerivForm, TauCeti.mlieDerivForm_apply_vectorField, TauCeti.hasDerivAt_mpullback_flowOf]
+  - decl: [TauCeti.mlieDerivForm, TauCeti.mlieDerivForm_eq_interior_mextDeriv_add, TauCeti.SmoothForm.mextDeriv_mlieDerivForm, TauCeti.mlieDerivForm_apply_vectorField, TauCeti.hasDerivAt_mpullback_flowOf]
     source: tauceti
     match: partial
     note: >-
@@ -2331,7 +2331,7 @@ def:integral-of-a-form:
     checked: 2027-01-02
 
 thm:integral-of-a-form:
-  - decl: [TauCeti.integralTopForm_mpullback_of_isOrientationPreservingAt, TauCeti.integralTopForm_mpullback_of_isOrientationReversingAt, TauCeti.integralTopForm_smul_nonneg, TauCeti.integralTopForm_ofTopForm_pos]
+  - decl: [Topology.IsOpenEmbedding.integralTopForm_mpullback_of_isOrientationPreservingAt, Topology.IsOpenEmbedding.integralTopForm_mpullback_of_isOrientationReversingAt, TauCeti.integralTopForm_smul_nonneg, TauCeti.integralTopForm_ofTopForm_pos]
     source: tauceti
     match: partial
     note: >-
@@ -2379,7 +2379,7 @@ cor:consequences-of-stokes-theorem:
     checked: 2027-01-02
 
 prop:divergence-for-a-volume-form:
-  - decl: [TauCeti.integral_divergence_eq_zero, TauCeti.integral_divergence_eq_boundaryFlux]
+  - decl: [TauCeti.Manifold.integral_divergence_eq_zero, TauCeti.integral_divergence_eq_boundaryFlux]
     source: tauceti
     match: related
     note: >-

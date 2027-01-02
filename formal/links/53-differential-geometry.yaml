@@ -516,3 +516,160 @@ thm:hyperbolic-metric-conformal-class:
       is the final statement. They use the scalar curvature, which is twice the
       Gauss curvature.
     checked: 2026-12-25
+
+# 04-connections-on-vector-bundles
+
+def:connection-on-a-vector-bundle:
+  - decl: [CovariantDerivative, CovariantDerivative.ContMDiffCovariantDerivative]
+    match: definition
+    note: >-
+      A covariant derivative is a map from all sections to sections of the bundle of linear
+      maps, with the rules at the points where the sections are differentiable. The second
+      declaration says that it maps smooth sections to smooth sections.
+    checked: 2027-01-02
+
+prop:local-form-of-a-connection:
+  - decl: IsCovariantDerivativeOn.congr_of_eventuallyEq
+    match: partial
+    note: >-
+      In (1): the value at a point depends only on the section near the point.
+    checked: 2027-01-02
+  - decl: [IsLocalFrameOn.connectionForm, IsLocalFrameOn.coeff_covariantDerivative_eq_add_sum, IsLocalFrameOn.connectionForm_eq_sum_coeff_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      In (2) the connection matrix and the formula for the components, and (3), for real
+      vector bundles. The construction of a connection from a matrix is not included.
+    checked: 2027-01-02
+
+thm:existence-of-connections:
+  - decl: [CovariantDerivative.finiteAffineCombination, CovariantDerivative.addOneForm, CovariantDerivative.difference]
+    match: partial
+    note: >-
+      Item (1), and (3) with the one-form as the difference of two connections.
+    checked: 2027-01-02
+  - decl: CovariantDerivative.exists_contMDiffCovariantDerivative
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) for real vector bundles, also of finite smoothness.
+    checked: 2027-01-02
+
+prop:induced-connections:
+  - decl: [CovariantDerivative.hom, CovariantDerivative.covariantDerivative_clm_apply, CovariantDerivative.hom_eq_of_apply, CovariantDerivative.tensorProduct, CovariantDerivative.tensorProduct_tmul_apply, CovariantDerivative.eq_tensorProduct, CovariantDerivative.pullback, CovariantDerivative.pullback_apply_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      The connections in (2), (3), and (4) with their rules, and the uniqueness in (2) and
+      (3). Direct sums and the matrix of the pullback are not included.
+    checked: 2027-01-02
+
+thm:covariant-derivative-along-a-curve:
+  - decl: [CovariantDerivative.alongCurve, CovariantDerivative.alongCurve_add, CovariantDerivative.alongCurve_smul, CovariantDerivative.alongCurve_comp]
+    source: tauceti
+    match: partial
+    note: >-
+      For the tangent bundle: the derivative along a curve, defined by the Christoffel
+      symbols, the rules (a) in (1), and (3). The uniqueness is not included.
+    checked: 2027-01-02
+
+thm:parallel-transport:
+  - decl: TauCeti.Manifold.IsGeodesicCurveOn.exists_parallel
+    source: tauceti
+    match: related
+    note: >-
+      The existence of a parallel field with a given value, for the tangent bundle and along
+      a geodesic only.
+    checked: 2027-01-02
+
+def:curvature-of-a-connection:
+  - decl: [CovariantDerivative.curvatureOperator, CovariantDerivative.curvatureTensor]
+    source: tauceti
+    match: definition
+    note: >-
+      The first declaration is the formula, and the second is the trilinear map at a point.
+    checked: 2027-01-02
+
+prop:curvature-is-a-two-form:
+  - decl: [CovariantDerivative.curvatureForm, CovariantDerivative.curvatureForm_eq_iff, IsLocalFrameOn.coeff_curvatureOperator_eq_mextDeriv_add_wedge, CovariantDerivative.alongMap_alongMap_sub_alongMap_alongMap, CovariantDerivative.curvatureTensor_hom_apply]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), the formula for the curvature matrix in (2) for real bundles, (3) for the
+      tangent bundle, and (4). The change of the frame is not included.
+    checked: 2027-01-02
+
+prop:second-bianchi-identity:
+  - decl: [CovariantDerivative.curvatureOperator_commutator_cyclic_eq_zero, CovariantDerivative.covariantDerivative_curvatureOperator_cyclic_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration is the identity for vector fields. The second is the version
+      with a torsion-free connection on the tangent bundle in place of the brackets. The
+      equation for the curvature matrix is not included.
+    checked: 2027-01-02
+
+thm:flat-connections:
+  - decl: [CovariantDerivative.exists_isLocalFrameOn_parallel, CovariantDerivative.eventually_curvatureTensor_eq_zero_iff_forall_exists_parallel]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) near a point, for real bundles. Items (2) and (3) are not included.
+    checked: 2027-01-02
+
+def:connection-compatible-with-a-metric:
+  - decl: [CovariantDerivative.IsMetricCompatible, CovariantDerivative.isMetricCompatible_iff]
+    match: definition
+    note: >-
+      For real bundles with a metric.
+    checked: 2027-01-02
+
+prop:metric-connections:
+  - decl: [IsLocalFrameOn.connectionForm_add_connectionForm_swap, CovariantDerivative.exists_contMDiffCovariantDerivative_isMetricCompatible, CovariantDerivative.IsMetricCompatible.inner_curvatureTensor_eq_neg, CovariantDerivative.IsMetricCompatible.projected]
+    source: tauceti
+    match: partial
+    note: >-
+      For real bundles: the step from (a) to (b) in (1), the existence in (2), item (3), and
+      the compatibility in (4). The last declaration treats the projection of the connection
+      to a subbundle and to its complement together, as a connection on the whole bundle.
+    checked: 2027-01-02
+
+def:torsion-of-a-connection:
+  - decl: [CovariantDerivative.torsion, CovariantDerivative.torsion_apply]
+    match: definition
+    note: >-
+      The torsion is defined as a bilinear map on the tangent spaces, and the second
+      declaration is the formula.
+    checked: 2027-01-02
+
+prop:rules-for-the-torsion:
+  - decl: [CovariantDerivative.curvatureTensor_cyclic_eq_zero, CovariantDerivative.alongMap_mfderiv_sub_alongMap_mfderiv]
+    source: tauceti
+    match: partial
+    note: >-
+      The last equation in (3), and (4) for torsion-free connections.
+    checked: 2027-01-02
+
+thm:levi-civita-connection-of-a-submanifold:
+  - decl: [CovariantDerivative.IsLeviCivitaConnection.uniqueness, CovariantDerivative.leviCivitaConnection, CovariantDerivative.isLeviCivitaConnection_leviCivitaConnection]
+    match: partial
+    note: >-
+      Item (1): existence and uniqueness of a torsion-free connection that is compatible with
+      the metric.
+    checked: 2027-01-02
+  - decl: CovariantDerivative.IsLeviCivitaConnection.inner_apply_eq_inner_mvfderiv
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for submanifolds of a Euclidean space, for maps to a real inner product
+      space whose derivatives preserve inner products. Submanifolds of other Riemannian
+      manifolds and parallel fields are not included.
+    checked: 2027-01-02
+
+ex:parallel-transport-on-the-sphere:
+  - decl: TauCeti.curvatureTensor_sphere
+    source: tauceti
+    match: partial
+    note: >-
+      The formula for the curvature in (2).
+    checked: 2027-01-02
