@@ -27,7 +27,7 @@ group.
 | | Mathlib | Tau Ceti | ModernMath | All |
 |---|---:|---:|---:|---:|
 | 1. Not reviewed by a person | 0 | 0 | 94 | 94 |
-| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22117 | 10339 | 0 | 32456 |
+| 2. Reviewed by a person, or from Mathlib or Tau Ceti | 22117 | 10351 | 0 | 32468 |
 
 ## 1. Not reviewed by a person (ModernMath)
 
@@ -27728,6 +27728,17 @@ group.
 | `TauCeti.LieAlgebra.AffineLine` | Tau Ceti | def | `TauCeti/Algebra/Lie/AffineLine.lean`, line 58 | `ex:triangular-lie-algebras` | Tau Ceti |  |
 | `TauCeti.LieAlgebra.AffineLine.lie_dilation_translation` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/AffineLine.lean`, line 106 | `ex:triangular-lie-algebras` | Tau Ceti |  |
 | `TauCeti.LieAlgebra.AffineLine.not_isNilpotent_of_ne_bot` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/AffineLine.lean`, line 257 | `ex:triangular-lie-algebras` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.evalAlternating_lieDeriv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 244 | `thm:cartan-formula` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.interior_lieDeriv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 524 | `thm:cartan-formula` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.lieDeriv` | Tau Ceti | def | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 201 | `thm:lie-derivative-is-unique` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.lieDeriv_bracket` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 541 | `thm:lie-derivative-is-unique` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.lieDeriv_extDeriv` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 534 | `thm:cartan-formula` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.lieDeriv_smul_left_succ` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 505 | `thm:cartan-formula` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.lieDeriv_smul_left_zero` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 498 | `thm:cartan-formula` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.lieDeriv_smul_right` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 514 | `thm:rules-for-lie-derivatives` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.lieDeriv_wedge` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean`, line 584 | `thm:cartan-formula`, `thm:rules-for-lie-derivatives` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.tangent` | Tau Ceti | def | `TauCeti/Geometry/Manifold/LieAlgebroid/Tangent.lean`, line 45 | `thm:cartan-formula` | Tau Ceti |  |
+| `TauCeti.LieAlgebroid.tangent_extDeriv_toContMDiffSection` | Tau Ceti | theorem | `TauCeti/Geometry/Manifold/DeRham/LieAlgebroid.lean`, line 52 | `thm:cartan-formula` | Tau Ceti |  |
 | `TauCeti.LieModule.bijective_of_ne_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Schur.lean`, line 96 | `cor:irreducible-lie-modules` | Tau Ceti |  |
 | `TauCeti.LieModule.finrank_lieModuleHom_self` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Schur.lean`, line 210 | `cor:irreducible-lie-modules` | Tau Ceti |  |
 | `TauCeti.LinearEquation.linearIndependent_iff_wronskian_ne_zero` | Tau Ceti | theorem | `TauCeti/Analysis/ODE/Complex/Wronskian.lean`, line 151 | `prop:wronskian-of-solutions` | Tau Ceti |  |
@@ -31074,6 +31085,7 @@ group.
 | `TauCeti.leraySchauderFixedPoint_closedBall` | Tau Ceti | theorem | `TauCeti/Analysis/Convex/SchauderFixedPoint.lean`, line 202 | `cor:fixed-point-boundary-condition`, `cor:zeros-of-maps-on-balls` | Tau Ceti |  |
 | `TauCeti.lieBracket_eq_zero_iff_flowOfLipschitz_comm` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 226 | `thm:commuting-flows`, `thm:commuting-vector-fields-and-flows` | Tau Ceti |  |
 | `TauCeti.lieBracket_eq_zero_iff_pullback_flowOfLipschitz_eq` | Tau Ceti | theorem | `TauCeti/Dynamics/Flow/LieBracket.lean`, line 97 | `prop:fields-preserved-by-a-flow`, `thm:commuting-vector-fields-and-flows` | Tau Ceti |  |
+| `TauCeti.lieDerivEndomorphism_lieBracket` | Tau Ceti | theorem | `TauCeti/Analysis/Calculus/EndomorphismLieDeriv.lean`, line 329 | `thm:lie-derivative-is-unique` | Tau Ceti |  |
 | `TauCeti.lie_mem_strictUpperTriangular` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/GeneralLinear/Borel.lean`, line 244 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_two_one` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 332 | `ex:linear-lie-algebras` | Tau Ceti |  |
 | `TauCeti.lie_slFinTwoBasis_two_zero` | Tau Ceti | theorem | `TauCeti/Algebra/Lie/Sl2/Basic.lean`, line 326 | `ex:linear-lie-algebras` | Tau Ceti |  |

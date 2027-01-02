@@ -43862,6 +43862,94 @@
    "start": 256,
    "kind": "theorem"
   },
+  "TauCeti.LieAlgebroid.evalAlternating_lieDeriv": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 244,
+   "end": 255,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebroid.interior_lieDeriv": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 524,
+   "end": 530,
+   "start": 522,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebroid.lieDeriv": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 201,
+   "end": 220,
+   "start": 199,
+   "kind": "def"
+  },
+  "TauCeti.LieAlgebroid.lieDeriv_bracket": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 541,
+   "end": 546,
+   "start": 540,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebroid.lieDeriv_extDeriv": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 534,
+   "end": 538,
+   "start": 532,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebroid.lieDeriv_smul_left_succ": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 505,
+   "end": 509,
+   "start": 503,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebroid.lieDeriv_smul_left_zero": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 498,
+   "end": 501,
+   "start": 496,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebroid.lieDeriv_smul_right": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 514,
+   "end": 520,
+   "start": 511,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebroid.lieDeriv_wedge": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.ChevalleyEilenberg",
+   "line": 584,
+   "end": 604,
+   "start": 582,
+   "kind": "theorem"
+  },
+  "TauCeti.LieAlgebroid.tangent": {
+   "file": "TauCeti/Geometry/Manifold/LieAlgebroid/Tangent.lean",
+   "module": "TauCeti.Geometry.Manifold.LieAlgebroid.Tangent",
+   "line": 45,
+   "end": 80,
+   "start": 43,
+   "kind": "def"
+  },
+  "TauCeti.LieAlgebroid.tangent_extDeriv_toContMDiffSection": {
+   "file": "TauCeti/Geometry/Manifold/DeRham/LieAlgebroid.lean",
+   "module": "TauCeti.Geometry.Manifold.DeRham.LieAlgebroid",
+   "line": 52,
+   "end": 89,
+   "start": 49,
+   "kind": "theorem"
+  },
   "TauCeti.LieModule.bijective_of_ne_zero": {
    "file": "TauCeti/Algebra/Lie/Schur.lean",
    "module": "TauCeti.Algebra.Lie.Schur",
@@ -70649,6 +70737,14 @@
    "line": 97,
    "end": 108,
    "start": 96,
+   "kind": "theorem"
+  },
+  "TauCeti.lieDerivEndomorphism_lieBracket": {
+   "file": "TauCeti/Analysis/Calculus/EndomorphismLieDeriv.lean",
+   "module": "TauCeti.Analysis.Calculus.EndomorphismLieDeriv",
+   "line": 329,
+   "end": 369,
+   "start": 326,
    "kind": "theorem"
   },
   "TauCeti.lie_mem_strictUpperTriangular": {

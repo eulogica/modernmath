@@ -585,10 +585,11 @@ of Lee (Proposition 22.11 of {cite}`Lee2013`).
 Mathlib contains differential forms on normed spaces. For manifolds it has the smooth bundle of alternating maps, whose sections are the differential forms, in the file `ContinuousAlternatingMap.lean` of the folder `Mathlib/Geometry/Manifold/VectorBundle`, but no exterior derivative of such sections was found in it. In Tau Ceti, by the Tau Ceti contributors, forms on manifolds with boundary or corners are in the folder
 `TauCeti/Geometry/Manifold/DifferentialForm`. The exterior derivative is in `ExtDeriv.lean`. Its rules are in the files `Squared.lean`, `Naturality.lean`, and `VectorField.lean` and, for products, in `Wedge/Leibniz.lean`. Cartan's formula is in `LieDeriv.lean`. Orientations are in the folder `Orientation` of `TauCeti/Geometry/Manifold`, and the orientation of the boundary is in `Boundary/InducedOrientation.lean` there. The integral of a form and the theorem of Stokes for manifolds with boundary are in the subfolder `Integration`, in the files `TopForm.lean` and `Stokes.lean`. The symplectic form of the cotangent bundle is in the file `Liouville.lean` of the folder `TauCeti/Geometry/Symplectic/Cotangent/Bundle`.
 
-The following were not found in the two libraries: the characterisation of the exterior derivative
-by its rules, the product rule for $L_X$, items (4) and (5) of {prf:ref}`thm-cartan-formula`, and
-integrals over Borel sets as a separate notion. Item (6) of that theorem is there as a consequence
-of the homotopy invariance of de Rham cohomology. Of
+The product rule for $L_X$, item (4) of {prf:ref}`thm-cartan-formula`, and the equation $L_{fX}\omega=f\,\iota_X(d\omega)+d(f\,\iota_X\omega)$, which gives item (5), are proved there for Lie algebroids, in the file `ChevalleyEilenberg.lean` of the folder `TauCeti/Geometry/Manifold/LieAlgebroid`. The tangent bundle is an example of a Lie algebroid, and by `TauCeti/Geometry/Manifold/DeRham/LieAlgebroid.lean` its exterior derivative is the one of this page.
+
+The characterisation of the exterior derivative by its rules, and integrals over Borel sets as a
+separate notion, were not found in the two libraries. Item (6) of {prf:ref}`thm-cartan-formula` is
+there as a consequence of the homotopy invariance of de Rham cohomology. Of
 {prf:ref}`thm-no-smooth-retraction-onto-the-boundary` only the case of a ball was found, for
 continuous maps. In Tau Ceti domains appear as manifolds with boundary, and only the sets on which
 a function is at most equal to a regular value are treated as subsets of a manifold.

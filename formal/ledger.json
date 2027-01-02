@@ -362699,6 +362699,150 @@
   "review": "Tau Ceti"
  },
  {
+  "decl": "TauCeti.LieAlgebroid.evalAlternating_lieDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "theorem",
+  "line": 244,
+  "labels": [
+   "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.interior_lieDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "theorem",
+  "line": 524,
+  "labels": [
+   "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.lieDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "def",
+  "line": 201,
+  "labels": [
+   "thm:lie-derivative-is-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.lieDeriv_bracket",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "theorem",
+  "line": 541,
+  "labels": [
+   "thm:lie-derivative-is-unique"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.lieDeriv_extDeriv",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "theorem",
+  "line": 534,
+  "labels": [
+   "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.lieDeriv_smul_left_succ",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "theorem",
+  "line": 505,
+  "labels": [
+   "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.lieDeriv_smul_left_zero",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "theorem",
+  "line": 498,
+  "labels": [
+   "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.lieDeriv_smul_right",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "theorem",
+  "line": 514,
+  "labels": [
+   "thm:rules-for-lie-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.lieDeriv_wedge",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/ChevalleyEilenberg.lean",
+  "kind": "theorem",
+  "line": 584,
+  "labels": [
+   "thm:cartan-formula",
+   "thm:rules-for-lie-derivatives"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.tangent",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/LieAlgebroid/Tangent.lean",
+  "kind": "def",
+  "line": 45,
+  "labels": [
+   "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.LieAlgebroid.tangent_extDeriv_toContMDiffSection",
+  "source": "tauceti",
+  "file": "TauCeti/Geometry/Manifold/DeRham/LieAlgebroid.lean",
+  "kind": "theorem",
+  "line": 52,
+  "labels": [
+   "thm:cartan-formula"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
   "decl": "TauCeti.LieModule.bijective_of_ne_zero",
   "source": "tauceti",
   "file": "TauCeti/Algebra/Lie/Schur.lean",
@@ -406523,6 +406667,19 @@
   "labels": [
    "prop:fields-preserved-by-a-flow",
    "thm:commuting-vector-fields-and-flows"
+  ],
+  "sha256": null,
+  "group": 2,
+  "review": "Tau Ceti"
+ },
+ {
+  "decl": "TauCeti.lieDerivEndomorphism_lieBracket",
+  "source": "tauceti",
+  "file": "TauCeti/Analysis/Calculus/EndomorphismLieDeriv.lean",
+  "kind": "theorem",
+  "line": 329,
+  "labels": [
+   "thm:lie-derivative-is-unique"
   ],
   "sha256": null,
   "group": 2,

@@ -767,7 +767,7 @@ connection in this algebraic form (Sections 1.2–1.12 of {cite}`Koszul1960`), a
 rules from a connection on a principal bundle (Section 5.6 of {cite}`Koszul1960`). For principal
 bundles they also prove that a connection is flat if and only if near every point it has a section
 along which the connection form is zero, and that over a simply connected base such a section
-exists on the whole base (Section 3.6, Theorems 5 and 6, pp. 43–45 of {cite}`Koszul1960`). Lee
+exists on the whole base (Section 3.6, Theorems 5 and 6 of {cite}`Koszul1960`). Lee
 uses the same definition and mentions the name Koszul connection (p. 89 of {cite}`Lee2018`).
 Milnor and Stasheff define a connection as a map from the sections of a complex vector bundle to
 the one-forms with values in the bundle (Appendix C of {cite}`MilnorStasheff1974`), and so does

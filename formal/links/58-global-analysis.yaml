@@ -2248,8 +2248,16 @@ thm:rules-for-lie-derivatives:
       For differential forms. The first two declarations are the equation and the smoothness
       in (1). The third is L_X f = Xf. The fourth is L_X ω = d(ι_X ω) for a closed form ω, and
       for ω = df it is the last equation in (2). Then the linearity in (3) and the formula in
-      (4) follow. The product rules, contractions, and statements (5) and (6) are not
-      included.
+      (4) follow. Contractions of tensor fields and statements (5) and (6) are not included.
+    checked: 2027-01-02
+  - decl: [TauCeti.LieAlgebroid.lieDeriv_smul_right, TauCeti.LieAlgebroid.lieDeriv_wedge]
+    source: tauceti
+    match: partial
+    note: >-
+      For differential forms: the rule for the product of a function and a form in (3), and
+      the product rule for the wedge product in place of the tensor product. Both are stated
+      for every Lie algebroid over a Hausdorff manifold of finite dimension, and the tangent
+      bundle is an example by TauCeti.LieAlgebroid.tangent.
     checked: 2027-01-02
 
 thm:lie-derivative-is-unique:
@@ -2258,6 +2266,21 @@ thm:lie-derivative-is-unique:
     match: partial
     note: >-
       The first equation in (2), on the sum of two vector fields, for differential forms.
+    checked: 2027-01-02
+  - decl: [TauCeti.LieAlgebroid.lieDeriv, TauCeti.LieAlgebroid.lieDeriv_bracket]
+    source: tauceti
+    match: partial
+    note: >-
+      Statement (2) for differential forms. The first declaration is the Lie derivative as a
+      map that is linear in the vector field, and the second is the equation for the bracket.
+      Both are stated for every Lie algebroid over a Hausdorff manifold of finite dimension,
+      and the tangent bundle is an example by TauCeti.LieAlgebroid.tangent.
+    checked: 2027-01-02
+  - decl: TauCeti.lieDerivEndomorphism_lieBracket
+    source: tauceti
+    match: partial
+    note: >-
+      The equation for the bracket in (2), for fields of endomorphisms of a normed space.
     checked: 2027-01-02
 
 cor:tensor-fields-invariant-under-a-flow:
@@ -2459,7 +2482,18 @@ thm:cartan-formula:
       it is the derivative of the pullbacks along the flow. The third is the first assertion
       of (1). The next two are (2) for degree at least 1 and for functions, and then (3) for
       degree at least 1. The last is the formula with vector fields that is used for (4). The
-      product rule, (4), and (5) are not included.
+      product rule, (4), and (5) are in the next item.
+    checked: 2027-01-02
+  - decl: [TauCeti.LieAlgebroid.tangent, TauCeti.LieAlgebroid.tangent_extDeriv_toContMDiffSection, TauCeti.LieAlgebroid.evalAlternating_lieDeriv, TauCeti.LieAlgebroid.lieDeriv_wedge, TauCeti.LieAlgebroid.interior_lieDeriv, TauCeti.LieAlgebroid.lieDeriv_smul_left_zero, TauCeti.LieAlgebroid.lieDeriv_smul_left_succ, TauCeti.LieAlgebroid.lieDeriv_extDeriv]
+    source: tauceti
+    match: partial
+    note: >-
+      For the forms on a Lie algebroid over a Hausdorff manifold of finite dimension. The
+      first two declarations say that the tangent bundle is a Lie algebroid and that its
+      exterior derivative is the usual one. The third is the formula with vector fields for
+      the Lie derivative. Then the product rule in (1) and statement (4) follow. The next two
+      express the Lie derivative of ω along fX as f ι_X dω + d(f ι_X ω), and as f L_X ω for
+      functions. This gives (5). The last is (3) in every degree.
     checked: 2027-01-02
   - decl: [TauCeti.deRhamCohomology.map_eq_of_homotopy, TauCeti.Diffeotopy.mpullback_final_sub_mem_exactForms]
     source: tauceti
