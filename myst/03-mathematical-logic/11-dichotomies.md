@@ -154,9 +154,13 @@ Miller described in 2012 another approach to such dichotomies, through chromatic
 {cite:p}`MillerBD2012`.
 
 Hypersmooth relations had been studied in a measure theoretic context in the Russian literature,
-under the name tame equivalence relations. Dougherty, Jackson, and Kechris used the word
-hypersmooth in 1994, and announced the dichotomy for these relations as a recent result of Kechris
-and Louveau (p. 213 of {cite}`DJK1994`). Kechris and Louveau proved {prf:ref}`thm-kechris-louveau`
+under the name tame equivalence relations, as Kechris and Louveau say (pp. 215 and 219 of
+{cite}`KechrisLouveau1997`). The survey of Vershik and Fedorov on trajectory theory, in Russian from
+1985 and in English from 1987, calls a partition of a compact space tame if it is the intersection
+of a decreasing sequence of Borel partitions (p. 1804 of {cite}`VershikFedorov1987`). The relation
+with these classes is then the union of an increasing sequence of smooth relations. Dougherty,
+Jackson, and Kechris used the word hypersmooth in 1994, and announced the dichotomy for these
+relations as a recent result of Kechris and Louveau (p. 213 of {cite}`DJK1994`). Kechris and Louveau proved {prf:ref}`thm-kechris-louveau`
 and {prf:ref}`thm-nodes` in 1997, and observed the consequence in
 {prf:ref}`rem-no-more-dichotomies` {cite:p}`KechrisLouveau1997`. The proof of {prf:ref}`thm-nodes`
 uses an unpublished theorem of Harrington: no Borel equivalence relation is an upper bound for all
