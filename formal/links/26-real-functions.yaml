@@ -2046,3 +2046,113 @@ thm:stokes-theorem-for-surfaces:
       manifold with boundary. The formulation with the curl of a vector field and
       with the surface measure was not found in Tau Ceti at this commit.
     checked: 2026-12-29
+
+# 24-extrema-of-functions-of-several-variables
+
+prop:gradient-at-a-local-extremum:
+  - decl: [IsLocalExtr.fderiv_eq_zero, IsLocalExtr.hasFDerivAt_eq_zero]
+    match: partial
+    note: >-
+      The derivative vanishes at a local extremum, for functions on a real normed space. For a single
+      partial derivative one applies IsLocalExtr.deriv_eq_zero to a function of one variable.
+    checked: 2027-01-02
+  - decl: [IsLocalMin.hasGradientAt_eq_zero, IsLocalMax.hasGradientAt_eq_zero]
+    source: tauceti
+    match: partial
+    note: >-
+      The same with the gradient, on a real Hilbert space.
+    checked: 2027-01-02
+
+thm:taylor-formula-of-order-two:
+  - decl: [map_add_eq_sum_add_integral_iteratedFDeriv]
+    match: partial
+    note: >-
+      Item (3), for all orders and for maps between normed spaces. The derivatives are iterated Fréchet
+      derivatives.
+    checked: 2027-01-02
+  - decl: [TauCeti.isLittleO_sub_taylor_two_of_hasFDerivAt, ContDiffAt.isLittleO_sub_taylor_two]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), for maps between normed spaces; the first declaration has the hypotheses of this page.
+      Item (2) was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+lem:quadratic-form-and-eigenvalues:
+  - decl: [Matrix.IsHermitian.posDef_iff_eigenvalues_pos, Matrix.IsHermitian.posSemidef_iff_eigenvalues_nonneg]
+    match: partial
+    note: >-
+      The criteria for positive definite and for positive semidefinite matrices, real or complex.
+    checked: 2027-01-02
+
+thm:second-order-necessary-condition:
+  - decl: [TauCeti.fderiv_fderiv_self_nonneg_of_isLocalMin, TauCeti.fderiv_fderiv_self_nonpos_of_isLocalMax]
+    source: tauceti
+    match: general
+    note: >-
+      For functions on a real normed space that are differentiable near the point. The vanishing of the
+      first derivative is IsLocalExtr.fderiv_eq_zero in Mathlib.
+    checked: 2027-01-02
+
+thm:second-derivative-test-several-variables:
+  - decl: [ContDiffAt.eventually_lt_of_fderiv_eq_zero_of_fderiv_fderiv_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The strict local minimum in item (1), for functions of class C² on a real normed space of finite
+      dimension.
+    checked: 2027-01-02
+  - decl: [TauCeti.exists_quadratic_growth_of_fderiv_fderiv_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The quadratic lower bound in item (1) with some positive constant, for functions of class C², when
+      the set s is the whole space and L = f.
+    checked: 2027-01-02
+
+thm:global-extrema-several-variables:
+  - decl: [IsCompact.exists_isMinOn, Continuous.exists_forall_le, Continuous.exists_forall_le']
+    match: partial
+    note: >-
+      Item (1) for compact sets, and for continuous functions on the whole space that tend to infinity.
+      The last declaration asks only that f(x) ≥ f(x₀) outside some compact set.
+    checked: 2027-01-02
+  - decl: [IsMinOn.of_isLocalMin_of_convex_univ, IsMinOn.of_isLocalMinOn_of_convexOn]
+    match: related
+    note: >-
+      A local minimum of a convex function is a global one. Item (3) assumes only that the derivative
+      vanishes.
+    checked: 2027-01-02
+
+thm:second-order-conditions-on-a-level-set:
+  - decl: [TauCeti.exists_quadratic_growth_of_fderiv_fderiv_pos]
+    source: tauceti
+    match: partial
+    note: >-
+      The minimum in item (2), for any set s with the positivity on its tangent cone, and with a
+      quadratic lower bound. One takes for L the function f - ∑ λⱼ gⱼ. Items (1) and (3) were not found
+      in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+ex:extrema-with-constraints-computed:
+  - decl: [Real.geom_mean_le_arith_mean_weighted]
+    match: related
+    note: >-
+      The inequality of item (3), with weights. The proof there uses the convexity of the exponential
+      function.
+    checked: 2027-01-02
+  - decl: [IsSelfAdjoint.hasEigenvector_of_isLocalExtrOn]
+    match: related
+    note: >-
+      Item (2): a local extremum of the quadratic form of a self-adjoint operator on a sphere is an
+      eigenvector.
+    checked: 2027-01-02
+
+ex:regression-line:
+  - decl: [LinearMap.isLeastSquares_iff_adjoint_apply, LinearMap.existsUnique_isLeastSquares_iff_injective]
+    source: tauceti
+    match: related
+    note: >-
+      The normal equations and the uniqueness in the general problem of least squares for a linear map. The
+      case of a line was not found there.
+    checked: 2027-01-02

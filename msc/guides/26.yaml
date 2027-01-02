@@ -75,10 +75,10 @@
           about: Where monotone functions are differentiable.
 26Bxx:
   title: Functions of several variables
-  topics: the derivative, inverse functions, and Lipschitz functions
+  topics: the derivative, inverse functions, extrema, and Lipschitz functions
   description: >-
     Functions of several variables: the derivative as a linear map, the inverse function
-    theorem, change of variables, curve integrals, and Rademacher's theorem.
+    theorem, extrema, change of variables, and curve integrals.
   about:
     - >-
       The [derivative](26-real-functions/06-frechet-derivative) of a map between normed spaces
@@ -90,6 +90,11 @@
       a derivative at almost every point, and
       [Stepanov's theorem](26-real-functions/18-gradients-of-lipschitz-functions) needs only
       that the difference quotients are bounded near the point.
+    - >-
+      At a [local extremum](26-real-functions/24-extrema-of-functions-of-several-variables) the
+      gradient of a function is zero, and the eigenvalues of the matrix of the second
+      derivatives often decide whether a point with this property is a minimum, a maximum, or
+      a saddle point. Extrema under constraints are found with multipliers.
     - >-
       Near a point a differentiable map changes volumes by the absolute value of the
       determinant of its derivative, which gives the formula for the

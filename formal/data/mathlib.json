@@ -40916,6 +40916,14 @@
    "start": 78,
    "kind": "theorem"
   },
+  "Continuous.exists_forall_le": {
+   "file": "Mathlib/Topology/Order/Compact.lean",
+   "module": "Mathlib.Topology.Order.Compact",
+   "line": 313,
+   "end": 316,
+   "start": 311,
+   "kind": "theorem"
+  },
   "Continuous.exists_forall_le'": {
    "file": "Mathlib/Topology/Order/Compact.lean",
    "module": "Mathlib.Topology.Order.Compact",
@@ -59100,6 +59108,14 @@
    "start": 112,
    "kind": "theorem"
   },
+  "FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto": {
+   "file": "Mathlib/Analysis/Analytic/OfScalars.lean",
+   "module": "Mathlib.Analysis.Analytic.OfScalars",
+   "line": 225,
+   "end": 235,
+   "start": 223,
+   "kind": "theorem"
+  },
   "FormalMultilinearSeries.radius": {
    "file": "Mathlib/Analysis/Analytic/ConvergenceRadius.lean",
    "module": "Mathlib.Analysis.Analytic.ConvergenceRadius",
@@ -74440,6 +74456,21 @@
     ]
    ]
   },
+  "IsLocalExtr.fderiv_eq_zero": {
+   "file": "Mathlib/Analysis/Calculus/LocalExtr/Basic.lean",
+   "module": "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+   "line": 201,
+   "end": 202,
+   "start": 200,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q727102",
+     "Fermat's theorem (stationary points)"
+    ]
+   ]
+  },
   "IsLocalExtr.hasDerivAt_eq_zero": {
    "file": "Mathlib/Analysis/Calculus/LocalExtr/Basic.lean",
    "module": "Mathlib.Analysis.Calculus.LocalExtr.Basic",
@@ -75546,6 +75577,14 @@
    "line": 58,
    "end": 74,
    "start": 56,
+   "kind": "theorem"
+  },
+  "IsMinOn.of_isLocalMin_of_convex_univ": {
+   "file": "Mathlib/Analysis/Convex/Extrema.lean",
+   "module": "Mathlib.Analysis.Convex.Extrema",
+   "line": 82,
+   "end": 85,
+   "start": 81,
    "kind": "theorem"
   },
   "IsModularLattice": {
@@ -77545,6 +77584,14 @@
    "end": 95,
    "start": 90,
    "kind": "lemma"
+  },
+  "IsSelfAdjoint.hasEigenvector_of_isLocalExtrOn": {
+   "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
+   "module": "Mathlib.Analysis.InnerProductSpace.Rayleigh",
+   "line": 268,
+   "end": 273,
+   "start": 266,
+   "kind": "theorem"
   },
   "IsSelfAdjoint.hasEigenvector_of_isMaxOn": {
    "file": "Mathlib/Analysis/InnerProductSpace/Rayleigh.lean",
@@ -104275,6 +104322,14 @@
    "start": 167,
    "kind": "theorem"
   },
+  "Metric.tendstoUniformlyOn_iff": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
+   "line": 138,
+   "end": 142,
+   "start": 137,
+   "kind": "theorem"
+  },
   "Metric.tendsto_nhds": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -111012,6 +111067,14 @@
    "end": 133,
    "start": 118,
    "kind": "def"
+  },
+  "NormedSpace.expSeries_div_hasSum_exp": {
+   "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
+   "module": "Mathlib.Analysis.Normed.Algebra.Exponential",
+   "line": 639,
+   "end": 640,
+   "start": 639,
+   "kind": "theorem"
   },
   "NormedSpace.exp_add": {
    "file": "Mathlib/Analysis/Normed/Algebra/Exponential.lean",
@@ -129380,6 +129443,22 @@
    "start": 331,
    "kind": "theorem"
   },
+  "Real.hasSum_arctan": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.Arctan",
+   "line": 144,
+   "end": 146,
+   "start": 143,
+   "kind": "theorem"
+  },
+  "Real.hasSum_cos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+   "line": 100,
+   "end": 102,
+   "start": 99,
+   "kind": "theorem"
+  },
   "Real.hasSum_pow_div_log_of_abs_lt_one": {
    "file": "Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
@@ -129634,6 +129713,14 @@
    "line": 87,
    "end": 96,
    "start": 87,
+   "kind": "theorem"
+  },
+  "Real.one_add_rpow_hasFPowerSeriesOnBall_zero": {
+   "file": "Mathlib/Analysis/Analytic/Binomial.lean",
+   "module": "Mathlib.Analysis.Analytic.Binomial",
+   "line": 235,
+   "end": 243,
+   "start": 235,
    "kind": "theorem"
   },
   "Real.pi_pos": {
@@ -129935,6 +130022,21 @@
      "100",
      "34",
      "Divergence of the Harmonic Series"
+    ]
+   ]
+  },
+  "Real.tendsto_tsum_powerSeries_nhdsWithin_lt": {
+   "file": "Mathlib/Analysis/Complex/AbelLimit.lean",
+   "module": "Mathlib.Analysis.Complex.AbelLimit",
+   "line": 264,
+   "end": 276,
+   "start": 262,
+   "kind": "theorem",
+   "lists": [
+    [
+     "1000",
+     "Q318767",
+     "Abel's theorem"
     ]
    ]
   },
@@ -145064,6 +145166,14 @@
    "start": 232,
    "kind": "theorem"
   },
+  "TendstoUniformlyOn.continuousOn": {
+   "file": "Mathlib/Topology/UniformSpace/UniformApproximation.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformApproximation",
+   "line": 114,
+   "end": 116,
+   "start": 112,
+   "kind": "theorem"
+  },
   "TendstoUniformlyOn.mono": {
    "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
    "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
@@ -145096,6 +145206,14 @@
    "start": 447,
    "kind": "theorem"
   },
+  "TendstoUniformlyOn.tendsto_intervalIntegral_of_continuousOn": {
+   "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+   "line": 183,
+   "end": 201,
+   "start": 183,
+   "kind": "theorem"
+  },
   "TendstoUniformlyOn.uniformCauchySeqOn": {
    "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
    "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
@@ -145118,6 +145236,14 @@
    "line": 164,
    "end": 166,
    "start": 164,
+   "kind": "theorem"
+  },
+  "TendstoUniformlyOnFilter.tendsto_of_eventually_tendsto": {
+   "file": "Mathlib/Topology/UniformSpace/UniformConvergence.lean",
+   "module": "Mathlib.Topology.UniformSpace.UniformConvergence",
+   "line": 612,
+   "end": 624,
+   "start": 612,
    "kind": "theorem"
   },
   "TensorAlgebra": {
@@ -162328,6 +162454,14 @@
    "start": 155,
    "kind": "theorem"
   },
+  "continuousOn_tsum": {
+   "file": "Mathlib/Analysis/Normed/Group/FunctionSeries.lean",
+   "module": "Mathlib.Analysis.Normed.Group.FunctionSeries",
+   "line": 117,
+   "end": 122,
+   "start": 115,
+   "kind": "theorem"
+  },
   "continuousOn_union_iff_of_isClosed": {
    "file": "Mathlib/Topology/ContinuousOn.lean",
    "module": "Mathlib.Topology.ContinuousOn",
@@ -166911,6 +167045,22 @@
    "start": 567,
    "kind": "theorem"
   },
+  "hasDerivAt_of_tendstoLocallyUniformlyOn": {
+   "file": "Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.UniformLimitsDeriv",
+   "line": 488,
+   "end": 496,
+   "start": 488,
+   "kind": "theorem"
+  },
+  "hasDerivAt_of_tendstoUniformlyOn": {
+   "file": "Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.UniformLimitsDeriv",
+   "line": 508,
+   "end": 513,
+   "start": 508,
+   "kind": "theorem"
+  },
   "hasDerivAt_pow": {
    "file": "Mathlib/Analysis/Calculus/Deriv/Pow.lean",
    "module": "Mathlib.Analysis.Calculus.Deriv.Pow",
@@ -166925,6 +167075,14 @@
    "line": 226,
    "end": 240,
    "start": 225,
+   "kind": "theorem"
+  },
+  "hasDerivAt_tsum_of_isPreconnected": {
+   "file": "Mathlib/Analysis/Calculus/SmoothSeries.lean",
+   "module": "Mathlib.Analysis.Calculus.SmoothSeries",
+   "line": 89,
+   "end": 97,
+   "start": 85,
    "kind": "theorem"
   },
   "hasDerivWithinAt_Ici_of_tendsto_deriv": {
@@ -168120,6 +168278,14 @@
    "line": 478,
    "end": 482,
    "start": 477,
+   "kind": "theorem"
+  },
+  "intervalIntegral.hasSum_intervalIntegral_of_summable_norm": {
+   "file": "Mathlib/MeasureTheory/Integral/DominatedConvergence.lean",
+   "module": "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+   "line": 235,
+   "end": 252,
+   "start": 233,
    "kind": "theorem"
   },
   "intervalIntegral.integrableOn_deriv_right_of_nonneg": {
@@ -172573,6 +172739,21 @@
    "end": 37,
    "start": 34,
    "kind": "theorem"
+  },
+  "map_add_eq_sum_add_integral_iteratedFDeriv": {
+   "file": "Mathlib/Analysis/Calculus/TaylorIntegral.lean",
+   "module": "Mathlib.Analysis.Calculus.TaylorIntegral",
+   "line": 68,
+   "end": 138,
+   "start": 61,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "35",
+     "Taylor’s Theorem"
+    ]
+   ]
   },
   "map_comp_birkhoffAverage": {
    "file": "Mathlib/Dynamics/BirkhoffSum/Average.lean",
@@ -177961,6 +178142,22 @@
    "start": 250,
    "kind": "theorem"
   },
+  "tendstoUniformly_tsum": {
+   "file": "Mathlib/Analysis/Normed/Group/FunctionSeries.lean",
+   "module": "Mathlib.Analysis.Normed.Group.FunctionSeries",
+   "line": 93,
+   "end": 96,
+   "start": 91,
+   "kind": "theorem"
+  },
+  "tendstoUniformly_tsum_nat": {
+   "file": "Mathlib/Analysis/Normed/Group/FunctionSeries.lean",
+   "module": "Mathlib.Analysis.Normed.Group.FunctionSeries",
+   "line": 100,
+   "end": 104,
+   "start": 98,
+   "kind": "theorem"
+  },
   "tendsto_add_const_cobounded": {
    "file": "Mathlib/Topology/Bornology/BoundedOperation.lean",
    "module": "Mathlib.Topology.Bornology.BoundedOperation",
@@ -178933,6 +179130,14 @@
    "line": 71,
    "end": 72,
    "start": 70,
+   "kind": "theorem"
+  },
+  "uniformCauchySeqOn_ball_of_deriv": {
+   "file": "Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean",
+   "module": "Mathlib.Analysis.Calculus.UniformLimitsDeriv",
+   "line": 465,
+   "end": 473,
+   "start": 465,
    "kind": "theorem"
   },
   "uniformContinuous_comap'": {

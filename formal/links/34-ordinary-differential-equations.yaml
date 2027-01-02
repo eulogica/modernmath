@@ -757,3 +757,38 @@ thm:stability-by-linearisation:
       no eigenvalue is on the imaginary axis. The converse in (1), and (2) with
       eigenvalues on the imaginary axis, were not found.
     checked: 2026-12-29
+
+# 11-differential-equations-solved-by-integration
+
+thm:linear-equation-of-first-order:
+  - decl: [TauCeti.eq_exp_integral_smul_of_hasDerivWithinAt_smul, TauCeti.hasDerivAt_mul_exp_add_integral_exp_mul]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the solution for b = 0, with a real continuous coefficient and values in a real
+      normed space. The second says that the formula gives a solution when the coefficient a is a
+      constant.
+    checked: 2027-01-02
+  - decl: [TauCeti.propagator_apply_add_integral_eq, TauCeti.eq_propagator_apply_add_integral]
+    source: tauceti
+    match: partial
+    note: >-
+      The formula with the propagator, for the integral equation in a Banach space and integrable
+      coefficients. That the propagator of a scalar equation is exp(∫ a) is not part of these statements.
+    checked: 2027-01-02
+
+ex:model-equations-of-first-order:
+  - decl: [TauCeti.eq_exp_smul_of_hasDerivWithinAt_smul]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1): the solutions of v' = c v on a compact interval.
+    checked: 2027-01-02
+
+thm:exact-differential-equations:
+  - decl: [Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric]
+    match: related
+    note: >-
+      A closed one-form on an open convex set of a normed space is the derivative of a function. This is the
+      converse in item (2), for convex sets and without the formula for F.
+    checked: 2027-01-02

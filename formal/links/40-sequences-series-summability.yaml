@@ -191,3 +191,121 @@ thm:harmonic-series:
       The partial sums tend to infinity, and the family is not summable. The
       lower bound for the partial sums is not a part of the declarations.
     checked: 2026-12-25
+
+# 05-sequences-and-series-of-functions
+
+def:convergence-of-sequences-and-series-of-functions:
+  - decl: [TendstoUniformlyOn, TendstoUniformly, Metric.tendstoUniformlyOn_iff]
+    match: general
+    note: >-
+      Uniform convergence of maps into a uniform space, along any filter. The last declaration is the
+      form with ε for maps into a metric space. For a series one takes the partial sums, and pointwise
+      convergence is convergence at every point. Normal convergence has no name in Mathlib; it is the
+      hypothesis Summable of a family of bounds in the Weierstrass test.
+    checked: 2027-01-02
+
+prop:cauchy-criterion-for-functions:
+  - decl: [UniformCauchySeqOn, TendstoUniformlyOn.uniformCauchySeqOn, UniformCauchySeqOn.tendstoUniformlyOn_of_tendsto]
+    match: partial
+    note: >-
+      A uniformly convergent sequence is a uniform Cauchy sequence, and a uniform Cauchy sequence that
+      converges pointwise converges uniformly. The pointwise limit, which exists because 𝕂 is complete,
+      is a hypothesis there. Item (2) was not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+thm:weierstrass-test:
+  - decl: [tendstoUniformly_tsum_nat, tendstoUniformly_tsum]
+    match: partial
+    note: >-
+      The uniform convergence, for functions with values in a Banach space. The bound for the remainder
+      is not part of the statement.
+    checked: 2027-01-02
+
+thm:exchange-of-limits-of-functions:
+  - decl: [TendstoUniformlyOnFilter.tendsto_of_eventually_tendsto, TendstoUniformly.tendsto_of_eventually_tendsto]
+    match: partial
+    note: >-
+      Item (1), for maps into a uniform space and arbitrary filters. The convergence of the sequence of
+      the limits ℓₙ is a hypothesis there, and a conclusion here.
+    checked: 2027-01-02
+  - decl: [TendstoUniformlyOn.continuousOn, TendstoUniformly.continuous]
+    match: partial
+    note: >-
+      Item (2), for functions that are continuous on the whole set, on any topological space and with
+      values in any uniform space.
+    checked: 2027-01-02
+
+thm:integral-of-a-uniform-limit:
+  - decl: [TendstoUniformlyOn.tendsto_intervalIntegral_of_continuousOn]
+    match: partial
+    note: >-
+      The limit of the integrals, for continuous functions with values in a Banach space. The integrable
+      case and the uniform convergence of the primitives were not found in this form.
+    checked: 2027-01-02
+
+thm:derivative-of-a-limit:
+  - decl: [hasDerivAt_of_tendstoUniformlyOn, hasDerivAt_of_tendstoLocallyUniformlyOn, uniformCauchySeqOn_ball_of_deriv]
+    match: partial
+    note: >-
+      For functions on an open set of ℝ or ℂ. The pointwise convergence of the functions is a hypothesis of
+      the first two. The third deduces from the convergence at one point that the functions form a uniform
+      Cauchy sequence on a ball. End points of the interval are not covered.
+    checked: 2027-01-02
+
+cor:calculus-with-series-of-functions:
+  - decl: [continuousOn_tsum, intervalIntegral.hasSum_intervalIntegral_of_summable_norm, hasDerivAt_tsum_of_isPreconnected, contDiff_tsum]
+    match: partial
+    note: >-
+      In order, the continuity and the integral in (1), item (2), and item (3) for functions on the whole
+      space. In all of them the hypothesis is normal convergence instead of uniform convergence.
+    checked: 2027-01-02
+
+thm:interval-of-convergence:
+  - decl: [FormalMultilinearSeries.radius, FormalMultilinearSeries.summable_norm_mul_pow, FormalMultilinearSeries.radius_inv_eq_limsup, HasFPowerSeriesOnBall.tendstoUniformlyOn]
+    match: partial
+    note: >-
+      For power series in a normed space. In order, the radius, the absolute convergence inside it, the
+      formula with the limit superior, and the uniform convergence on smaller balls.
+    checked: 2027-01-02
+  - decl: [FormalMultilinearSeries.ofScalars_radius_eq_inv_of_tendsto]
+    match: partial
+    note: >-
+      The radius from the limit of the quotients |aₙ₊₁|/|aₙ|, when this limit is a positive number.
+    checked: 2027-01-02
+
+thm:calculus-with-power-series:
+  - decl: [HasFPowerSeriesOnBall.fderiv, HasFPowerSeriesOnBall.factorial_smul, FormalMultilinearSeries.hasDerivAt_sum, HasFPowerSeriesAt.eq_formalMultilinearSeries]
+    match: partial
+    note: >-
+      For power series in a normed space. In order, the series of the derivative, the coefficients as
+      derivatives, the derivative of the sum of a series in one variable, and the uniqueness of the
+      coefficients. The integral of the sum was not found in this form.
+    checked: 2027-01-02
+
+thm:abel-theorem-power-series:
+  - decl: [Real.tendsto_tsum_powerSeries_nhdsWithin_lt, Complex.tendsto_tsum_powerSeries_nhdsWithin_lt]
+    match: partial
+    note: >-
+      The limit at the end point, for the centre 0 and R = 1. The uniform convergence on [x₀, x₀ + R] was
+      not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:taylor-series-of-elementary-functions:
+  - decl: [NormedSpace.expSeries_div_hasSum_exp, Real.hasSum_sin, Real.hasSum_cos]
+    match: general
+    note: >-
+      Item (1). The exponential series is stated for Banach algebras.
+    checked: 2027-01-02
+  - decl: [Real.hasSum_pow_div_log_of_abs_lt_one, Real.hasSum_arctan, Real.tendsto_sum_pi_div_four, Real.one_add_rpow_hasFPowerSeriesOnBall_zero]
+    match: partial
+    note: >-
+      The series of log(1 - x) and arctan x for |x| < 1, the sum π/4, and the binomial series for |x| < 1.
+    checked: 2027-01-02
+
+ex:smooth-functions-that-are-not-analytic:
+  - decl: [expNegInvGlue, expNegInvGlue.contDiff, expNegInvGlue.not_analyticAt_zero]
+    match: related
+    note: >-
+      The function that is exp(-1/x) for x > 0 and 0 for x ≤ 0. It is smooth and not analytic at 0. The
+      function in item (1) is its composition with x². Item (2) was not found in Mathlib at this commit.
+    checked: 2027-01-02

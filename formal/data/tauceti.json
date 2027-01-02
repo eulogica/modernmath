@@ -3982,6 +3982,22 @@
    "start": 85,
    "kind": "theorem"
   },
+  "ContDiffAt.eventually_lt_of_fderiv_eq_zero_of_fderiv_fderiv_pos": {
+   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+   "module": "TauCeti.Analysis.Calculus.DerivativeTest",
+   "line": 433,
+   "end": 478,
+   "start": 431,
+   "kind": "theorem"
+  },
+  "ContDiffAt.isLittleO_sub_taylor_two": {
+   "file": "TauCeti/Analysis/Calculus/SecondOrderExpansion.lean",
+   "module": "TauCeti.Analysis.Calculus.SecondOrderExpansion",
+   "line": 184,
+   "end": 191,
+   "start": 182,
+   "kind": "theorem"
+  },
   "ContDiffMapSupportedIn.instCompleteSpace": {
    "file": "TauCeti/Analysis/Distribution/TestFunction/Frechet.lean",
    "module": "TauCeti.Analysis.Distribution.TestFunction.Frechet",
@@ -13769,6 +13785,22 @@
    "start": 338,
    "kind": "theorem"
   },
+  "IsLocalMax.hasGradientAt_eq_zero": {
+   "file": "TauCeti/Analysis/Calculus/Gradient/LocalExtr.lean",
+   "module": "TauCeti.Analysis.Calculus.Gradient.LocalExtr",
+   "line": 36,
+   "end": 38,
+   "start": 34,
+   "kind": "theorem"
+  },
+  "IsLocalMin.hasGradientAt_eq_zero": {
+   "file": "TauCeti/Analysis/Calculus/Gradient/LocalExtr.lean",
+   "module": "TauCeti.Analysis.Calculus.Gradient.LocalExtr",
+   "line": 30,
+   "end": 32,
+   "start": 28,
+   "kind": "theorem"
+  },
   "IsLocalMinOn.exists_fritzJohn": {
    "file": "TauCeti/Analysis/Optimization/NonlinearProgramming/FritzJohn.lean",
    "module": "TauCeti.Analysis.Optimization.NonlinearProgramming.FritzJohn",
@@ -15724,6 +15756,14 @@
    "start": 67,
    "kind": "theorem"
   },
+  "LinearMap.existsUnique_isLeastSquares_iff_injective": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic",
+   "line": 165,
+   "end": 172,
+   "start": 163,
+   "kind": "theorem"
+  },
   "LinearMap.existsUnique_isLeastSquares_mem_orthogonal_ker": {
    "file": "TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean",
    "module": "TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic",
@@ -15914,6 +15954,14 @@
    "line": 137,
    "end": 143,
    "start": 135,
+   "kind": "theorem"
+  },
+  "LinearMap.isLeastSquares_iff_adjoint_apply": {
+   "file": "TauCeti/Analysis/InnerProductSpace/LeastSquares/Basic.lean",
+   "module": "TauCeti.Analysis.InnerProductSpace.LeastSquares.Basic",
+   "line": 252,
+   "end": 255,
+   "start": 250,
    "kind": "theorem"
   },
   "LinearMap.isLeastSquares_iff_apply_eq_starProjection": {
@@ -61340,6 +61388,22 @@
    "start": 69,
    "kind": "theorem"
   },
+  "TauCeti.eq_exp_integral_smul_of_hasDerivWithinAt_smul": {
+   "file": "TauCeti/Analysis/ODE/ScalarLinear.lean",
+   "module": "TauCeti.Analysis.ODE.ScalarLinear",
+   "line": 131,
+   "end": 160,
+   "start": 128,
+   "kind": "theorem"
+  },
+  "TauCeti.eq_exp_smul_of_hasDerivWithinAt_smul": {
+   "file": "TauCeti/Analysis/ODE/ScalarLinear.lean",
+   "module": "TauCeti.Analysis.ODE.ScalarLinear",
+   "line": 165,
+   "end": 170,
+   "start": 162,
+   "kind": "theorem"
+  },
   "TauCeti.eq_flowOfLipschitz": {
    "file": "TauCeti/Dynamics/Flow/OfLipschitz.lean",
    "module": "TauCeti.Dynamics.Flow.OfLipschitz",
@@ -63135,6 +63199,14 @@
    "start": 89,
    "kind": "theorem"
   },
+  "TauCeti.exists_quadratic_growth_of_fderiv_fderiv_pos": {
+   "file": "TauCeti/Analysis/Calculus/LocalExtr/QuadraticGrowth.lean",
+   "module": "TauCeti.Analysis.Calculus.LocalExtr.QuadraticGrowth",
+   "line": 99,
+   "end": 142,
+   "start": 93,
+   "kind": "theorem"
+  },
   "TauCeti.exists_regularFiber_smoothEmbedding": {
    "file": "TauCeti/Geometry/Manifold/RegularValue/ManifoldLevel.lean",
    "module": "TauCeti.Geometry.Manifold.RegularValue.ManifoldLevel",
@@ -63469,6 +63541,22 @@
    "line": 95,
    "end": 103,
    "start": 91,
+   "kind": "theorem"
+  },
+  "TauCeti.fderiv_fderiv_self_nonneg_of_isLocalMin": {
+   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+   "module": "TauCeti.Analysis.Calculus.DerivativeTest",
+   "line": 267,
+   "end": 285,
+   "start": 264,
+   "kind": "theorem"
+  },
+  "TauCeti.fderiv_fderiv_self_nonpos_of_isLocalMax": {
+   "file": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+   "module": "TauCeti.Analysis.Calculus.DerivativeTest",
+   "line": 289,
+   "end": 294,
+   "start": 287,
    "kind": "theorem"
   },
   "TauCeti.fderiv_flowOfLipschitz_apply_of_forall_lieBracket_eq_zero": {
@@ -64899,6 +64987,14 @@
    "line": 152,
    "end": 166,
    "start": 149,
+   "kind": "theorem"
+  },
+  "TauCeti.hasDerivAt_mul_exp_add_integral_exp_mul": {
+   "file": "TauCeti/Analysis/ODE/ScalarLinear.lean",
+   "module": "TauCeti.Analysis.ODE.ScalarLinear",
+   "line": 185,
+   "end": 205,
+   "start": 182,
    "kind": "theorem"
   },
   "TauCeti.hasDerivAt_normalModeMotion_of_apply_eq": {

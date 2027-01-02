@@ -23,10 +23,10 @@
       [stay near it](34-ordinary-differential-equations/07-lyapunov-stability).
 34Axx:
   title: General theory for ordinary differential equations
-  topics: existence, uniqueness, linear systems, and dependence on initial values
+  topics: existence, uniqueness, linear systems, and equations solved by integration
   description: >-
-    The general theory of ordinary differential equations: the Picard–Lindelöf theorem,
-    linear systems, maximal solutions, and initial values.
+    The general theory of ordinary differential equations: existence and uniqueness, linear
+    systems, maximal solutions, equations solved by integration, and where to start.
   about:
     - >-
       An [integral curve](34-ordinary-differential-equations/01-picard-lindelof) of a
@@ -42,9 +42,37 @@
       [linear system](34-ordinary-differential-equations/03-linear-differential-systems) form
       a vector space, and variation of constants solves the equation with a forcing term.
     - >-
-      This sub-area is also for explicit solutions, nonlinear systems, generalized,
-      fractional, implicit, discontinuous, and impulsive equations, hybrid systems, inverse
-      problems, and differential inclusions.
+      Some equations can be
+      [solved by computing integrals](34-ordinary-differential-equations/11-differential-equations-solved-by-integration):
+      equations with separated variables, linear equations of the first order, exact
+      equations, and linear equations with constant coefficients.
+    - >-
+      This sub-area is also for nonlinear systems, generalized, fractional, implicit,
+      discontinuous, and impulsive equations, hybrid systems, inverse problems, and
+      differential inclusions.
+  start:
+    - heading: First equations and existence
+      entries:
+        - entry: 34-ordinary-differential-equations/11-differential-equations-solved-by-integration
+          text: Differential equations solved by integration
+          about: Separable, linear, and exact equations, with examples.
+        - entry: 34-ordinary-differential-equations/01-picard-lindelof
+          text: The Picard–Lindelöf theorem
+          about: Existence and uniqueness of solutions.
+        - entry: 34-ordinary-differential-equations/04-maximal-solutions
+          text: Maximal solutions
+          about: How long a solution exists.
+    - heading: Linear systems and estimates
+      entries:
+        - entry: 34-ordinary-differential-equations/03-linear-differential-systems
+          text: Linear differential systems
+          about: The space of the solutions, and variation of constants.
+        - entry: 34-ordinary-differential-equations/02-gronwall
+          text: Grönwall's inequality
+          about: A bound for curves that satisfy an integral inequality.
+        - entry: 34-ordinary-differential-equations/05-dependence-on-initial-values
+          text: Dependence on initial values
+          about: Continuity and derivatives in the initial values.
 34Bxx:
   title: Boundary value problems for ordinary differential equations
   topics: MSC2020 subjects
