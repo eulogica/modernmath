@@ -75,7 +75,7 @@ For $n\in\mathbb{N}$ let $U_n$ be the basic neighbourhood $(a-\frac1{n+1},a+\fra
 
 \begin{proposition}[Rules for limits of functions]\label{prop:rules-for-function-limits}
 \uses{def:limit-of-function}
-\origin{\cite[Theorem~4.4]{Rudin1976} for the second sentence of item (1); \cite[Theorem~4.13]{Apostol1974} for the second sentence of item (1)}
+\origin{\cite[Theorem~4.4]{Rudin1976} for the second sentence of item (1); \cite[Theorem~4.13]{Apostol1974} for the products in the second sentence of item (1)}
 Let $f$, $g$, and $h$ be real functions on a set $D$ of real numbers, and let $a\in[-\infty,\infty]$ be an accumulation point of $D$.
 \begin{enumerate}
 \item Let $f(x)\to\ell$ and $g(x)\to m$ as $x\to a$, with real numbers $\ell$ and $m$. Then $f(x)+g(x)\to\ell+m$ and $f(x)g(x)\to\ell m$, and if $m\neq0$, then $\frac{f(x)}{g(x)}\to\frac\ell m$, where the quotient is a function on the set of the points $x\in D$ with $g(x)\neq0$. Moreover $|f(x)|\to|\ell|$.
@@ -136,7 +136,7 @@ By Proposition~\ref{prop:rules-for-function-limits}~(4), $f$ is continuous at $a
 \uses{def:limit-of-function}
 \earliest{\cite[\S15, pp.~51--55]{Bolzano1817} for item (2), from the existence of a least upper bound, which \S12 deduces from the criterion for convergence in \S7}
 \earliest{\cite[Note~III, Theorem~1, pp.~460--462]{Cauchy1821} for item (1), with a division into any number of equal parts}
-\origin{\cite[B, \S3, Theorem~2, pp.~185--186]{Heine1872} for zeros; \cite[Theorem~4.23]{Rudin1976} for item (2); \cite[Theorem~4.5.1]{Abbott2015} for item (2); \cite[Theorem~4.33]{Apostol1974} for item (2)}
+\origin{\cite[B, \S3, Theorem~2, pp.~185--186]{Heine1872} for zeros; \cite[Theorem~4.23]{Rudin1976} for item (2); \cite[Theorem~4.5.1]{Abbott2015} for item (2), in a sketch; \cite[Theorem~4.33]{Apostol1974} for item (2)}
 Let $a<b$ be real numbers, and let $f\colon[a,b]\to\mathbb{R}$ be a continuous function.
 \begin{enumerate}
 \item Suppose that one of the numbers $f(a)$ and $f(b)$ is positive and the other one is negative. Let $a_0=a$ and $b_0=b$. If $a_n$ and $b_n$ are defined, let $c_n=\frac12(a_n+b_n)$. If $f(c_n)=0$, the construction ends. Otherwise let $[a_{n+1},b_{n+1}]$ be that one of the intervals $[a_n,c_n]$ and $[c_n,b_n]$ at whose end points $f$ has values of different signs. If the construction ends, $c_n$ is a zero of $f$. If it does not end, then $a_n$, $b_n$, and $c_n$ converge to a zero $x\in(a,b)$ of $f$, and $|c_n-x|\leq\frac{b-a}{2^{n+1}}$ for all $n$.

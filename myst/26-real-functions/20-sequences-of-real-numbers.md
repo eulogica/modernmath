@@ -439,9 +439,10 @@ The criterion that now has Cauchy's name is in Bolzano's paper of 1817 on the in
 theorem. If the difference between the $n$-th term and every later term becomes smaller than any
 given quantity for large $n$, then there is exactly one fixed value that the terms approach.
 Bolzano's argument shows that this value can be determined as exactly as one wishes, but it does
-not prove that the value exists (§7, pp. 35–38 of {cite}`Bolzano1817`). Cauchy states the
-criterion for series, and he says without proof that it is sufficient (Chapter VI, §1, pp. 125–126
-of {cite}`Cauchy1821`). Dedekind's essay of 1872, which constructs the real numbers from the
+not prove that the value exists (§7, pp. 35–38 of {cite}`Bolzano1817`). Bourbaki calls it
+circular, since the real numbers had no arithmetic definition at that time (Historical Note to
+Chapter IV, p. 414 of {cite}`Bourbaki1989`). Cauchy states the criterion for series, and he says
+without proof that it is sufficient (Chapter VI, §1, pp. 125–126 of {cite}`Cauchy1821`). Dedekind's essay of 1872, which constructs the real numbers from the
 rational numbers by cuts, ends with proofs of two theorems on limits. A variable that grows all
 the time but not beyond all bounds approaches a limit, and so does a variable whose variation
 finally becomes smaller than every given positive number. He shows that the first theorem is
