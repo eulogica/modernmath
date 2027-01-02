@@ -58,10 +58,10 @@
       functions, and problems on graphs.
 34Cxx:
   title: Qualitative theory for ordinary differential equations
-  topics: planar linear systems, phase portraits, and conjugacy
+  topics: planar systems, phase portraits, oscillations, and conjugacy
   description: >-
     The qualitative theory of ordinary differential equations: saddles, nodes, foci, and
-    centres, and the classification of linear flows.
+    centres, linear flows, and conservative systems.
   about:
     - >-
       The rest point of a
@@ -69,6 +69,11 @@
       is a saddle, a node, a focus, or a centre, and the trace and the determinant of the
       matrix determine the type. Two hyperbolic linear flows are conjugate by a homeomorphism
       if and only if their stable subspaces have the same dimension.
+    - >-
+      A [conservative system with one degree of freedom](34-ordinary-differential-equations/08-conservative-systems),
+      such as the pendulum without friction, keeps its energy. So its solutions run along the
+      level curves of the energy in the phase plane, and the period of an oscillation is an
+      integral.
     - >-
       This sub-area is also for limit cycles, oscillation, periodic solutions, normal forms,
       bifurcation, chaotic systems, averaging, and invariant manifolds.

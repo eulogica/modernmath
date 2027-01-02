@@ -650,6 +650,7 @@ stem	primary	secondary	note
 34-ordinary-differential-equations/04-maximal-solutions	34A12	34A34 34A40	the maximal solution of an initial value problem (34A12) for nonlinear equations (34A34); comparison with scalar equations (34A40)
 34-ordinary-differential-equations/05-dependence-on-initial-values	34A12	37C10	continuity and differentiability of solutions in the initial values and parameters (34A12); flows of vector fields (37C10)
 34-ordinary-differential-equations/06-planar-linear-systems	34C05	34A30	types and phase portraits of planar systems (34C05) for linear equations (34A30)
+34-ordinary-differential-equations/08-conservative-systems	34C05	34C25 34C37 70H05 34D20	phase portraits of planar systems (34C05); periodic (34C25), homoclinic, and heteroclinic (34C37) solutions; Hamiltonian systems with one degree of freedom (70H05); the stability of equilibria (34D20)
 34-ordinary-differential-equations/07-lyapunov-stability	34D20	37B25 93D05	stability of solutions (34D20); Lyapunov functions (37B25, 93D05)
 35-partial-differential-equations/04-classical-maximum-principles	35B50	35J15 35B51 35B45	maximum principles for elliptic equations of second order (35J15); comparison principles (35B51); bounds for solutions (35B45)
 35-partial-differential-equations/05-maximum-principle-weak-solutions	35B50	35J25 35D30 35B45 35B51	the maximum principle for weak solutions (35D30); the Dirichlet problem (35J25); bounds for solutions (35B45); comparison principles (35B51)

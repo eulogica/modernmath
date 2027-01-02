@@ -757,3 +757,66 @@ thm:stability-by-linearisation:
       no eigenvalue is on the imaginary axis. The converse in (1), and (2) with
       eigenvalues on the imaginary axis, were not found.
     checked: 2026-12-29
+
+prop:energy-of-a-conservative-equation:
+  - decl: TauCeti.SymplecticForm.apply_eq_of_hasDerivWithinAt_hamiltonianVectorField
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1), as a case of the conservation of H along the solutions of
+      x' = X_H(x) for a function H on a finite-dimensional symplectic space, on
+      any preconnected set of times. The symmetry in time, the period 2(t₁ − t₀),
+      and item (4) are not in this declaration.
+    checked: 2027-01-02
+
+thm:solutions-by-quadrature:
+  - decl: [TauCeti.sub_eq_integral_div_absRadialMomentum, TauCeti.intervalIntegrable_div_absRadialMomentum]
+    source: tauceti
+    match: partial
+    note: >-
+      For the radial motion r'' = −W'(r)/m with the effective potential
+      W(r) = ℓ²/(2mr²) + U(r) on r > 0; for ℓ = 0 and m = 1 it is the equation of
+      this page. The first: the time between two radii r₁ < r₂, with W < E
+      between them, is the integral of m/√(2m(E − W)). The second: this integral
+      is finite if W' ≠ 0 at the end points where W = E. The solution as the
+      inverse of the integral, and the case V'(b) = 0 of (3), were not found.
+    checked: 2027-01-02
+
+thm:oscillations-between-turning-points:
+  - decl: [TauCeti.periodic_of_forall_hasDerivAt_effectivePotential, TauCeti.mem_Icc_of_forall_hasDerivAt_effectivePotential,
+      TauCeti.exists_mem_Ioo_fst_eq_of_forall_hasDerivAt_effectivePotential]
+    source: tauceti
+    match: partial
+    note: >-
+      For the radial motion with the effective potential W(r) = ℓ²/(2mr²) + U(r)
+      on r > 0, and a solution that is given on the whole line: if W = E and
+      W' ≠ 0 at r₁ < r₂ and W < E between them, then r stays between r₁ and r₂,
+      increases and decreases in turn, and the solution has the period
+      2 ∫ m/√(2m(E − W)) dr. That this is the least period, the description of the
+      orbit, and the converse (2) are not in these declarations.
+    checked: 2027-01-02
+
+thm:equilibria-of-conservative-equations:
+  - decl: [TauCeti.SymplecticForm.hamiltonianVectorField_eq_zero_iff, TauCeti.SymplecticForm.eventually_forall_mem_of_strictLocalMin]
+    source: tauceti
+    match: partial
+    note: >-
+      For a function H on a finite-dimensional symplectic space: the equilibria
+      are the critical points of H, and a strict local minimum of H is stable.
+      With H(x, y) = y²/2 + V(x) these are the first claim and the stability in
+      (1). The closed orbits, and items (2) and (3), were not found.
+    checked: 2027-01-02
+
+ex:pendulum-phase-portrait:
+  - decl: [Real.pendulumAngle, Real.hasDerivAt_deriv_pendulumAngle, Real.eq_pendulumAngle_of_hasDerivAt, Real.isLeast_pendulumPeriod,
+      Real.tendsto_pendulumPeriod_nhds_zero, Real.tendsto_pendulumPeriod_nhdsLT_pi]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2): the solution with the amplitude θ₀, |θ₀| < π, in terms of a
+      Jacobi elliptic function, its uniqueness, its least period 4K(k)/ω with
+      k = sin(θ₀/2), where K is the complete elliptic integral of the first kind,
+      and the limits of the period as θ₀ → 0 and θ₀ → π. The monotonicity and the
+      expansion of the period, and items (1), (3), and (4), are not in these
+      declarations.
+    checked: 2027-01-02

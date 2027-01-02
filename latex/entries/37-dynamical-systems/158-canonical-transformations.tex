@@ -96,7 +96,7 @@ The coefficients of $\chi$ are real, which gives the claim about $\bar\lambda$. 
 $M^{-1}=J^{-1}M^{\mathsf T}J$. So $M$ and $M^{-1}$ have the same characteristic polynomial. Since $\det M=1$ by
 Theorem~\ref{thm:determinant-of-symplectic-matrices}, for $\lambda\ne0$
 \[
-\chi(\lambda)=\det(\lambda-M^{-1})=\det(M^{-1})\det(\lambda M-1)=\lambda^{2n}\det(M-\lambda^{-1})=\lambda^{2n}\chi(1/\lambda) .
+\chi(\lambda)=\det(\lambda-M^{-1})=\det(\lambda M-1)=\lambda^{2n}\det(M-\lambda^{-1})=\lambda^{2n}\chi(1/\lambda) .
 \]
 The number $0$ is not an eigenvalue of $M$. So the multiplicities of $\lambda$ and $1/\lambda$ as zeros of $\chi$ agree.
 
@@ -394,12 +394,12 @@ g'(r)=\int_0^1\tau(\sigma)\,d\vartheta_H(\Gamma)\bigl((1,f(\Gamma)),\partial_\si
 For $f=X_H$ this is $0$ by (1). So $g(1)=g(0)$. If $t_0$ and $T$ are constant, then $dt$ vanishes on the derivatives of $\gamma$ and
 $\gamma_T$.
 
-(3) Suppose that there are a point $x\in W$ and a vector $w'$ with $d\vartheta_H(x)\bigl((1,f(x)),w'\bigr)>0$. By continuity this
-inequality holds at all points of a neighbourhood of $x$. Let $\varepsilon>0$ be so small that the neighbourhood contains the points
-$x+\sigma w'$ with $0\le\sigma\le\varepsilon$, and let $\gamma$ be the closed path that runs on the segment from $x$ to $x+\varepsilon w'$
-and back. We take the interval $[0,2\varepsilon]$ as its domain. Let $\tau\ge0$ be a function of class $C^1$ on the interval
-$[0,2\varepsilon]$ that is positive on $(0,\varepsilon)$ and $0$ elsewhere. For small $\delta>0$ let $T=t_0+\delta\tau$. By item~(2) for
-the field $f$, the integral along $\gamma_{t_0+r\delta\tau}$ does not depend on $r\in[0,1]$. But
+(3) Suppose that for some point $x\in W$ and some vector $w'$ the number $d\vartheta_H(x)\bigl((1,f(x)),w'\bigr)$ is positive. By
+continuity it is positive at all points of a neighbourhood of $x$. Let $\varepsilon>0$ be so small that the neighbourhood contains the
+points $x+\sigma w'$ with $0\le\sigma\le\varepsilon$, and let $\gamma$ be the closed path that runs on the segment from $x$ to
+$x+\varepsilon w'$ and back. We take the interval $[0,2\varepsilon]$ as its domain. Let $\tau\ge0$ be a function of class $C^1$ on the
+interval $[0,2\varepsilon]$ that is positive on $(0,\varepsilon)$ and $0$ elsewhere. For small $\delta>0$ let $T=t_0+\delta\tau$. By
+item~(2) for the field $f$, the integral along $\gamma_{t_0+r\delta\tau}$ does not depend on $r\in[0,1]$. But
 by~\eqref{eq:derivative-of-the-integral-invariant} its derivative at $r=0$ is
 \[
 \delta\int_0^\varepsilon\tau(\sigma)\,d\vartheta_H(x+\sigma w')\bigl((1,f(x+\sigma w')),w'\bigr)\,d\sigma>0 .
