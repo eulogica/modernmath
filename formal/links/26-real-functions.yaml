@@ -2281,3 +2281,112 @@ thm:continuous-inverse-interval:
       strictly monotone function gives an order isomorphism onto its image, which is continuous for the
       order topologies.
     checked: 2027-01-02
+
+# 22-elementary-functions
+
+thm:exponential-function-real:
+  - decl: [Real.exp_add, Real.exp_strictMono, Real.tendsto_exp_atTop, Real.tendsto_exp_atBot, Real.add_one_le_exp, Real.hasDerivAt_exp]
+    match: partial
+    note: >-
+      Item (1) and the first inequality of item (2). The characterisation of the exponential function by the
+      equation f' = cf was not found as a statement of its own. It is a case of the uniqueness theorems for
+      differential equations (ODE_solution_unique).
+    checked: 2027-01-02
+
+prop:logarithm-rules:
+  - decl: [Real.log_mul, Real.log_rpow, Real.tendsto_log_atTop, Real.one_sub_inv_le_log_of_pos, Real.log_le_sub_one_of_pos, Real.hasDerivAt_log]
+    match: partial
+    note: >-
+      All three items, without the cases of equality in item (2). Mathlib's logarithm is log |x| for x ≠ 0, so the
+      last declaration is item (3).
+    checked: 2027-01-02
+
+prop:exponentials-to-a-base:
+  - decl: [Real.logb, Real.logb_rpow, Real.logb_mul, Real.logb_rpow_eq_mul_logb_of_pos]
+    match: partial
+    note: >-
+      The logarithm to a base, the equation log_a(a^x) = x of item (2), and the first two formulas of item (3).
+    checked: 2027-01-02
+
+thm:cauchy-functional-equations:
+  - decl: map_real_smul
+    match: partial
+    note: >-
+      Item (1) for functions that are continuous everywhere, as a statement on maps between real topological vector
+      spaces. The criterion by a bound on an interval, the case of monotone functions, and items (2)--(4) were not
+      found.
+    checked: 2027-01-02
+
+prop:growth-of-exponential-and-logarithm:
+  - decl: [tendsto_exp_div_rpow_atTop, isLittleO_log_rpow_rpow_atTop, isLittleO_abs_log_rpow_rpow_nhdsGT_zero, tendsto_rpow_div]
+    match: partial
+    note: >-
+      Item (1) with a = 1, items (2) and (3), and the first limit of item (4).
+    checked: 2027-01-02
+
+thm:sine-cosine-differential-equation:
+  - decl: [Real.hasSum_cos, Real.hasSum_sin]
+    match: partial
+    note: >-
+      Item (1). The characterisation by the differential equation was not found as a statement of its own.
+    checked: 2027-01-02
+
+prop:trigonometric-formulas:
+  - decl: [Real.cos_two_mul, Real.cos_two_mul_eq_one_sub, Real.sin_two_mul, Real.two_mul_sin_mul_sin, Real.cos_add_cos, Real.cos_sub_cos, Real.sin_add_sin]
+    match: partial
+    note: >-
+      Items (1) and (3) and one of the formulas of item (2).
+    checked: 2027-01-02
+
+thm:periods-and-values:
+  - decl: [Real.sin_add_pi_div_two, Real.sin_antiperiodic, Real.sin_periodic, Real.sin_eq_zero_iff, Real.cos_eq_zero_iff, Real.bijOn_sin, Real.bijOn_cos, Real.sin_pi_div_six, Real.cos_pi_div_four, Real.cos_pi_div_three]
+    match: partial
+    note: >-
+      Items (1), (3), and (4) and the zeros and the period of item (2). That every period is a multiple of 2π is not
+      among these declarations.
+    checked: 2027-01-02
+
+prop:elementary-limits-at-zero:
+  - decl: [Real.sin_lt, Real.sin_gt_sub_cube, Real.one_sub_sq_div_two_lt_cos, Real.mul_lt_sin, Real.lt_tan, Real.continuous_sinc]
+    match: partial
+    note: >-
+      Item (1) without the upper bound for the cosine, and item (2).
+      The continuity of the function sin x / x with the value 1 at 0 is the first limit of item (3).
+    checked: 2027-01-02
+
+thm:length-of-circular-arc:
+  - decl: [Complex.norm_exp_I_mul_ofReal_sub_one, eVariationOn]
+    match: related
+    note: >-
+      The first declaration is item (1) for u = 0. The second one is the supremum that defines the length of a
+      curve. The length of an arc of the circle was not found in this form.
+    checked: 2027-01-02
+
+def:inverse-trigonometric-functions:
+  - decl: [Real.tan, Real.arcsin, Real.arccos, Real.arctan, Real.tanOrderIso]
+    match: definition
+    note: >-
+      The arc sine and the arc cosine are defined on the whole line, with constant values outside [-1,1].
+    checked: 2027-01-02
+
+prop:inverse-trigonometric-functions:
+  - decl: [Real.arccos_eq_pi_div_two_sub_arcsin, Real.hasDerivAt_arcsin, Real.hasDerivAt_arccos, Real.hasDerivAt_arctan, Real.tendsto_arctan_atTop, Real.tendsto_arctan_atBot, Real.arctan_inv_of_pos, Real.arctan_inv_of_neg, Real.arctan_add, Real.arctan_add_eq_add_pi, Real.arctan_add_eq_sub_pi]
+    match: same
+    note: >-
+      All items, each in a declaration of its own.
+    checked: 2027-01-02
+
+def:hyperbolic-functions:
+  - decl: [Real.cosh, Real.sinh, Real.tanh, Real.cosh_eq, Real.sinh_eq, Real.tanh_eq]
+    match: definition
+    note: >-
+      The functions are defined by the complex ones, and the last three declarations are the formulas of this definition.
+    checked: 2027-01-02
+
+prop:hyperbolic-functions:
+  - decl: [Real.cosh_sq_sub_sinh_sq, Real.cosh_add, Real.sinh_add, Real.hasDerivAt_cosh, Real.hasDerivAt_sinh, Real.sinh_bijective, Real.cosh_bijOn, Real.tanh_bijOn, Real.arsinh, Real.arcosh, Real.artanh_eq_half_log, Real.hasDerivAt_arsinh, Real.hasDerivAt_arcosh]
+    match: partial
+    note: >-
+      Items (1)--(3) without the derivatives of the hyperbolic tangent and of its inverse. The inverse functions are
+      defined by the logarithmic formulas.
+    checked: 2027-01-02
