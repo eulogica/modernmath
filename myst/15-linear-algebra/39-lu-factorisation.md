@@ -478,12 +478,17 @@ numbers in this way, and all other operations are exact.
 
 % history
 
-Elimination for linear systems is old. It is in the Chinese *Nine Chapters on the Mathematical
-Art*, of about the first century, and Gauss published the method in his book of 1809 on the motion
-of the heavenly bodies. Compact forms of the calculation are named after Doolittle and after
-Crout, who published his in 1941 (pp. 173–174 and 195 of {cite}`Higham1996`). The names partial
-and complete pivoting were introduced by Wilkinson in a paper of 1961, and pivoting was in use in
-the 1940s (p. 196 of {cite}`Higham1996`). In the same paper Wilkinson proved
+The older history of elimination is told on [](#sec-gaussian-elimination). The calculation was
+arranged in compact forms by Doolittle, who adjusted triangulations by hand, by Cholesky, a
+military geodesist, for symmetric systems and for calculating machines, and by Crout in 1941 for
+general systems. The method of Cholesky was published in 1924 by Benoit, after Cholesky's death.
+None of them used matrices. Toeplitz wrote down a triangular factorisation of a symmetric matrix
+with leading principal minors different from $0$ in 1907, with entries that are given by
+determinants (Sections 4.3, 4.5, 4.6, 5.1, and 5.2 of {cite}`Grcar2011`). The forms of the
+elimination that compute the entries of $L$ and $U$ by sums of products are named after Doolittle
+and Crout (pp. 173–174 of {cite}`Higham1996`). The names partial and complete pivoting were
+introduced by Wilkinson in a paper of 1961, and pivoting was in use in the 1940s (p. 196 of
+{cite}`Higham1996`). In the same paper Wilkinson proved
 {prf:ref}`thm-elimination-for-diagonally-dominant-matrices` for dominance by columns, and
 Wendroff's book of 1966 contains the case of rows (p. 197 of {cite}`Higham1996`). The bound for
 the error in terms of the growth factor and the matrices $W_n$ are also due to Wilkinson (p. 177

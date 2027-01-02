@@ -568,12 +568,13 @@ and $\pi\approx(0.3878,0.2148,0.3974)$. The page $3$ with two incoming links is 
 % history
 
 Iteration with powers of a matrix is a classical method for the greatest eigenvalue. Inverse
-iteration is attributed to Wielandt, in a report of 1944 (p. 628 of {cite}`Atkinson1989`).
-Rutishauser published in 1958 an algorithm that exchanges the factors of LU factorisations (p. 628
-of {cite}`Atkinson1989`). The QR algorithm was found around 1960 by Francis and by Kublanovskaya
-(p. 269 of {cite}`Hager1988`; p. 2 of {cite}`BanksGarzaVargasSrivastava2025`). Later it was in a
-list of the ten most important algorithms of the twentieth century (p. 2 of
-{cite}`BanksGarzaVargasSrivastava2025`).
+iteration is attributed to Wielandt, in a report of 1944 (p. 628 of {cite}`Atkinson1989`), and so
+is the rule for the eigenvalues in {prf:ref}`prop-deflation`(1) (Theorem 4.2, p. 91 of
+{cite}`Saad2011`). Rutishauser published in 1958 an algorithm that exchanges the factors of LU
+factorisations (p. 628 of {cite}`Atkinson1989`). The QR algorithm was found around 1960 by Francis
+and by Kublanovskaya (p. 269 of {cite}`Hager1988`; p. 2 of
+{cite}`BanksGarzaVargasSrivastava2025`). Later it was in a list of the ten most important
+algorithms of the twentieth century (p. 2 of {cite}`BanksGarzaVargasSrivastava2025`).
 
 For the convergence without shifts Atkinson refers to Wilkinson's book of 1965 and to a paper of
 Parlett of 1968 (p. 625 of {cite}`Atkinson1989`). For real symmetric tridiagonal matrices
@@ -590,14 +591,14 @@ The use of two steps with conjugate shifts for real matrices is explained in p. 
 {cite}`Hager1988`. The methods of this page are in the textbooks (Chapters 7 and 8, pp. 330–363
 and 405–418 of {cite}`GolubVanLoan1996`; Sections 4.4 and 5.3, pp. 153–169 and 211–216 of
 {cite}`Demmel1997`; Sections 9.2 to 9.6, pp. 602–631 of {cite}`Atkinson1989`; Sections 6-4 to 6-7,
-pp. 253–277 of {cite}`Hager1988`), and Sections 5.3 to 5.6, pp. 192–215 of
-{cite}`QuarteroniSaccoSaleri2000`. The proof of convergence through subspaces follows the idea in
-Section 8.2, pp. 410–412 of {cite}`GolubVanLoan1996`. The theorem on the eigenvalues of the matrix
-$G$ for the ranking of pages is attributed to Langville and Meyer in p. 1 of {cite}`Elden2004`,
-and the absolute value of the second eigenvalue to Haveliwala and Kamvar, all in 2003. The proofs
-in {cite:p}`Elden2004` and in the textbook (Section 12.2, pp. 150–153 of {cite}`Elden2007`) use an
-orthogonal transformation. There (Section 12.3, pp. 154–157 of {cite}`Elden2007`) one also finds
-details of the computation.
+pp. 253–277 of {cite}`Hager1988`; Chapters 4 and 5, pp. 85–120 of {cite}`Saad2011`), and Sections
+5.3 to 5.6, pp. 192–215 of {cite}`QuarteroniSaccoSaleri2000`. The proof of convergence through
+subspaces follows the idea in Section 8.2, pp. 410–412 of {cite}`GolubVanLoan1996`. The theorem on
+the eigenvalues of the matrix $G$ for the ranking of pages is attributed to Langville and Meyer in
+p. 1 of {cite}`Elden2004`, and the absolute value of the second eigenvalue to Haveliwala and
+Kamvar, all in 2003. The proofs in {cite:p}`Elden2004` and in the textbook (Section 12.2, pp.
+150–153 of {cite}`Elden2007`) use an orthogonal transformation. There (Section 12.3, pp. 154–157
+of {cite}`Elden2007`) one also finds details of the computation.
 
 % formalisation-note
 
