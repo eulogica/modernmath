@@ -156,7 +156,9 @@
       [continuous time](60-probability/23-martingales-in-continuous-time) the same holds for
       martingales with right-continuous paths. A
       [local martingale](60-probability/27-local-martingales) becomes a martingale if it is
-      stopped at suitable times, which can be chosen as late as one likes.
+      stopped at suitable times, which can be chosen as late as one likes. If its paths are
+      continuous, then the sums of the squares of its increments converge to its
+      [quadratic variation](60-probability/28-quadratic-variation-of-continuous-local-martingales).
       The bounded differences inequality, for functions of independent variables, is on the page
       on martingales.
     - >-
@@ -191,6 +193,9 @@
         - entry: 60-probability/27-local-martingales
           text: Local martingales
           about: Processes that are martingales up to late stopping times.
+        - entry: 60-probability/28-quadratic-variation-of-continuous-local-martingales
+          text: Quadratic variation of continuous local martingales
+          about: Limits of sums of squares of increments, and the Kunita–Watanabe inequality.
     - heading: Processes in continuous time
       entries:
         - entry: 60-probability/19-gaussian-processes

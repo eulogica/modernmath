@@ -2659,3 +2659,71 @@ thm:continuous-local-martingales-of-finite-variation:
       The case of a martingale M for which M_t − M_0 is bounded for every t. The
       second declaration is for one interval of time.
     checked: 2027-01-02
+
+# 28-quadratic-variation-of-continuous-local-martingales
+
+def:sums-of-products-of-increments:
+  - decl: [TauCeti.Probability.covariationSum, TauCeti.Probability.quadraticSum]
+    source: tauceti
+    match: partial
+    note: >-
+      The sums for a finite sequence of times. The sums as processes, for which
+      the partition is cut off at the time t, are not defined there.
+    checked: 2027-01-02
+
+lem:sums-of-squares-of-bounded-martingales:
+  - decl: [MeasureTheory.Martingale.integral_sum_sq_sub,
+      MeasureTheory.Martingale.integral_sq_sum_sq_sub_le,
+      MeasureTheory.Martingale.integral_sq_sum_mul_sub]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the formula for the expectation of the sum in (2), and the
+      second is the estimate of its second moment, with the constant 10 in the
+      place of 6 and with a bound for the increment over the whole interval. The
+      third is the orthogonality of the terms that is used for (3). Items (1) and
+      (3) are not among the declarations.
+    checked: 2027-01-02
+
+def:covariation:
+  - decl: [TauCeti.Probability.covariationSum_eq_quadraticSum_sub,
+      TauCeti.Probability.tendstoInMeasure_covariationSum]
+    source: tauceti
+    match: related
+    note: >-
+      The formula of (2) for the sums of the products of the increments, and its
+      consequence for their limits in probability. The covariation as a process
+      was not found in Mathlib or in Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:covariation-as-limit-of-sums:
+  - decl: [TauCeti.Probability.tendstoInMeasure_quadraticSum_add,
+      TauCeti.Probability.tendstoInMeasure_covariationSum]
+    source: tauceti
+    match: partial
+    note: >-
+      The first is the step from a local martingale to a semimartingale: if the
+      sums of squares of a continuous process converge in probability, then a
+      continuous process of finite variation can be added without changing the
+      limit. The second is the step from squares to products. The time is fixed,
+      and the convergence for the local martingale is an assumption.
+    checked: 2027-01-02
+
+ex:covariation-of-brownian-motions:
+  - decl: ProbabilityTheory.IsPreBrownianReal.tendstoInMeasure_quadraticSum
+    source: tauceti
+    match: related
+    note: >-
+      The sums of the squares of the increments of a Brownian motion over an
+      interval converge in probability to the length of the interval. This is the
+      equality in (1), by the theorem on the limit of the sums.
+    checked: 2027-01-02
+  - decl: TauCeti.Probability.IsPreBrownian.tendstoInMeasure_covariationSum_inner
+    source: tauceti
+    match: related
+    note: >-
+      For a Brownian motion in a Euclidean space, the sums of the products of the
+      increments of its components in the directions x and y converge to the inner
+      product of x and y, multiplied by the length of the interval. This
+      corresponds to the covariations in (2).
+    checked: 2027-01-02
