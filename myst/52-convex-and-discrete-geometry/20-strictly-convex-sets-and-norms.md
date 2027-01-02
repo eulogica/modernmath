@@ -1,10 +1,10 @@
 (sec-strictly-convex-sets-and-norms)=
 # Strictly convex sets and norms
 
-A convex set is strictly convex if its boundary contains no segment, and a normed space is strictly convex if its closed unit ball is. In such a space equality holds in the triangle inequality only for vectors that point in the same direction. For example, the plane with the Euclidean norm is strictly convex, while for the
+A closed convex set is strictly convex if its boundary contains no segment, and a normed space is strictly convex if its closed unit ball is. In such a space equality holds in the triangle inequality only for vectors that point in the same direction. For example, the plane with the Euclidean norm is strictly convex, while for the
 maximum norm the unit ball is a square, whose sides are segments in the boundary.
 
-Strict convexity makes many points of a normed space unique. A point between two others is determined by its distances from them, a convex set has at most one point that is nearest to a given point, and every map that preserves distances and takes its values in a strictly convex space is affine.
+Strict convexity makes many points of a normed space unique. A point between two others is determined by its distances from them, a convex set has at most one point that is nearest to a given point, and every map from a normed space to a strictly convex one that preserves distances is affine.
 
 This page contains the following statements.
 
@@ -36,7 +36,7 @@ A strictly convex set need not be closed or open. We shall use the following fac
 :label: prop-strictly-convex-sets
 
 1. A strictly convex set is convex. An open convex set is strictly convex, and so is every set with at most one point.
-1. The intersection of two strictly convex sets is strictly convex. The union of a family of strictly convex sets is strictly convex, if any two members of the family are contained in a third one.
+1. The intersection of two strictly convex sets is strictly convex. The union of a family of strictly convex sets is strictly convex, if for any two members of the family there is a member that contains both.
 1. If $S$ and $T$ are strictly convex subsets of $E$, $v\in E$, and $c\in\mathbb{R}$, then $v+cS$ and $S+T$ are strictly convex.
 1. Let $f\colon E\to F$ be an injective continuous linear map to a real topological vector space $F$. If $S\subseteq F$ is strictly convex, then so is $f^{-1}(S)$.
 1. A subset of $\mathbb{R}$ is strictly convex if and only if it is convex.
@@ -161,7 +161,7 @@ We use the conditions of {prf:ref}`thm-characterisations-of-strictly-convex-spac
 (3) For the first norm the unit vectors $(1,0)$ and $(0,1)$ have a sum of norm $2$, and for the second norm the unit vectors $(1,1)$ and $(1,-1)$.
 
 (4) Let $h(x)$ be the second summand. It is the norm of an inner product on $c_0$, and $h(x)\le\|x\|_\infty$. So $\|x\|'$ is a norm with $\|x\|_\infty\le\|x\|'\le2\|x\|_\infty$. Let $x$ and $y$ be different from $0$ with $\|x+y\|'=\|x\|'+\|y\|'$. Since the triangle inequality holds for both summands, $h(x+y)=h(x)+h(y)$. By (1) and
-condition (3) for the norm $h$ we have $y=cx$ with $c>0$. So $\|x\|'$ is strictly convex. The unit vectors $(1,1,0,0,\dots)$ and $(1,-1,0,0,\dots)$ show that $\|x\|_\infty$ is not. If $c_0$ with the norm $\|x\|'$ were uniformly convex, then it would be reflexive by {prf:ref}`thm-milman-pettis`. Reflexivity is preserved by
+condition (3) for the norm $h$ we have $y=cx$ with $c>0$. So $\|x\|'$ is strictly convex. The unit vectors $(1,1,0,0,\dots)$ and $(1,-1,0,0,\dots)$ show that $\|x\|_\infty$ is not. The space $c_0$ is complete for both norms. If it were uniformly convex with the norm $\|x\|'$, then it would be reflexive by {prf:ref}`thm-milman-pettis`. Reflexivity is preserved by
 passing to an equivalent norm ({prf:ref}`prop-reflexive-permanence`), but $c_0$ with the norm $\|x\|_\infty$ is not reflexive ({prf:ref}`ex-reflexive-spaces`).
 :::
 
