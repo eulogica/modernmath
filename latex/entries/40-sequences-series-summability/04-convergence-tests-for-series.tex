@@ -37,7 +37,7 @@ Let $(a_n)$ be a sequence of real numbers.
 The sum of a series is a limit and depends a priori on the order of the terms. In this it differs from the sum of a summable family (Definition~\ref{def:has-sum}), where the finite partial sums over all finite sets of indices are considered. If the family of the terms is summable, then the series converges to the sum of the family (Proposition~\ref{prop:summable-series}). Theorem~\ref{thm:rearrangement-absolutely-convergent-series} says when the family is summable.
 
 \begin{example}[Telescoping series and geometric series]\label{ex:telescoping-and-geometric-series}
-\uses{def:convergent-series, ex:powers-of-a-number, thm:algebra-of-limits, thm:exponential-function-real}
+\uses{def:convergent-series, ex:powers-of-a-number, thm:algebra-of-limits, prop:real-logarithm-rules}
 \begin{enumerate}
 \item Let $(b_n)$ be a sequence of real numbers, and let $a_n=b_n-b_{n+1}$. Then $s_n=(b_0-b_1)+(b_1-b_2)+\cdots+(b_{n-1}-b_n)=b_0-b_n$. So the series $\sum_{n=0}^\infty a_n$ converges if and only if the sequence $(b_n)$ converges, and its sum is $b_0-\lim_{n\to\infty}b_n$. For $b_n=\frac1{n+1}$ we obtain $\sum_{n=0}^\infty\frac1{(n+1)(n+2)}=1$, and the remainder after $n$ terms is $\frac1{n+1}$.
 
@@ -254,7 +254,7 @@ We add these inequalities for $k=m,\ldots,n-1$ and use Proposition~\ref{prop:rul
 By Theorem~\ref{thm:riemann-and-lebesgue-integral} the number $\int_1^\infty f(x)\,dx$ in (2) is also the value of the improper integral in Definition~\ref{def:improper-integral}.
 
 \begin{example}[The $p$-series and the series of $\frac1{n(\log n)^q}$]\label{ex:p-series-and-bertrand-series}
-\uses{thm:integral-test-series, ex:integrals-by-antiderivatives, thm:fundamental-theorem-riemann, thm:exponential-function-real, prop:logarithm-rules, thm:comparison-test-series, thm:raabe-test, thm:root-and-ratio-tests, prop:elementary-limits-at-zero}
+\uses{thm:integral-test-series, thm:p-series, ex:integrals-by-antiderivatives, thm:fundamental-theorem-riemann, thm:exponential-function-real, prop:real-logarithm-rules, thm:comparison-test-series, thm:raabe-test, thm:root-and-ratio-tests, prop:elementary-limits-at-zero}
 \begin{enumerate}
 \item Let $p>0$ and $f(x)=x^{-p}$. We have $\int_1^tf(x)\,dx=\frac{1-t^{1-p}}{p-1}$ for $p\neq1$, and $\int_1^t\frac{dx}x=\log t$. So the integral has a finite limit if and only if $p>1$. This proves Theorem~\ref{thm:p-series} again, and for $p>1$ and $m\geq1$ it gives
 \[

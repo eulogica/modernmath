@@ -4952,6 +4952,14 @@
    "start": 150,
    "kind": "theorem"
   },
+  "Antitone.alternating_series_le_tendsto": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 1032,
+   "end": 1042,
+   "start": 1030,
+   "kind": "theorem"
+  },
   "Antitone.cauchySeq_series_mul_of_tendsto_zero_of_bounded": {
    "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
    "module": "Mathlib.Analysis.SpecificLimits.Normed",
@@ -4984,6 +4992,14 @@
    "start": 985,
    "kind": "theorem"
   },
+  "Antitone.tendsto_le_alternating_series": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 1046,
+   "end": 1056,
+   "start": 1044,
+   "kind": "theorem"
+  },
   "AntitoneOn.derivWithin_nonpos": {
    "file": "Mathlib/Analysis/Calculus/Deriv/Slope.lean",
    "module": "Mathlib.Analysis.Calculus.Deriv.Slope",
@@ -4991,6 +5007,54 @@
    "end": 205,
    "start": 202,
    "kind": "lemma"
+  },
+  "AntitoneOn.integrableOn_Ioi_of_summable_comp_add": {
+   "file": "Mathlib/Analysis/SumIntegralComparisons.lean",
+   "module": "Mathlib.Analysis.SumIntegralComparisons",
+   "line": 295,
+   "end": 310,
+   "start": 294,
+   "kind": "theorem"
+  },
+  "AntitoneOn.integral_le_sum_Ico": {
+   "file": "Mathlib/Analysis/SumIntegralComparisons.lean",
+   "module": "Mathlib.Analysis.SumIntegralComparisons",
+   "line": 109,
+   "end": 114,
+   "start": 109,
+   "kind": "theorem"
+  },
+  "AntitoneOn.integral_le_tsum_comp_add": {
+   "file": "Mathlib/Analysis/SumIntegralComparisons.lean",
+   "module": "Mathlib.Analysis.SumIntegralComparisons",
+   "line": 321,
+   "end": 335,
+   "start": 320,
+   "kind": "theorem"
+  },
+  "AntitoneOn.sum_le_integral_Ico": {
+   "file": "Mathlib/Analysis/SumIntegralComparisons.lean",
+   "module": "Mathlib.Analysis.SumIntegralComparisons",
+   "line": 137,
+   "end": 142,
+   "start": 137,
+   "kind": "theorem"
+  },
+  "AntitoneOn.summable_of_integrableOn_Ioi": {
+   "file": "Mathlib/Analysis/SumIntegralComparisons.lean",
+   "module": "Mathlib.Analysis.SumIntegralComparisons",
+   "line": 237,
+   "end": 244,
+   "start": 235,
+   "kind": "theorem"
+  },
+  "AntitoneOn.tsum_comp_add_le_integral": {
+   "file": "Mathlib/Analysis/SumIntegralComparisons.lean",
+   "module": "Mathlib.Analysis.SumIntegralComparisons",
+   "line": 253,
+   "end": 264,
+   "start": 253,
+   "kind": "theorem"
   },
   "ApproximatesLinearOn": {
    "file": "Mathlib/Analysis/Calculus/InverseFunctionTheorem/ApproximatesLinearOn.lean",
@@ -5686,6 +5750,14 @@
    "line": 45,
    "end": 62,
    "start": 45,
+   "kind": "theorem"
+  },
+  "Asymptotics.IsEquivalent.summable_iff_nat": {
+   "file": "Mathlib/Analysis/Normed/Module/FiniteDimension.lean",
+   "module": "Mathlib.Analysis.Normed.Module.FiniteDimension",
+   "line": 706,
+   "end": 709,
+   "start": 706,
    "kind": "theorem"
   },
   "AugmentedSimplexCategory": {
@@ -7280,12 +7352,84 @@
    "start": 94,
    "kind": "theorem"
   },
+  "BoxIntegral.HasIntegral": {
+   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Basic",
+   "line": 163,
+   "end": 165,
+   "start": 160,
+   "kind": "def"
+  },
+  "BoxIntegral.Integrable.sum_integral_congr": {
+   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Basic",
+   "line": 606,
+   "end": 611,
+   "start": 601,
+   "kind": "theorem"
+  },
+  "BoxIntegral.IntegrationParams.Riemann": {
+   "file": "Mathlib/Analysis/BoxIntegral/Partition/Filter.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Partition.Filter",
+   "line": 236,
+   "end": 239,
+   "start": 232,
+   "kind": "def"
+  },
   "BoxIntegral.Prepartition.card_filter_mem_Icc_le": {
    "file": "Mathlib/Analysis/BoxIntegral/Partition/Basic.lean",
    "module": "Mathlib.Analysis.BoxIntegral.Partition.Basic",
    "line": 184,
    "end": 189,
    "start": 182,
+   "kind": "theorem"
+  },
+  "BoxIntegral.integrable_of_bounded_and_ae_continuous": {
+   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Basic",
+   "line": 748,
+   "end": 752,
+   "start": 743,
+   "kind": "theorem"
+  },
+  "BoxIntegral.integrable_of_bounded_and_ae_continuousWithinAt": {
+   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Basic",
+   "line": 639,
+   "end": 741,
+   "start": 638,
+   "kind": "theorem"
+  },
+  "BoxIntegral.integrable_of_continuousOn": {
+   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Basic",
+   "line": 758,
+   "end": 767,
+   "start": 755,
+   "kind": "theorem"
+  },
+  "BoxIntegral.integral_add": {
+   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Basic",
+   "line": 261,
+   "end": 263,
+   "start": 261,
+   "kind": "theorem"
+  },
+  "BoxIntegral.integral_smul": {
+   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Basic",
+   "line": 338,
+   "end": 343,
+   "start": 337,
+   "kind": "theorem"
+  },
+  "BoxIntegral.norm_integral_le_of_le_const": {
+   "file": "Mathlib/Analysis/BoxIntegral/Basic.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Basic",
+   "line": 371,
+   "end": 374,
+   "start": 371,
    "kind": "theorem"
   },
   "BrauerGroup": {
@@ -38986,6 +39130,14 @@
    "start": 1036,
    "kind": "theorem"
   },
+  "Complex.norm_exp_I_mul_ofReal_sub_one": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 1026,
+   "end": 1034,
+   "start": 1022,
+   "kind": "theorem"
+  },
   "Complex.norm_iteratedDeriv_le_of_forall_mem_sphere_norm_le": {
    "file": "Mathlib/Analysis/Complex/Liouville.lean",
    "module": "Mathlib.Analysis.Complex.Liouville",
@@ -39049,6 +39201,22 @@
    "end": 296,
    "start": 274,
    "kind": "theorem"
+  },
+  "Complex.tendsto_one_add_div_pow_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+   "line": 366,
+   "end": 368,
+   "start": 365,
+   "kind": "lemma"
+  },
+  "Complex.tendsto_one_add_pow_exp_of_tendsto": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+   "line": 359,
+   "end": 363,
+   "start": 357,
+   "kind": "lemma"
   },
   "Complex.tendsto_pow_exp_of_isLittleO_sub_add_div": {
    "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
@@ -40916,6 +41084,14 @@
    "start": 78,
    "kind": "theorem"
   },
+  "Continuous.exists_forall_le": {
+   "file": "Mathlib/Topology/Order/Compact.lean",
+   "module": "Mathlib.Topology.Order.Compact",
+   "line": 313,
+   "end": 316,
+   "start": 311,
+   "kind": "theorem"
+  },
   "Continuous.exists_forall_le'": {
    "file": "Mathlib/Topology/Order/Compact.lean",
    "module": "Mathlib.Topology.Order.Compact",
@@ -41416,6 +41592,14 @@
    "start": 336,
    "kind": "theorem"
   },
+  "ContinuousAt.div": {
+   "file": "Mathlib/Topology/Algebra/GroupWithZero.lean",
+   "module": "Mathlib.Topology.Algebra.GroupWithZero",
+   "line": 224,
+   "end": 226,
+   "start": 222,
+   "kind": "theorem"
+  },
   "ContinuousAt.eventuallyEq_nhds_iff_eventuallyEq_nhdsNE": {
    "file": "Mathlib/Topology/Separation/Hausdorff.lean",
    "module": "Mathlib.Topology.Separation.Hausdorff",
@@ -41438,6 +41622,14 @@
    "line": 95,
    "end": 101,
    "start": 86,
+   "kind": "theorem"
+  },
+  "ContinuousAt.mul": {
+   "file": "Mathlib/Topology/Algebra/Monoid/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.Monoid.Defs",
+   "line": 101,
+   "end": 103,
+   "start": 100,
    "kind": "theorem"
   },
   "ContinuousAt.ne_iff_eventually_ne": {
@@ -49899,6 +50091,14 @@
    "start": 659,
    "kind": "lemma"
   },
+  "Equiv.multipliable_iff": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Basic",
+   "line": 182,
+   "end": 183,
+   "start": 181,
+   "kind": "theorem"
+  },
   "Equiv.polishSpace_induced": {
    "file": "Mathlib/Topology/MetricSpace/Polish.lean",
    "module": "Mathlib.Topology.MetricSpace.Polish",
@@ -49914,6 +50114,14 @@
    "end": 435,
    "start": 430,
    "kind": "def"
+  },
+  "Equiv.tprod_eq": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Basic.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Basic",
+   "line": 557,
+   "end": 558,
+   "start": 556,
+   "kind": "theorem"
   },
   "Equiv.zpow_mulRight": {
    "file": "Mathlib/Algebra/Group/End.lean",
@@ -51953,12 +52161,28 @@
    "start": 413,
    "kind": "def"
   },
+  "Filter.Tendsto.atTop_mul_pos": {
+   "file": "Mathlib/Topology/Algebra/Order/Field.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Field",
+   "line": 41,
+   "end": 45,
+   "start": 39,
+   "kind": "theorem"
+  },
   "Filter.Tendsto.cauchySeq": {
    "file": "Mathlib/Topology/UniformSpace/Cauchy.lean",
    "module": "Mathlib.Topology.UniformSpace.Cauchy",
    "line": 201,
    "end": 203,
    "start": 201,
+   "kind": "theorem"
+  },
+  "Filter.Tendsto.cesaro": {
+   "file": "Mathlib/Analysis/Asymptotics/SpecificAsymptotics.lean",
+   "module": "Mathlib.Analysis.Asymptotics.SpecificAsymptotics",
+   "line": 191,
+   "end": 193,
+   "start": 190,
    "kind": "theorem"
   },
   "Filter.Tendsto.cesaro_smul": {
@@ -51975,6 +52199,14 @@
    "line": 125,
    "end": 126,
    "start": 125,
+   "kind": "theorem"
+  },
+  "Filter.Tendsto.const_mul": {
+   "file": "Mathlib/Topology/Algebra/Monoid/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.Monoid.Defs",
+   "line": 132,
+   "end": 134,
+   "start": 131,
    "kind": "theorem"
   },
   "Filter.Tendsto.continuousAt_of_equicontinuousAt": {
@@ -52001,6 +52233,30 @@
    "start": 259,
    "kind": "lemma"
   },
+  "Filter.Tendsto.div": {
+   "file": "Mathlib/Topology/Algebra/GroupWithZero.lean",
+   "module": "Mathlib.Topology.Algebra.GroupWithZero",
+   "line": 189,
+   "end": 191,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "Filter.Tendsto.inv_tendsto_atTop": {
+   "file": "Mathlib/Topology/Algebra/Order/Field.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Field",
+   "line": 81,
+   "end": 82,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "Filter.Tendsto.inv_tendsto_nhdsGT_zero": {
+   "file": "Mathlib/Topology/Algebra/Order/Field.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Field",
+   "line": 84,
+   "end": 85,
+   "start": 84,
+   "kind": "theorem"
+  },
   "Filter.Tendsto.isCompact_insert_range": {
    "file": "Mathlib/Topology/Compactness/Compact.lean",
    "module": "Mathlib.Topology.Compactness.Compact",
@@ -52025,6 +52281,14 @@
    "start": 175,
    "kind": "theorem"
   },
+  "Filter.Tendsto.mul": {
+   "file": "Mathlib/Topology/Algebra/Monoid/Defs.lean",
+   "module": "Mathlib.Topology.Algebra.Monoid.Defs",
+   "line": 78,
+   "end": 80,
+   "start": 77,
+   "kind": "theorem"
+  },
   "Filter.Tendsto.sup_nhds": {
    "file": "Mathlib/Topology/Order/Lattice.lean",
    "module": "Mathlib.Topology.Order.Lattice",
@@ -52039,6 +52303,14 @@
    "line": 955,
    "end": 959,
    "start": 953,
+   "kind": "theorem"
+  },
+  "Filter.Tendsto.zero_mul_isBoundedUnder_le": {
+   "file": "Mathlib/Analysis/Normed/Ring/Lemmas.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.Lemmas",
+   "line": 35,
+   "end": 38,
+   "start": 35,
    "kind": "theorem"
   },
   "Filter.atTop": {
@@ -52209,6 +52481,14 @@
    "start": 312,
    "kind": "theorem"
   },
+  "Filter.limsup_le_limsup": {
+   "file": "Mathlib/Order/LiminfLimsup.lean",
+   "module": "Mathlib.Order.LiminfLimsup",
+   "line": 172,
+   "end": 177,
+   "start": 171,
+   "kind": "theorem"
+  },
   "Filter.map": {
    "file": "Mathlib/Order/Filter/Defs.lean",
    "module": "Mathlib.Order.Filter.Defs",
@@ -52287,6 +52567,54 @@
    "line": 293,
    "end": 294,
    "start": 292,
+   "kind": "theorem"
+  },
+  "Filter.tendsto_atTop_atTop": {
+   "file": "Mathlib/Order/Filter/AtTopBot/Basic.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.Basic",
+   "line": 194,
+   "end": 195,
+   "start": 193,
+   "kind": "theorem"
+  },
+  "Filter.tendsto_atTop_atTop_of_monotone'": {
+   "file": "Mathlib/Order/Filter/AtTopBot/Tendsto.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.Tendsto",
+   "line": 156,
+   "end": 161,
+   "start": 151,
+   "kind": "theorem"
+  },
+  "Filter.tendsto_atTop_mono'": {
+   "file": "Mathlib/Order/Filter/AtTopBot/Tendsto.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.Tendsto",
+   "line": 67,
+   "end": 69,
+   "start": 66,
+   "kind": "theorem"
+  },
+  "Filter.tendsto_atTop_mul_right_of_le'": {
+   "file": "Mathlib/Order/Filter/AtTopBot/Group.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.Group",
+   "line": 50,
+   "end": 52,
+   "start": 49,
+   "kind": "theorem"
+  },
+  "Filter.tendsto_iff_seq_tendsto": {
+   "file": "Mathlib/Order/Filter/AtTopBot/CountablyGenerated.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.CountablyGenerated",
+   "line": 84,
+   "end": 93,
+   "start": 81,
+   "kind": "theorem"
+  },
+  "Filter.tendsto_of_subseq_tendsto": {
+   "file": "Mathlib/Order/Filter/AtTopBot/CountablyGenerated.lean",
+   "module": "Mathlib.Order.Filter.AtTopBot.CountablyGenerated",
+   "line": 125,
+   "end": 136,
+   "start": 124,
    "kind": "theorem"
   },
   "Fin.Embedding.exists_embedding_disjoint_range_of_add_le_ENat_card": {
@@ -58860,6 +59188,14 @@
    "start": 367,
    "kind": "theorem"
   },
+  "FloorSemiring.tendsto_pow_div_factorial_atTop": {
+   "file": "Mathlib/Topology/Algebra/Order/Floor.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Floor",
+   "line": 58,
+   "end": 61,
+   "start": 58,
+   "kind": "theorem"
+  },
   "Flow": {
    "file": "Mathlib/Dynamics/Flow.lean",
    "module": "Mathlib.Dynamics.Flow",
@@ -63381,6 +63717,14 @@
      "Inverse function theorem"
     ]
    ]
+  },
+  "HasSum.mul_left": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Ring.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Ring",
+   "line": 37,
+   "end": 38,
+   "start": 37,
+   "kind": "theorem"
   },
   "HasSummableGeomSeries": {
    "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
@@ -92198,6 +92542,14 @@
    "start": 249,
    "kind": "lemma"
   },
+  "MeasureTheory.AEContinuous.hasBoxIntegral": {
+   "file": "Mathlib/Analysis/BoxIntegral/Integrability.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Integrability",
+   "line": 319,
+   "end": 344,
+   "start": 317,
+   "kind": "theorem"
+  },
   "MeasureTheory.AECover": {
    "file": "Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean",
    "module": "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
@@ -92650,6 +93002,14 @@
    "end": 387,
    "start": 375,
    "kind": "instance"
+  },
+  "MeasureTheory.ContinuousOn.hasBoxIntegral": {
+   "file": "Mathlib/Analysis/BoxIntegral/Integrability.lean",
+   "module": "Mathlib.Analysis.BoxIntegral.Integrability",
+   "line": 307,
+   "end": 315,
+   "start": 305,
+   "kind": "theorem"
   },
   "MeasureTheory.Dieudonne.measure": {
    "file": "Mathlib/MeasureTheory/Constructions/Dieudonne.lean",
@@ -104275,6 +104635,14 @@
    "start": 167,
    "kind": "theorem"
   },
+  "Metric.tendsto_atTop": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 941,
+   "end": 944,
+   "start": 941,
+   "kind": "theorem"
+  },
   "Metric.tendsto_nhds": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
@@ -104289,6 +104657,14 @@
    "line": 662,
    "end": 666,
    "start": 662,
+   "kind": "theorem"
+  },
+  "Metric.tendsto_nhdsWithin_nhds": {
+   "file": "Mathlib/Topology/MetricSpace/Pseudo/Defs.lean",
+   "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+   "line": 894,
+   "end": 898,
+   "start": 894,
    "kind": "theorem"
   },
   "Metric.thickening": {
@@ -107408,6 +107784,14 @@
    "start": 135,
    "kind": "theorem"
   },
+  "Monotone.ciSup_mem_iInter_Icc_of_antitone": {
+   "file": "Mathlib/Order/ConditionallyCompletePartialOrder/Indexed.lean",
+   "module": "Mathlib.Order.ConditionallyCompletePartialOrder.Indexed",
+   "line": 148,
+   "end": 155,
+   "start": 146,
+   "kind": "theorem"
+  },
   "Monotone.continuousAt_iff_leftLim_eq_rightLim": {
    "file": "Mathlib/Topology/Order/LeftRightLim.lean",
    "module": "Mathlib.Topology.Order.LeftRightLim",
@@ -107422,6 +107806,14 @@
    "line": 254,
    "end": 259,
    "start": 253,
+   "kind": "theorem"
+  },
+  "Monotone.continuous_of_surjective": {
+   "file": "Mathlib/Topology/Order/MonotoneContinuity.lean",
+   "module": "Mathlib.Topology.Order.MonotoneContinuity",
+   "line": 262,
+   "end": 264,
+   "start": 261,
    "kind": "theorem"
   },
   "Monotone.countable_not_continuousAt": {
@@ -108514,6 +108906,22 @@
    "line": 321,
    "end": 323,
    "start": 320,
+   "kind": "theorem"
+  },
+  "Multipliable.prod_mul_tprod_nat_add": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.NatInt",
+   "line": 233,
+   "end": 235,
+   "start": 232,
+   "kind": "theorem"
+  },
+  "Multipliable.tendsto_atTop_one": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.NatInt",
+   "line": 299,
+   "end": 302,
+   "start": 298,
    "kind": "theorem"
   },
   "Multipliable.tendsto_cofinite_one": {
@@ -113797,6 +114205,14 @@
    "line": 182,
    "end": 183,
    "start": 182,
+   "kind": "theorem"
+  },
+  "OrderIso.continuous": {
+   "file": "Mathlib/Topology/Order/MonotoneContinuity.lean",
+   "module": "Mathlib.Topology.Order.MonotoneContinuity",
+   "line": 281,
+   "end": 287,
+   "start": 281,
    "kind": "theorem"
   },
   "OrderIso.invENNReal": {
@@ -120287,6 +120703,14 @@
    "start": 89,
    "kind": "def"
   },
+  "Polynomial.continuous": {
+   "file": "Mathlib/Topology/Algebra/Polynomial.lean",
+   "module": "Mathlib.Topology.Algebra.Polynomial",
+   "line": 58,
+   "end": 59,
+   "start": 57,
+   "kind": "theorem"
+  },
   "Polynomial.cyclotomic": {
    "file": "Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean",
    "module": "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
@@ -120317,6 +120741,38 @@
    "line": 837,
    "end": 844,
    "start": 837,
+   "kind": "theorem"
+  },
+  "Polynomial.div_tendsto_atBot_of_degree_gt": {
+   "file": "Mathlib/Topology/Algebra/Order/Polynomial.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Polynomial",
+   "line": 230,
+   "end": 234,
+   "start": 230,
+   "kind": "theorem"
+  },
+  "Polynomial.div_tendsto_atTop_leadingCoeff_div_of_degree_eq": {
+   "file": "Mathlib/Topology/Algebra/Order/Polynomial.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Polynomial",
+   "line": 189,
+   "end": 194,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "Polynomial.div_tendsto_atTop_of_degree_gt": {
+   "file": "Mathlib/Topology/Algebra/Order/Polynomial.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Polynomial",
+   "line": 213,
+   "end": 217,
+   "start": 213,
+   "kind": "theorem"
+  },
+  "Polynomial.div_tendsto_atTop_zero_of_degree_lt": {
+   "file": "Mathlib/Topology/Algebra/Order/Polynomial.lean",
+   "module": "Mathlib.Topology.Algebra.Order.Polynomial",
+   "line": 175,
+   "end": 178,
+   "start": 175,
    "kind": "theorem"
   },
   "Polynomial.evalSubFactor": {
@@ -128894,6 +129350,14 @@
    "start": 959,
    "kind": "theorem"
   },
+  "Real.add_one_le_exp": {
+   "file": "Mathlib/Analysis/Complex/Exponential.lean",
+   "module": "Mathlib.Analysis.Complex.Exponential",
+   "line": 659,
+   "end": 662,
+   "start": 659,
+   "kind": "theorem"
+  },
   "Real.add_one_lt_exp": {
    "file": "Mathlib/Analysis/Complex/Exponential.lean",
    "module": "Mathlib.Analysis.Complex.Exponential",
@@ -128902,12 +129366,108 @@
    "start": 650,
    "kind": "theorem"
   },
+  "Real.arccos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+   "line": 277,
+   "end": 278,
+   "start": 274,
+   "kind": "def"
+  },
+  "Real.arccos_eq_pi_div_two_sub_arcsin": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+   "line": 280,
+   "end": 281,
+   "start": 280,
+   "kind": "theorem"
+  },
+  "Real.arcosh": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Arcosh.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Arcosh",
+   "line": 61,
+   "end": 62,
+   "start": 59,
+   "kind": "def"
+  },
+  "Real.arcsin": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+   "line": 36,
+   "end": 37,
+   "start": 33,
+   "kind": "def"
+  },
+  "Real.arctan": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 122,
+   "end": 123,
+   "start": 119,
+   "kind": "def"
+  },
+  "Real.arctan_add": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 288,
+   "end": 297,
+   "start": 288,
+   "kind": "theorem"
+  },
+  "Real.arctan_add_eq_add_pi": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 299,
+   "end": 307,
+   "start": 299,
+   "kind": "theorem"
+  },
+  "Real.arctan_add_eq_sub_pi": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 309,
+   "end": 315,
+   "start": 309,
+   "kind": "theorem"
+  },
+  "Real.arctan_inv_of_neg": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 267,
+   "end": 269,
+   "start": 267,
+   "kind": "theorem"
+  },
+  "Real.arctan_inv_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 261,
+   "end": 265,
+   "start": 261,
+   "kind": "theorem"
+  },
   "Real.arith_mean_le_rpow_mean": {
    "file": "Mathlib/Analysis/MeanInequalitiesPow.lean",
    "module": "Mathlib.Analysis.MeanInequalitiesPow",
    "line": 83,
    "end": 92,
    "start": 83,
+   "kind": "theorem"
+  },
+  "Real.arsinh": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Arsinh.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Arsinh",
+   "line": 54,
+   "end": 55,
+   "start": 52,
+   "kind": "def"
+  },
+  "Real.artanh_eq_half_log": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Artanh.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Artanh",
+   "line": 55,
+   "end": 57,
+   "start": 55,
    "kind": "theorem"
   },
   "Real.ball_eq_Ioo": {
@@ -128924,6 +129484,14 @@
    "line": 632,
    "end": 633,
    "start": 632,
+   "kind": "theorem"
+  },
+  "Real.bijOn_sin": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 629,
+   "end": 630,
+   "start": 629,
    "kind": "theorem"
   },
   "Real.binEntropy": {
@@ -129062,6 +129630,14 @@
    "start": 220,
    "kind": "theorem"
   },
+  "Real.continuous_sinc": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Sinc.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc",
+   "line": 90,
+   "end": 96,
+   "start": 88,
+   "kind": "lemma"
+  },
   "Real.convergent": {
    "file": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
    "module": "Mathlib.NumberTheory.DiophantineApproximation.Basic",
@@ -129086,12 +129662,44 @@
    "start": 646,
    "kind": "theorem"
   },
+  "Real.cos_add_cos": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 661,
+   "end": 662,
+   "start": 661,
+   "kind": "theorem"
+  },
+  "Real.cos_eq_zero_iff": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex",
+   "line": 302,
+   "end": 303,
+   "start": 302,
+   "kind": "theorem"
+  },
   "Real.cos_neg": {
    "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
    "module": "Mathlib.Analysis.Complex.Trigonometric",
    "line": 640,
    "end": 640,
    "start": 639,
+   "kind": "theorem"
+  },
+  "Real.cos_pi_div_four": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 734,
+   "end": 738,
+   "start": 733,
+   "kind": "theorem"
+  },
+  "Real.cos_pi_div_three": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 792,
+   "end": 802,
+   "start": 790,
    "kind": "theorem"
   },
   "Real.cos_pi_div_two": {
@@ -129116,6 +129724,70 @@
    "line": 475,
    "end": 476,
    "start": 475,
+   "kind": "theorem"
+  },
+  "Real.cos_sub_cos": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 664,
+   "end": 665,
+   "start": 664,
+   "kind": "theorem"
+  },
+  "Real.cos_two_mul": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 734,
+   "end": 735,
+   "start": 734,
+   "kind": "theorem"
+  },
+  "Real.cos_two_mul_eq_one_sub": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 740,
+   "end": 741,
+   "start": 740,
+   "kind": "theorem"
+  },
+  "Real.cosh": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 107,
+   "end": 108,
+   "start": 104,
+   "kind": "def"
+  },
+  "Real.cosh_add": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 818,
+   "end": 819,
+   "start": 818,
+   "kind": "theorem"
+  },
+  "Real.cosh_bijOn": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Arcosh.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Arcosh",
+   "line": 196,
+   "end": 196,
+   "start": 196,
+   "kind": "theorem"
+  },
+  "Real.cosh_eq": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 802,
+   "end": 805,
+   "start": 801,
+   "kind": "theorem"
+  },
+  "Real.cosh_sq_sub_sinh_sq": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 863,
+   "end": 863,
+   "start": 862,
    "kind": "theorem"
   },
   "Real.diam_Icc": {
@@ -129229,6 +129901,22 @@
    "start": 87,
    "kind": "theorem"
   },
+  "Real.exp_add": {
+   "file": "Mathlib/Analysis/Complex/Exponential.lean",
+   "module": "Mathlib.Analysis.Complex.Exponential",
+   "line": 221,
+   "end": 221,
+   "start": 221,
+   "kind": "theorem"
+  },
+  "Real.exp_bound'": {
+   "file": "Mathlib/Analysis/Complex/Exponential.lean",
+   "module": "Mathlib.Analysis.Complex.Exponential",
+   "line": 549,
+   "end": 558,
+   "start": 549,
+   "kind": "theorem"
+  },
   "Real.exp_eq_exp_ℝ": {
    "file": "Mathlib/Analysis/SpecialFunctions/Exponential.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
@@ -129340,12 +130028,60 @@
    "start": 491,
    "kind": "theorem"
   },
+  "Real.hasDerivAt_arccos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/InverseDeriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv",
+   "line": 127,
+   "end": 129,
+   "start": 127,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_arcosh": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Arcosh.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Arcosh",
+   "line": 160,
+   "end": 161,
+   "start": 160,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_arcsin": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/InverseDeriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv",
+   "line": 54,
+   "end": 56,
+   "start": 54,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_arctan": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv",
+   "line": 82,
+   "end": 83,
+   "start": 82,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_arsinh": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Arsinh.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Arsinh",
+   "line": 166,
+   "end": 167,
+   "start": 166,
+   "kind": "theorem"
+  },
   "Real.hasDerivAt_cos": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv",
    "line": 372,
    "end": 373,
    "start": 372,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_cosh": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+   "line": 352,
+   "end": 353,
+   "start": 352,
    "kind": "theorem"
   },
   "Real.hasDerivAt_exp": {
@@ -129378,6 +130114,22 @@
    "line": 331,
    "end": 332,
    "start": 331,
+   "kind": "theorem"
+  },
+  "Real.hasDerivAt_sinh": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/DerivHyp.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp",
+   "line": 311,
+   "end": 312,
+   "start": 311,
+   "kind": "theorem"
+  },
+  "Real.hasSum_cos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+   "line": 100,
+   "end": 102,
+   "start": 99,
    "kind": "theorem"
   },
   "Real.hasSum_pow_div_log_of_abs_lt_one": {
@@ -129492,12 +130244,68 @@
    "start": 76,
    "kind": "theorem"
   },
+  "Real.log_le_sub_one_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+   "line": 309,
+   "end": 312,
+   "start": 309,
+   "kind": "theorem"
+  },
   "Real.log_mul": {
    "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Log.Basic",
    "line": 135,
    "end": 137,
    "start": 134,
+   "kind": "theorem"
+  },
+  "Real.log_rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+   "line": 494,
+   "end": 496,
+   "start": 491,
+   "kind": "theorem"
+  },
+  "Real.logb": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+   "line": 47,
+   "end": 48,
+   "start": 44,
+   "kind": "def"
+  },
+  "Real.logb_mul": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+   "line": 88,
+   "end": 89,
+   "start": 88,
+   "kind": "theorem"
+  },
+  "Real.logb_rpow": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+   "line": 137,
+   "end": 139,
+   "start": 136,
+   "kind": "theorem"
+  },
+  "Real.logb_rpow_eq_mul_logb_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+   "line": 125,
+   "end": 126,
+   "start": 125,
+   "kind": "theorem"
+  },
+  "Real.lt_tan": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+   "line": 185,
+   "end": 214,
+   "start": 181,
    "kind": "theorem"
   },
   "Real.lyapunov_inequality_of_nonneg": {
@@ -129539,6 +130347,14 @@
    "end": 156,
    "start": 155,
    "kind": "lemma"
+  },
+  "Real.mul_lt_sin": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+   "line": 74,
+   "end": 77,
+   "start": 74,
+   "kind": "theorem"
   },
   "Real.mul_rpow": {
    "file": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
@@ -129636,6 +130452,22 @@
    "start": 87,
    "kind": "theorem"
   },
+  "Real.one_sub_inv_le_log_of_pos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+   "line": 314,
+   "end": 315,
+   "start": 314,
+   "kind": "lemma"
+  },
+  "Real.one_sub_sq_div_two_lt_cos": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+   "line": 120,
+   "end": 123,
+   "start": 120,
+   "kind": "lemma"
+  },
   "Real.pi_pos": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
@@ -129732,12 +130564,60 @@
    "start": 633,
    "kind": "theorem"
   },
+  "Real.sin_add_pi_div_two": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 462,
+   "end": 462,
+   "start": 462,
+   "kind": "theorem"
+  },
+  "Real.sin_add_sin": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 655,
+   "end": 656,
+   "start": 655,
+   "kind": "theorem"
+  },
+  "Real.sin_antiperiodic": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 231,
+   "end": 231,
+   "start": 231,
+   "kind": "theorem"
+  },
   "Real.sin_eq_sqrt_one_sub_cos_sq": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
    "line": 493,
    "end": 495,
    "start": 493,
+   "kind": "theorem"
+  },
+  "Real.sin_eq_zero_iff": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 526,
+   "end": 534,
+   "start": 526,
+   "kind": "theorem"
+  },
+  "Real.sin_gt_sub_cube": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+   "line": 151,
+   "end": 160,
+   "start": 148,
+   "kind": "theorem"
+  },
+  "Real.sin_lt": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+   "line": 44,
+   "end": 54,
+   "start": 43,
    "kind": "theorem"
   },
   "Real.sin_neg": {
@@ -129748,12 +130628,28 @@
    "start": 630,
    "kind": "theorem"
   },
+  "Real.sin_periodic": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 233,
+   "end": 234,
+   "start": 233,
+   "kind": "theorem"
+  },
   "Real.sin_pi": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
    "line": 217,
    "end": 218,
    "start": 216,
+   "kind": "theorem"
+  },
+  "Real.sin_pi_div_six": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+   "line": 817,
+   "end": 820,
+   "start": 815,
    "kind": "theorem"
   },
   "Real.sin_pi_sub": {
@@ -129786,6 +130682,46 @@
    "line": 658,
    "end": 659,
    "start": 658,
+   "kind": "theorem"
+  },
+  "Real.sin_two_mul": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 743,
+   "end": 744,
+   "start": 743,
+   "kind": "theorem"
+  },
+  "Real.sinh": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 101,
+   "end": 102,
+   "start": 99,
+   "kind": "def"
+  },
+  "Real.sinh_add": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 798,
+   "end": 799,
+   "start": 798,
+   "kind": "theorem"
+  },
+  "Real.sinh_bijective": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Arsinh.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Arsinh",
+   "line": 91,
+   "end": 92,
+   "start": 90,
+   "kind": "theorem"
+  },
+  "Real.sinh_eq": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 789,
+   "end": 790,
+   "start": 788,
    "kind": "theorem"
   },
   "Real.smoothTransition": {
@@ -129884,12 +130820,84 @@
    "start": 313,
    "kind": "theorem"
   },
+  "Real.tan": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 91,
+   "end": 92,
+   "start": 89,
+   "kind": "def"
+  },
+  "Real.tanOrderIso": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 115,
+   "end": 117,
+   "start": 114,
+   "kind": "def"
+  },
+  "Real.tanh": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 113,
+   "end": 114,
+   "start": 110,
+   "kind": "def"
+  },
+  "Real.tanh_bijOn": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Artanh.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Artanh",
+   "line": 166,
+   "end": 166,
+   "start": 166,
+   "kind": "theorem"
+  },
+  "Real.tanh_eq": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 831,
+   "end": 832,
+   "start": 830,
+   "kind": "theorem"
+  },
+  "Real.tendsto_arctan_atBot": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 195,
+   "end": 196,
+   "start": 195,
+   "kind": "theorem"
+  },
+  "Real.tendsto_arctan_atTop": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan",
+   "line": 192,
+   "end": 193,
+   "start": 192,
+   "kind": "theorem"
+  },
   "Real.tendsto_euler_sin_prod": {
    "file": "Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean",
    "module": "Mathlib.Analysis.SpecialFunctions.Trigonometric.EulerSineProd",
    "line": 299,
    "end": 310,
    "start": 298,
+   "kind": "theorem"
+  },
+  "Real.tendsto_exp_atBot": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exp",
+   "line": 234,
+   "end": 236,
+   "start": 234,
+   "kind": "theorem"
+  },
+  "Real.tendsto_exp_atTop": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Exp.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Exp",
+   "line": 212,
+   "end": 216,
+   "start": 211,
    "kind": "theorem"
   },
   "Real.tendsto_exp_div_pow_atTop": {
@@ -129907,6 +130915,30 @@
    "end": 210,
    "start": 206,
    "kind": "theorem"
+  },
+  "Real.tendsto_log_atTop": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+   "line": 353,
+   "end": 354,
+   "start": 352,
+   "kind": "theorem"
+  },
+  "Real.tendsto_one_add_div_pow_exp": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+   "line": 444,
+   "end": 446,
+   "start": 443,
+   "kind": "lemma"
+  },
+  "Real.tendsto_one_add_pow_exp_of_tendsto": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+   "line": 437,
+   "end": 441,
+   "start": 435,
+   "kind": "lemma"
   },
   "Real.tendsto_sum_pi_div_four": {
    "file": "Mathlib/Analysis/Real/Pi/Leibniz.lean",
@@ -129944,6 +130976,14 @@
    "line": 123,
    "end": 128,
    "start": 123,
+   "kind": "theorem"
+  },
+  "Real.two_mul_sin_mul_sin": {
+   "file": "Mathlib/Analysis/Complex/Trigonometric.lean",
+   "module": "Mathlib.Analysis.Complex.Trigonometric",
+   "line": 667,
+   "end": 669,
+   "start": 667,
    "kind": "theorem"
   },
   "Real.volume_Icc": {
@@ -140494,6 +141534,14 @@
    "start": 257,
    "kind": "theorem"
   },
+  "StrictMonoOn.orderIso": {
+   "file": "Mathlib/Order/Hom/Set.lean",
+   "module": "Mathlib.Order.Hom.Set",
+   "line": 140,
+   "end": 144,
+   "start": 138,
+   "kind": "def"
+  },
   "StrictMonoOn.strictConvexOn_of_deriv": {
    "file": "Mathlib/Analysis/Convex/Deriv.lean",
    "module": "Mathlib.Analysis.Convex.Deriv",
@@ -143759,6 +144807,30 @@
    "end": 216,
    "start": 215,
    "kind": "theorem"
+  },
+  "Summable.of_norm_bounded_eventually_nat": {
+   "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
+   "module": "Mathlib.Analysis.Normed.Group.InfiniteSum",
+   "line": 205,
+   "end": 207,
+   "start": 203,
+   "kind": "theorem"
+  },
+  "SummationFilter.conditional": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/SummationFilter.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.SummationFilter",
+   "line": 217,
+   "end": 218,
+   "start": 215,
+   "kind": "def"
+  },
+  "SummationFilter.conditional_filter_eq_map_range": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/SummationFilter.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.SummationFilter",
+   "line": 247,
+   "end": 255,
+   "start": 245,
+   "kind": "lemma"
   },
   "Sylow": {
    "file": "Mathlib/GroupTheory/Sylow.lean",
@@ -160596,6 +161668,14 @@
    "start": 123,
    "kind": "theorem"
   },
+  "cauchySeq_of_le_geometric": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 527,
+   "end": 528,
+   "start": 525,
+   "kind": "theorem"
+  },
   "cauchySeq_of_summable_dist": {
    "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
    "module": "Mathlib.Topology.Algebra.InfiniteSum.Real",
@@ -160675,6 +161755,14 @@
    "end": 101,
    "start": 99,
    "kind": "lemma"
+  },
+  "cauchy_product": {
+   "file": "Mathlib/Algebra/Order/CauSeq/BigOperators.lean",
+   "module": "Mathlib.Algebra.Order.CauSeq.BigOperators",
+   "line": 64,
+   "end": 148,
+   "start": 64,
+   "kind": "theorem"
   },
   "cfcHom": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Unital.lean",
@@ -162272,6 +163360,14 @@
    "start": 250,
    "kind": "def"
   },
+  "continuousOn_Icc_extendFrom_Ioo": {
+   "file": "Mathlib/Topology/Order/ExtendFrom.lean",
+   "module": "Mathlib.Topology.Order.ExtendFrom",
+   "line": 31,
+   "end": 42,
+   "start": 31,
+   "kind": "theorem"
+  },
   "continuousOn_cfc": {
    "file": "Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Continuity.lean",
    "module": "Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity",
@@ -163685,6 +164781,14 @@
    "start": 156,
    "kind": "theorem"
   },
+  "dist_le_of_le_geometric_of_tendsto": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 539,
+   "end": 545,
+   "start": 537,
+   "kind": "theorem"
+  },
   "dist_le_range_sum_dist": {
    "file": "Mathlib/Topology/MetricSpace/Pseudo/Basic.lean",
    "module": "Mathlib.Topology.MetricSpace.Pseudo.Basic",
@@ -164784,6 +165888,14 @@
    "start": 23,
    "kind": "theorem"
   },
+  "exists_increasing_or_nonincreasing_subseq": {
+   "file": "Mathlib/Order/OrderIsoNat.lean",
+   "module": "Mathlib.Order.OrderIsoNat",
+   "line": 188,
+   "end": 199,
+   "start": 186,
+   "kind": "theorem"
+  },
   "exists_integer_of_is_root_of_monic": {
    "file": "Mathlib/RingTheory/Polynomial/RationalRoot.lean",
    "module": "Mathlib.RingTheory.Polynomial.RationalRoot",
@@ -165233,6 +166345,14 @@
    "line": 108,
    "end": 153,
    "start": 95,
+   "kind": "theorem"
+  },
+  "exists_seq_tendsto_limsup": {
+   "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
+   "module": "Mathlib.Topology.Order.LiminfLimsup",
+   "line": 283,
+   "end": 287,
+   "start": 282,
    "kind": "theorem"
   },
   "exists_set_linearIndependent_of_isDomain": {
@@ -167062,6 +168182,22 @@
    "start": 264,
    "kind": "theorem"
   },
+  "hasProd_le": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Order",
+   "line": 57,
+   "end": 59,
+   "start": 56,
+   "kind": "theorem"
+  },
+  "hasProd_lt": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Order",
+   "line": 207,
+   "end": 212,
+   "start": 206,
+   "kind": "theorem"
+  },
   "hasProd_prod_of_ne_finset_one": {
    "file": "Mathlib/Topology/Algebra/InfiniteSum/Defs.lean",
    "module": "Mathlib.Topology.Algebra.InfiniteSum.Defs",
@@ -168090,6 +169226,37 @@
    "start": 94,
    "kind": "theorem"
   },
+  "intermediate_value_Icc": {
+   "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+   "module": "Mathlib.Topology.Order.IntermediateValue",
+   "line": 586,
+   "end": 588,
+   "start": 583,
+   "kind": "theorem",
+   "lists": [
+    [
+     "100",
+     "79",
+     "The Intermediate Value Theorem"
+    ],
+    [
+     "1000",
+     "Q245098",
+     "Intermediate value theorem"
+    ]
+   ],
+   "wikidata": [
+    "Q245098"
+   ]
+  },
+  "intermediate_value_Icc'": {
+   "file": "Mathlib/Topology/Order/IntermediateValue.lean",
+   "module": "Mathlib.Topology.Order.IntermediateValue",
+   "line": 592,
+   "end": 594,
+   "start": 590,
+   "kind": "theorem"
+  },
   "intermediate_value_univ": {
    "file": "Mathlib/Topology/Order/IntermediateValue.lean",
    "module": "Mathlib.Topology.Order.IntermediateValue",
@@ -168168,6 +169335,14 @@
    "line": 990,
    "end": 992,
    "start": 989,
+   "kind": "theorem"
+  },
+  "intervalIntegral.integral_comp_mul_deriv''": {
+   "file": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+   "module": "Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts",
+   "line": 489,
+   "end": 493,
+   "start": 485,
    "kind": "theorem"
   },
   "intervalIntegral.integral_comp_neg": {
@@ -169943,6 +171118,38 @@
    "start": 197,
    "kind": "theorem"
   },
+  "isLittleO_abs_log_rpow_rpow_nhdsGT_zero": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+   "line": 380,
+   "end": 386,
+   "start": 380,
+   "kind": "theorem"
+  },
+  "isLittleO_log_rpow_atTop": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+   "line": 355,
+   "end": 360,
+   "start": 355,
+   "kind": "theorem"
+  },
+  "isLittleO_log_rpow_rpow_atTop": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+   "line": 362,
+   "end": 378,
+   "start": 362,
+   "kind": "theorem"
+  },
+  "isLittleO_rpow_exp_pos_mul_atTop": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+   "line": 317,
+   "end": 321,
+   "start": 316,
+   "kind": "theorem"
+  },
   "isLocalHomeomorph_iff_isCoveringMap": {
    "file": "Mathlib/Topology/Covering/Basic.lean",
    "module": "Mathlib.Topology.Covering.Basic",
@@ -171523,6 +172730,14 @@
    "line": 453,
    "end": 455,
    "start": 452,
+   "kind": "theorem"
+  },
+  "le_of_tendsto_of_tendsto_of_frequently": {
+   "file": "Mathlib/Topology/Order/OrderClosed.lean",
+   "module": "Mathlib.Topology.Order.OrderClosed",
+   "line": 448,
+   "end": 450,
+   "start": 447,
    "kind": "theorem"
   },
   "le_on_closure": {
@@ -173806,6 +175021,22 @@
    "start": 256,
    "kind": "theorem"
   },
+  "multipliable_mabs_iff": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Order.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Order",
+   "line": 565,
+   "end": 575,
+   "start": 564,
+   "kind": "theorem"
+  },
+  "multipliable_nat_add_iff": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.NatInt",
+   "line": 221,
+   "end": 225,
+   "start": 220,
+   "kind": "theorem"
+  },
   "nhds": {
    "file": "Mathlib/Topology/Defs/Filter.lean",
    "module": "Mathlib.Topology.Defs.Filter",
@@ -174360,6 +175591,14 @@
    "start": 173,
    "kind": "theorem"
   },
+  "norm_tsum_le_tsum_norm": {
+   "file": "Mathlib/Analysis/Normed/Group/InfiniteSum.lean",
+   "module": "Mathlib.Analysis.Normed.Group.InfiniteSum",
+   "line": 155,
+   "end": 157,
+   "start": 153,
+   "kind": "theorem"
+  },
   "norm_withSeminorms": {
    "file": "Mathlib/Analysis/LocallyConvex/WithSeminorms.lean",
    "module": "Mathlib.Analysis.LocallyConvex.WithSeminorms",
@@ -174513,6 +175752,22 @@
    "line": 64,
    "end": 67,
    "start": 64,
+   "kind": "theorem"
+  },
+  "not_summable_of_ratio_norm_eventually_ge": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 868,
+   "end": 884,
+   "start": 868,
+   "kind": "theorem"
+  },
+  "not_summable_of_ratio_test_tendsto_gt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 886,
+   "end": 896,
+   "start": 886,
    "kind": "theorem"
   },
   "not_surjective_of_ordinal": {
@@ -174760,6 +176015,14 @@
    "end": 31,
    "start": 24,
    "kind": "def"
+  },
+  "one_add_mul_le_pow": {
+   "file": "Mathlib/Algebra/Order/Ring/Pow.lean",
+   "module": "Mathlib.Algebra.Order.Ring.Pow",
+   "line": 99,
+   "end": 100,
+   "start": 98,
+   "kind": "lemma"
   },
   "one_le_mabs": {
    "file": "Mathlib/Algebra/Order/Group/Unbundled/Abs.lean",
@@ -177553,12 +178816,60 @@
    "start": 54,
    "kind": "theorem"
   },
+  "summable_norm_sum_mul_range_of_summable_norm": {
+   "file": "Mathlib/Analysis/Normed/Ring/InfiniteSum.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.InfiniteSum",
+   "line": 130,
+   "end": 133,
+   "start": 130,
+   "kind": "theorem"
+  },
+  "summable_of_absolute_convergence_real": {
+   "file": "Mathlib/Analysis/Normed/Ring/InfiniteSum.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.InfiniteSum",
+   "line": 175,
+   "end": 180,
+   "start": 175,
+   "kind": "lemma"
+  },
+  "summable_of_isBigO_nat": {
+   "file": "Mathlib/Analysis/Asymptotics/Lemmas.lean",
+   "module": "Mathlib.Analysis.Asymptotics.Lemmas",
+   "line": 801,
+   "end": 803,
+   "start": 801,
+   "kind": "theorem"
+  },
+  "summable_of_ratio_norm_eventually_le": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 842,
+   "end": 858,
+   "start": 842,
+   "kind": "theorem"
+  },
+  "summable_of_ratio_test_tendsto_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Normed",
+   "line": 860,
+   "end": 866,
+   "start": 860,
+   "kind": "theorem"
+  },
   "summable_of_sum_le": {
    "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
    "module": "Mathlib.Topology.Algebra.InfiniteSum.Real",
    "line": 87,
    "end": 90,
    "start": 87,
+   "kind": "theorem"
+  },
+  "summable_of_sum_range_le": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.Real",
+   "line": 92,
+   "end": 96,
+   "start": 92,
    "kind": "theorem"
   },
   "summable_one_div_pow_of_le": {
@@ -177969,6 +179280,14 @@
    "start": 170,
    "kind": "lemma"
   },
+  "tendsto_atTop_ciSup": {
+   "file": "Mathlib/Topology/Order/MonotoneConvergence.lean",
+   "module": "Mathlib.Topology.Order.MonotoneConvergence",
+   "line": 121,
+   "end": 127,
+   "start": 121,
+   "kind": "theorem"
+  },
   "tendsto_atTop_isLUB": {
    "file": "Mathlib/Topology/Order/MonotoneConvergence.lean",
    "module": "Mathlib.Topology.Order.MonotoneConvergence",
@@ -178017,12 +179336,28 @@
    "start": 197,
    "kind": "theorem"
   },
+  "tendsto_exp_div_rpow_atTop": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+   "line": 124,
+   "end": 129,
+   "start": 123,
+   "kind": "theorem"
+  },
   "tendsto_extendFrom": {
    "file": "Mathlib/Topology/ExtendFrom.lean",
    "module": "Mathlib.Topology.ExtendFrom",
    "line": 48,
    "end": 50,
    "start": 46,
+   "kind": "theorem"
+  },
+  "tendsto_factorial_div_pow_self_atTop": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 673,
+   "end": 694,
+   "start": 673,
    "kind": "theorem"
   },
   "tendsto_gelfandRadius": {
@@ -178129,6 +179464,14 @@
    "start": 191,
    "kind": "theorem"
   },
+  "tendsto_of_le_liminf_of_limsup_le": {
+   "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
+   "module": "Mathlib.Topology.Order.LiminfLimsup",
+   "line": 240,
+   "end": 246,
+   "start": 237,
+   "kind": "theorem"
+  },
   "tendsto_of_liminf_eq_limsup": {
    "file": "Mathlib/Topology/Order/LiminfLimsup.lean",
    "module": "Mathlib.Topology.Order.LiminfLimsup",
@@ -178174,6 +179517,38 @@
    "line": 139,
    "end": 141,
    "start": 138,
+   "kind": "theorem"
+  },
+  "tendsto_pow_atTop_atTop_of_one_lt": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 182,
+   "end": 187,
+   "start": 182,
+   "kind": "theorem"
+  },
+  "tendsto_pow_atTop_nhds_zero_of_lt_one": {
+   "file": "Mathlib/Analysis/SpecificLimits/Basic.lean",
+   "module": "Mathlib.Analysis.SpecificLimits.Basic",
+   "line": 189,
+   "end": 198,
+   "start": 189,
+   "kind": "theorem"
+  },
+  "tendsto_prod_nat_add": {
+   "file": "Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean",
+   "module": "Mathlib.Topology.Algebra.InfiniteSum.NatInt",
+   "line": 246,
+   "end": 255,
+   "start": 242,
+   "kind": "theorem"
+  },
+  "tendsto_rpow_div": {
+   "file": "Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean",
+   "module": "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+   "line": 114,
+   "end": 116,
+   "start": 113,
    "kind": "theorem"
   },
   "tendsto_setIntegral_peak_smul_of_integrableOn_of_tendsto": {
@@ -178837,6 +180212,14 @@
    "line": 511,
    "end": 512,
    "start": 511,
+   "kind": "theorem"
+  },
+  "tsum_mul_tsum_eq_tsum_sum_range_of_summable_norm": {
+   "file": "Mathlib/Analysis/Normed/Ring/InfiniteSum.lean",
+   "module": "Mathlib.Analysis.Normed.Ring.InfiniteSum",
+   "line": 147,
+   "end": 151,
+   "start": 142,
    "kind": "theorem"
   },
   "two_mul_natCast_pentagonal": {

@@ -297,13 +297,13 @@ thm:alternating-series-remainder:
     checked: 2027-01-02
 
 thm:rearrangement-absolutely-convergent-series:
-  - decl: [summable_of_absolute_convergence_real, summable_abs_iff,
+  - decl: [summable_of_absolute_convergence_real, multipliable_mabs_iff,
       HasProd.tendsto_prod_nat, Equiv.multipliable_iff, Equiv.tprod_eq]
     match: same
     note: >-
       The first two declarations are the equivalence. By the third one the
       series converges to the sum of the family, and by the last two a bijection
-      of the index set changes neither the summability nor the sum. They are
+      of the index set changes neither the summability nor the sum. All but the first are
       stated for products, and the attribute to_additive derives the versions
       for sums.
     checked: 2027-01-02

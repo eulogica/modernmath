@@ -10,7 +10,7 @@ So it takes a little more than $14$ years. A quick estimate comes from the inequ
 
 This page contains
 \begin{itemize}
-\item the characterisation of the exponential function by its derivative, with estimates (Theorem~\ref{thm:exponential-function-real}), and the rules for the logarithm (Proposition~\ref{prop:logarithm-rules}) and for powers and logarithms with any base (Proposition~\ref{prop:exponentials-to-a-base});
+\item the characterisation of the exponential function by its derivative, with estimates (Theorem~\ref{thm:exponential-function-real}), and the rules for the logarithm (Proposition~\ref{prop:real-logarithm-rules}) and for powers and logarithms with any base (Proposition~\ref{prop:exponentials-to-a-base});
 \item the functional equations of these functions (Theorem~\ref{thm:cauchy-functional-equations}) and the comparison of their growth (Proposition~\ref{prop:growth-of-exponential-and-logarithm});
 \item the differential equation and the series of the sine and the cosine (Theorem~\ref{thm:sine-cosine-differential-equation}), the formulas for multiples, products, and sums (Proposition~\ref{prop:trigonometric-formulas}), and the periods, zeros, and special values (Theorem~\ref{thm:periods-and-values});
 \item inequalities and limits at $0$ (Proposition~\ref{prop:elementary-limits-at-zero} and Example~\ref{ex:elementary-limits}) and the length of an arc of a circle (Theorem~\ref{thm:length-of-circular-arc});
@@ -40,7 +40,7 @@ As usual, $\exp(x)$ is the sum of the series $\sum_{n=0}^\infty\frac{x^n}{n!}$ f
 
 By (2) with $x=\frac1n$ and $e=(e^{1/n})^n$ we have $\bigl(1+\frac1n\bigr)^n<e<\bigl(1+\frac1{n-1}\bigr)^n$ for every integer $n\geq2$. For $n=10$ this gives $2.59<e<2.87$. The partial sums of the series are much better: $1+1+\frac12+\frac16+\frac1{24}+\frac1{120}=2.7166\ldots$, and $e=2.71828\ldots$
 
-\begin{proposition}[Rules for the logarithm]\label{prop:logarithm-rules}
+\begin{proposition}[Rules for the logarithm]\label{prop:real-logarithm-rules}
 \uses{prop:exponential-logarithm-powers}
 \origin{\cite[Chapter~8, The exponential and logarithmic functions]{Rudin1976} for item (1); \cite[\S\S197--198 and Examples~LXXXII, 1]{Hardy1921} for item (1) without powers and for item (2) with $x>1$}
 \begin{enumerate}
@@ -63,7 +63,7 @@ By (2) with $x=\frac1n$ and $e=(e^{1/n})^n$ we have $\bigl(1+\frac1n\bigr)^n<e<\
 \end{proof}
 
 \begin{proposition}[Exponentials and logarithms to a base]\label{prop:exponentials-to-a-base}
-\uses{prop:exponential-logarithm-powers, prop:logarithm-rules}
+\uses{prop:exponential-logarithm-powers, prop:real-logarithm-rules}
 \origin{\cite[\S\S207 and~210]{Hardy1921} for item (1) and the last formula in item (3) with $a=e$}
 Let $a>0$ and $a\neq1$.
 \begin{enumerate}
@@ -79,7 +79,7 @@ Let $a>0$ and $a\neq1$.
 
 (2) We have $y=e^{x\log a}$ if and only if $\log y=x\log a$.
 
-(3) The first two formulas follow from Proposition~\ref{prop:logarithm-rules}~(1) by division by $\log a$, and $\frac{\log_ay}{\log_ab}=\frac{\log y}{\log b}$.
+(3) The first two formulas follow from Proposition~\ref{prop:real-logarithm-rules}~(1) by division by $\log a$, and $\frac{\log_ay}{\log_ab}=\frac{\log y}{\log b}$.
 \end{proof}
 
 For example, $2^{10}=1024>10^3$ and $2^{13}=8192<10^4$, so $\frac3{10}<\log_{10}2<\frac4{13}$. An integer $N\geq1$ has $k$ decimal digits if and only if $10^{k-1}\leq N<10^k$, that is, $k-1\leq\log_{10}N<k$. Since $30<100\log_{10}2<30.8$, the number $2^{100}$ has $31$ digits.
@@ -96,7 +96,7 @@ For example, $2^{10}=1024>10^3$ and $2^{13}=8192<10^4$, so $\frac3{10}<\log_{10}
 \end{theorem}
 
 \begin{proof}
-\uses{prop:rationals-irrationals-dense, prop:logarithm-rules, thm:continuous-functions-rules}
+\uses{prop:rationals-irrationals-dense, prop:real-logarithm-rules, thm:continuous-functions-rules}
 (1) Let $c=f(1)$ and $k(x)=f(x)-cx$. Then $k(x+y)=k(x)+k(y)$ for all $x$ and $y$. So $k(0)=0$, $k(-x)=-k(x)$, and $k(mx)=mk(x)$ for $m\in\mathbb{Z}$. If $r=\frac mn$ with $m,n\in\mathbb{Z}$ and $n\geq1$, then $nk(r)=k(m)=mk(1)=0$. So $k(r)=0$ for every rational number $r$. Let $f$ be bounded above on $[u,v]$ with $u<v$. Then $k$ is bounded above on $[u,v]$ too, by a number $M$. Let $x\in\mathbb{R}$ and let $n\geq1$ be an integer. By Proposition~\ref{prop:rationals-irrationals-dense} there is a rational number $r$ with $u\leq nx+r\leq v$. So
 \[
 nk(x)=k(nx)+k(r)=k(nx+r)\leq M,
@@ -128,7 +128,7 @@ Let $a$ and $b$ be positive real numbers.
 \end{proposition}
 
 \begin{proof}
-\uses{thm:exponential-function-real, prop:logarithm-rules, prop:rules-for-function-limits}
+\uses{thm:exponential-function-real, prop:real-logarithm-rules, prop:rules-for-function-limits}
 (1) Let $c=\frac a{2b}$. For $x>0$ we have $e^{cx}>1+cx>cx$ by Theorem~\ref{thm:exponential-function-real}~(2), and so $e^{ax}=(e^{cx})^{2b}>(cx)^{2b}$. Hence $\frac{e^{ax}}{x^b}>c^{2b}x^b$, and $x^b\to\infty$ as $x\to\infty$, because $x^b>K$ for $x>K^{1/b}$ and every $K>0$.
 
 (2) For $x=e^t$ with $t>0$ we have $\frac{(\log x)^b}{x^a}=\frac{t^b}{e^{at}}$, and $t=\log x\to\infty$ as $x\to\infty$. So the claim follows from (1).

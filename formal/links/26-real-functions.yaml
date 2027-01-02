@@ -2133,7 +2133,7 @@ thm:cauchy-criterion-sequences:
     checked: 2027-01-02
 
 prop:limsup-sequences:
-  - decl: [Filter.limsup_eq_iInf_iSup_of_nat, isGreatest_mapClusterPt_limsup, Filter.exists_seq_tendsto_limsup, tendsto_of_le_liminf_of_limsup_le, Filter.Tendsto.limsup_eq, Filter.limsup_le_limsup]
+  - decl: [Filter.limsup_eq_iInf_iSup_of_nat, isGreatest_mapClusterPt_limsup, exists_seq_tendsto_limsup, tendsto_of_le_liminf_of_limsup_le, Filter.Tendsto.limsup_eq, Filter.limsup_le_limsup]
     match: partial
     note: >-
       The definition, and items (2)--(4) for filters, where the limits of subsequences are replaced by
@@ -2293,7 +2293,7 @@ thm:exponential-function-real:
       differential equations (ODE_solution_unique).
     checked: 2027-01-02
 
-prop:logarithm-rules:
+prop:real-logarithm-rules:
   - decl: [Real.log_mul, Real.log_rpow, Real.tendsto_log_atTop, Real.one_sub_inv_le_log_of_pos, Real.log_le_sub_one_of_pos, Real.hasDerivAt_log]
     match: partial
     note: >-

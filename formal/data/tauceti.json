@@ -1014,6 +1014,22 @@
    "start": 132,
    "kind": "theorem"
   },
+  "AntitoneOn.antitoneOn_sum_Ioc_sub_integral": {
+   "file": "TauCeti/Analysis/SumIntegralComparisons.lean",
+   "module": "TauCeti.Analysis.SumIntegralComparisons",
+   "line": 245,
+   "end": 255,
+   "start": 243,
+   "kind": "theorem"
+  },
+  "AntitoneOn.exists_tendsto_sum_Ioc_sub_integral": {
+   "file": "TauCeti/Analysis/SumIntegralComparisons.lean",
+   "module": "TauCeti.Analysis.SumIntegralComparisons",
+   "line": 286,
+   "end": 304,
+   "start": 284,
+   "kind": "theorem"
+  },
   "ApproximatesLinearOn.exists_eq_zero_of_two_mul_norm_le": {
    "file": "TauCeti/Analysis/Calculus/ApproximatesLinearOn/Basic.lean",
    "module": "TauCeti.Analysis.Calculus.ApproximatesLinearOn.Basic",
@@ -44484,6 +44500,14 @@
    "start": 54,
    "kind": "structure"
   },
+  "TauCeti.NewtonTypeMethodsAndAlgorithmicDifferentiation.exists_bisection_root": {
+   "file": "TauCeti/Analysis/NonlinearEquations/Bisection.lean",
+   "module": "TauCeti.Analysis.NonlinearEquations.Bisection",
+   "line": 132,
+   "end": 166,
+   "start": 128,
+   "kind": "theorem"
+  },
   "TauCeti.NodeAlgebra.comap_branchConductor_eq_jacobianIdeal": {
    "file": "TauCeti/RingTheory/Node/Conductor.lean",
    "module": "TauCeti.RingTheory.Node.Conductor",
@@ -67393,6 +67417,14 @@
    "line": 96,
    "end": 111,
    "start": 93,
+   "kind": "theorem"
+  },
+  "TauCeti.isLittleO_sum_range_sub": {
+   "file": "TauCeti/Analysis/Asymptotics/Sum/Telescoping.lean",
+   "module": "TauCeti.Analysis.Asymptotics.Sum.Telescoping",
+   "line": 34,
+   "end": 62,
+   "start": 31,
    "kind": "theorem"
   },
   "TauCeti.isLocalDiffeomorphAt_circleExp": {

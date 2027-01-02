@@ -11,7 +11,7 @@ So it takes a little more than $14$ years. A quick estimate comes from the inequ
 
 This page contains
 
-* the characterisation of the exponential function by its derivative, with estimates ({prf:ref}`thm-exponential-function-real`), and the rules for the logarithm ({prf:ref}`prop-logarithm-rules`) and for powers and logarithms with any base ({prf:ref}`prop-exponentials-to-a-base`);
+* the characterisation of the exponential function by its derivative, with estimates ({prf:ref}`thm-exponential-function-real`), and the rules for the logarithm ({prf:ref}`prop-real-logarithm-rules`) and for powers and logarithms with any base ({prf:ref}`prop-exponentials-to-a-base`);
 * the functional equations of these functions ({prf:ref}`thm-cauchy-functional-equations`) and the comparison of their growth ({prf:ref}`prop-growth-of-exponential-and-logarithm`);
 * the differential equation and the series of the sine and the cosine ({prf:ref}`thm-sine-cosine-differential-equation`), the formulas for multiples, products, and sums ({prf:ref}`prop-trigonometric-formulas`), and the periods, zeros, and special values ({prf:ref}`thm-periods-and-values`);
 * inequalities and limits at $0$ ({prf:ref}`prop-elementary-limits-at-zero` and {prf:ref}`ex-elementary-limits`) and the length of an arc of a circle ({prf:ref}`thm-length-of-circular-arc`);
@@ -39,7 +39,7 @@ As usual, $\exp(x)$ is the sum of the series $\sum_{n=0}^\infty\frac{x^n}{n!}$ f
 By (2) with $x=\frac1n$ and $e=(e^{1/n})^n$ we have $\bigl(1+\frac1n\bigr)^n<e<\bigl(1+\frac1{n-1}\bigr)^n$ for every integer $n\geq2$. For $n=10$ this gives $2.59<e<2.87$. The partial sums of the series are much better: $1+1+\frac12+\frac16+\frac1{24}+\frac1{120}=2.7166\ldots$, and $e=2.71828\ldots$
 
 :::{prf:proposition} Rules for the logarithm
-:label: prop-logarithm-rules
+:label: prop-real-logarithm-rules
 
 1. The logarithm is a strictly increasing bijection from $(0,\infty)$ onto $\mathbb{R}$, with $\log1=0$ and $\log e=1$. We have $\log x\to\infty$ as $x\to\infty$, and $\log x\to-\infty$ as $x\to0$. For $x,y>0$ and $p\in\mathbb{R}$
 $$
@@ -74,7 +74,7 @@ Let $a>0$ and $a\neq1$.
 
 (2) We have $y=e^{x\log a}$ if and only if $\log y=x\log a$.
 
-(3) The first two formulas follow from {prf:ref}`prop-logarithm-rules` (1) by division by $\log a$, and $\frac{\log_ay}{\log_ab}=\frac{\log y}{\log b}$.
+(3) The first two formulas follow from {prf:ref}`prop-real-logarithm-rules` (1) by division by $\log a$, and $\frac{\log_ay}{\log_ab}=\frac{\log y}{\log b}$.
 :::
 
 For example, $2^{10}=1024>10^3$ and $2^{13}=8192<10^4$, so $\frac3{10}<\log_{10}2<\frac4{13}$. An integer $N\geq1$ has $k$ decimal digits if and only if $10^{k-1}\leq N<10^k$, that is, $k-1\leq\log_{10}N<k$. Since $30<100\log_{10}2<30.8$, the number $2^{100}$ has $31$ digits.
