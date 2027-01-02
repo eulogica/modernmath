@@ -27,11 +27,14 @@
   .bar { display:flex; flex-wrap:wrap; gap:.4rem .9rem; align-items:center; padding:.5rem 1rem; border-bottom:1px solid var(--rule); }
   label { color:var(--soft); cursor:pointer; white-space:nowrap; }
   input[type=search] { font:inherit; padding:.2rem .45rem; border:1px solid var(--rule); border-radius:5px; background:var(--panel); color:var(--ink); width:19rem; max-width:100%; }
-  button.b { font:inherit; color:var(--ink); background:var(--panel); border:1px solid var(--rule); border-radius:5px; padding:.15rem .5rem; cursor:pointer; }
+  button.b, select { font:inherit; color:var(--ink); background:var(--panel); border:1px solid var(--rule); border-radius:5px; padding:.15rem .5rem; cursor:pointer; }
+  select:disabled { color:var(--soft); cursor:default; }
+  :focus-visible { outline:2px solid var(--hi); outline-offset:2px; }
+  #map:focus-visible, aside:focus-visible { outline-offset:-3px; }
   main { display:grid; grid-template-columns: 1fr 23rem; flex:1; min-height: 420px; }
   #wrap { position:relative; overflow:hidden; }
   svg#map { width:100%; height:100%; display:block; cursor:grab; user-select:none; touch-action:none; }
-  aside { border-left:1px solid var(--rule); background:var(--panel); overflow:auto; padding:.8rem 1rem 1.5rem; }
+  aside { border-left:1px solid var(--rule); background:var(--panel); overflow:auto; overflow-wrap:anywhere; padding:.8rem 1rem 1.5rem; }
   aside h2 { font-size:1.02rem; margin:.1rem 0 .3rem; }
   aside h3 { font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; color:var(--soft); margin:1rem 0 .3rem; }
   aside ul { list-style:none; padding:0; margin:0; }
@@ -62,7 +65,10 @@
   .star { fill:var(--bg); fill-opacity:.55; stroke:var(--ink); stroke-width:1.3; vector-effect:non-scaling-stroke; cursor:pointer; }
   .link { fill:none; stroke-width:1.4; vector-effect:non-scaling-stroke; opacity:.8; }
   .link.down { stroke:var(--hi); } .link.up { stroke:var(--hi2); }
-  text { fill:var(--ink); paint-order:stroke; stroke:var(--bg); stroke-width:3px; stroke-linejoin:round; }
+  .link.P { stroke-dasharray:5 4; }
+  .link.B { stroke-width:4; }
+  .link.split { stroke:var(--bg); opacity:1; pointer-events:none; }
+  text { fill:var(--ink); paint-order:stroke; stroke:var(--bg); stroke-linejoin:round; }
   text.area { font-weight:650; cursor:pointer; }
   text.subl, text.ringl { fill:var(--soft); }
   text.subl { cursor:pointer; }
@@ -86,12 +92,18 @@
 <div class="bar">
   <input type="search" id="q" placeholder="Search ModernMath (/)" aria-label="Search ModernMath: statements, pages, areas, and classes of MSC2020">
   <label><input type="checkbox" id="rems" checked> remarks and examples</label>
-  <label><input type="checkbox" id="closure"> everything the selection rests on</label>
+  <label>Highlight
+    <select id="closure">
+      <option value="direct">Selection and direct links</option>
+      <option value="all">All prerequisites</option>
+      <option value="work">Remaining formalisation</option>
+    </select>
+  </label>
   <button class="b" id="home" type="button">Whole atlas</button>
 </div>
 <main>
   <div id="wrap">
-    <svg id="map" role="img" aria-label="Atlas of ModernMath">
+    <svg id="map" role="img" tabindex="0" aria-label="Atlas of ModernMath. Arrow keys pan, plus and minus zoom, Home fits. Use search or the list after the map to select.">
       <g id="world">
         <g id="bg"></g><g id="links"></g><g id="dots"></g><g id="stars"></g>
         <g id="subls"></g><g id="entls"></g><g id="stls"></g><g id="areals"></g>
@@ -100,7 +112,7 @@
     <div id="tip"></div>
     <div class="zoom"><button class="b" id="fit" type="button" title="Fit the selection">Fit</button><button class="b" id="zin" type="button" aria-label="Zoom in">+</button><button class="b" id="zout" type="button" aria-label="Zoom out">−</button></div>
   </div>
-  <aside id="side" aria-live="polite"></aside>
+  <aside id="side" tabindex="-1" aria-live="polite"></aside>
 </main>
 <script src="../search/search.js"></script>
 <script>
@@ -114,6 +126,8 @@ const MATCH = {same:"formalised", general:"formalised in greater generality", pa
 const GROUP = {1:"not yet reviewed by a person", 2:"reviewed by a person"};
 const ST = DATA.statements, EN = DATA.entries, AR = DATA.areas, SB = DATA.subs;
 const byLabel = new Map(ST.map((s, i) => [s.id, i]));
+const byTag = new Map();
+ST.forEach((s, i) => { if (s.g) byTag.set(s.g, i); });
 const byStem = new Map(EN.map((e, i) => [e.stem, i]));
 const users = ST.map(() => []);
 ST.forEach((s, i) => s.u.forEach(j => users[j].push(i)));
@@ -163,15 +177,9 @@ const stars = d3.select("#stars").selectAll("circle").data(EN).join("circle")
   .on("mouseout", untip);
 
 function side(x) { return x >= 0 ? "start" : "end"; }
-// An area's name, in lines of at most 22 characters, outside the rim of its sector.
-function wrap(t, n = 22) {
-  const out = [];
-  for (const w of t.split(" ")) { if (out.length && (out[out.length - 1] + " " + w).length <= n) out[out.length - 1] += " " + w; else out.push(w); }
-  return out;
-}
 const areals = d3.select("#areals").selectAll("text").data(AR).join("text").attr("class", "area")
   .attr("text-anchor", a => { const m = (a.a0 + a.a1) / 2; return m < 12 || m > 348 || Math.abs(m - 180) < 12 ? "middle" : side(Math.sin(m * Math.PI / 180)); })
-  .each(function (a) { d3.select(this).append("title").text(`${a.code} ${a.title}`); }).on("click", (ev, a) => { ev.stopPropagation(); go("area=" + a.slug); });
+  .each(function (a) { d3.select(this).append("tspan"); d3.select(this).append("title").text(`${a.code} ${a.title}`); }).on("click", (ev, a) => { ev.stopPropagation(); go("area=" + a.slug); });
 const subls = d3.select("#subls").selectAll("text").data(SB).join("text").attr("class", "subl")
   .attr("text-anchor", s => side(Math.sin((s.a0 + s.a1) / 2 * Math.PI / 180)))
   .text(s => s.code).on("click", (ev, s) => { ev.stopPropagation(); go("msc=" + s.code); });
@@ -192,65 +200,98 @@ function scaleMarks() {
   dots.attr("r", s => SIZE[s.k] * g);
   stars.attr("r", e => e.z * g);
   const fs = px => px / K;
-  areals.attr("font-size", fs(14)).each(function (a) {
-    const m = (a.a0 + a.a1) / 2, [x, y] = pt(R10 + 14 / K, m), c = Math.cos(m * Math.PI / 180);
-    const spans = d3.select(this).selectAll("tspan"), n = spans.size(), lh = 17 / K;
-    const y0 = c > 0.5 ? y - (n - 1) * lh - 2 / K : c < -0.5 ? y + 13 / K : y - (n - 1) * lh / 2 + 5 / K;
-    spans.attr("x", x).attr("y", (d, i) => y0 + i * lh);
-  });
-  subls.attr("font-size", fs(11.5)).each(function (s) {
-    const [x, y] = pt(s.r + 6 / K, (s.a0 + s.a1) / 2);
-    d3.select(this).attr("x", x).attr("y", y + 4 / K);
-  });
-  entls.attr("font-size", fs(11)).attr("x", e => e.x + (e.x >= 0 ? 1 : -1) * (e.z * g + 4 / K));
-  stls.selectAll("text").attr("font-size", fs(10.5)).attr("x", d => d.x + (d.x >= 0 ? 1 : -1) * (SIZE[d.k] * g + 3 / K));
-  ringls.attr("font-size", fs(10.5)).attr("x", 4 / K).attr("y", d => -DATA.rings[d] - 3 / K);
-  sunl.attr("font-size", fs(11)).attr("y", -SUN - 4 / K);
   const rel = K / K0;
   svg.classed("lod1", rel >= 1.7);
-  layoutLabels(rel >= 4.5);
+  areals.attr("font-size", fs(14));
+  subls.attr("font-size", fs(11.5));
+  entls.attr("font-size", fs(11));
+  stls.selectAll("text").attr("font-size", fs(10.5));
+  ringls.attr("font-size", fs(10.5));
+  sunl.attr("font-size", fs(11));
+  layoutLabels(rel);
   svg.selectAll("text").attr("stroke-width", 3 / K);
 }
-// The names of statements and pages, placed so that they do not overlap: each tries a
-// few heights beside its dot, and is left out if none is free. The selection goes first.
-const LW = (t, px) => t.length * px * 0.56 + 4;
-function layoutLabels(lod2) {
-  const g = 1.15 / Math.sqrt(K), boxes = [], items = [];
-  const free = b => !boxes.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
-  stls.selectAll("text").each(function (d) {
-    items.push({node: this, x: d.x * K, y: d.y * K, r: SIZE[d.k] * g * K + 3, w: LW(this.textContent, 10.5), h: 11, pri: d.id === focusId ? 0 : 1});
+
+// Measure in screen pixels. All label types share one set of occupied rectangles.
+const measure = document.createElement("canvas").getContext("2d");
+const family = getComputedStyle($("map")).fontFamily;
+const widths = new Map();
+function LW(text, size, weight = 400) {
+  const key = `${weight} ${size} ${text}`;
+  if (!widths.has(key)) {
+    measure.font = `${weight} ${size}px ${family}`;
+    widths.set(key, Math.ceil(measure.measureText(text).width) + 6);
+  }
+  return widths.get(key);
+}
+function labelSpace(width, height, reserved) {
+  const boxes = [reserved];
+  return (x, y, anchor, w, h) => {
+    const left = x - (anchor === "middle" ? w / 2 : anchor === "end" ? w - 3 : 3);
+    const right = left + w, top = y - h / 2, bottom = y + h / 2;
+    if (left < 0 || top < 0 || right > width || bottom > height) return false;
+    if (boxes.some(b => left < b[2] && right > b[0] && top < b[3] && bottom > b[1])) return false;
+    boxes.push([left, top, right, bottom]);
+    return true;
+  };
+}
+function layoutLabels(rel) {
+  const {x: tx, y: ty} = d3.zoomTransform(svg.node());
+  const controls = document.querySelector(".zoom");
+  const take = labelSpace(W, H, [controls.offsetLeft - 4, controls.offsetTop - 4, W, H]);
+  function place(node, x, y, width, size, offsets = [0]) {
+    const anchor = node.getAttribute("text-anchor");
+    for (const dy of offsets) {
+      if (take(tx + x, ty + y + dy, anchor, width, size * 1.4 + 4)) {
+        node.setAttribute("x", x / K);
+        node.setAttribute("y", (y + dy + size * 0.35) / K);
+        node.style.display = "";
+        return true;
+      }
+    }
+    node.style.display = "none";
+    return false;
+  }
+  const g = 1.15 * Math.sqrt(K), items = [];
+  function add(node, d, radius, size, text, priority) {
+    const x = d.x * K + (d.x < 0 ? -1 : 1) * (radius * g + 4), y = d.y * K;
+    node.style.display = "none";
+    if (tx + x < 0 || tx + x > W || ty + y < -42 || ty + y > H + 42) return;
+    items.push({node, x, y, w: LW(text, size), size, priority});
+  }
+  stls.selectAll("text").each(function (s) {
+    add(this, s, SIZE[s.k], 10.5, this.textContent, s.id === focusId ? 0 : 1);
   });
   entls.each(function (e, i) {
-    const show = svg.classed("sel") ? onE.has(i) : lod2;
-    this.style.display = show ? "" : "none";
-    if (show) items.push({node: this, x: e.x * K, y: e.y * K, r: e.z * g * K + 4, w: LW(e.t, 11), h: 12, pri: i === focusE ? 0 : 2});
+    if (svg.classed("sel") ? onE.has(i) : rel >= 4.5) add(this, e, e.z, 11, e.t, i === focusE ? 0 : 2);
+    else this.style.display = "none";
   });
-  items.sort((a, b) => a.pri - b.pri || a.y - b.y);
-  for (const it of items) {
-    const end = it.x < 0, x0 = end ? it.x - it.r - it.w : it.x + it.r, x1 = x0 + it.w;
-    let placed = false;
-    for (const off of [0, -13, 13, -26, 26, -39, 39]) {
-      const b = [x0, it.y + off - it.h + 3, x1, it.y + off + 3];
-      if (free(b)) { boxes.push(b); it.node.setAttribute("y", (it.y + off + 4) / K); it.node.style.display = ""; placed = true; break; }
-    }
-    if (!placed) it.node.style.display = "none";
-  }
-}
-// On a narrow screen the areas are named by their codes, which fit around the map.
-let narrow = null;
-function areaNames() {
-  if (narrow === (W < 640)) return;
-  narrow = W < 640;
+  items.sort((a, b) => a.priority - b.priority || a.y - b.y);
+  for (const it of items) place(it.node, it.x, it.y, it.w, it.size, [0, -14, 14, -28, 28, -42, 42]);
+
+  // Fall back to the MSC code, then omit a crowded label. The complete names
+  // remain in the overview list at every viewport size.
   areals.each(function (a) {
-    const t = d3.select(this);
-    t.selectAll("tspan").remove();
-    (narrow ? [a.code] : wrap(a.title)).forEach(l => t.append("tspan").text(l));
+    const [x, y] = pt(R10 * K + 16, (a.a0 + a.a1) / 2);
+    const names = W < 640 && rel < 1.7 ? [a.code] : [a.title, a.code];
+    for (const name of names) {
+      if (place(this, x, y, LW(name, 14, 650), 14)) {
+        this.querySelector("tspan").textContent = name;
+        break;
+      }
+    }
+  });
+  place(sunl.node(), 0, -SUN * K - 9, LW(sunl.text(), 11), 11);
+  ringls.each(function (d) { place(this, 4, -DATA.rings[d] * K - 8, LW(this.textContent, 10.5), 10.5); });
+  if (rel >= 1.7) subls.each(function (s) {
+    const [x, y] = pt(s.r * K + 6, (s.a0 + s.a1) / 2);
+    place(this, x, y, LW(s.code, 11.5), 11.5);
   });
 }
 function resize() {
   const r = $("map").getBoundingClientRect();
   W = r.width || 800; H = r.height || 600;
-  areaNames();
+  const narrow = W < 640;
   // The whole atlas fits with room for the names of the areas around it.
   const room = narrow ? 54 : Math.min(170, W * 0.18);
   K0 = Math.max(0.02, Math.min((W - 2 * room) / (2 * R10), (H - 2 * (narrow ? 30 : 52)) / (2 * R10)));
@@ -261,7 +302,9 @@ function zoomTo(points, maxRel = 14, pad = 36) {
   if (!points.length) points = [[0, 0]];
   const ext = k => {
     let a = Infinity, b = -Infinity, c = Infinity, d = -Infinity;
-    for (const [x, y, w = 0] of points) {
+    for (const [x, y, labelWidth = 0] of points) {
+      // Very long titles can be omitted. The selected dots must stay in view.
+      const w = Math.min(labelWidth, W * 0.16);
       const sx = x * k, sy = y * k;
       a = Math.min(a, sx - (x < 0 ? w + 8 : 4)); b = Math.max(b, sx + (x < 0 ? 4 : w + 8));
       c = Math.min(c, sy - 10); d = Math.max(d, sy + 10);
@@ -280,8 +323,21 @@ function home() {
   const t = d3.zoomIdentity.translate(W / 2, H / 2).scale(K0);
   (reduce ? svg : svg.transition().duration(650)).call(zoom.transform, t);
 }
-$("zin").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.6);
-$("zout").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.6);
+function zoomBy(factor) {
+  (reduce ? svg : svg.transition().duration(250)).call(zoom.scaleBy, factor);
+}
+$("zin").onclick = () => zoomBy(1.6);
+$("zout").onclick = () => zoomBy(1 / 1.6);
+$("map").addEventListener("keydown", ev => {
+  if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+  const pan = {ArrowRight:[-1, 0], ArrowLeft:[1, 0], ArrowDown:[0, -1], ArrowUp:[0, 1]}[ev.key];
+  if (pan) svg.interrupt().call(zoom.translateBy, pan[0] * 48 / K, pan[1] * 48 / K);
+  else if (ev.key === "+" || ev.key === "=") zoomBy(1.6);
+  else if (ev.key === "-") zoomBy(1 / 1.6);
+  else if (ev.key === "Home") fitView();
+  else return;
+  ev.preventDefault();
+});
 $("fit").onclick = () => fitView();
 $("home").onclick = () => go("");
 
@@ -297,12 +353,26 @@ function tip(ev, htmlText) {
 function untip() { tipEl.style.display = "none"; }
 
 // ------------------------------------------------------------------ views
-// The view is kept in the address: #s=<label>, #entry=<source file or label of a page>, #area=<area>,
+// The view is kept in the address: #tag=<tag>, #s=<label>, #entry=<source file or label of a page>, #area=<area>,
 // #msc=<class of MSC2020> or #sun, so that the sites can link to a place in the atlas.
 let state = {view: "overview"}, onE = new Set(), focusId = null, focusE = -1;
-function go(h) { if (location.hash.slice(1) !== h) location.hash = h; else render(true); }
-function fromHash() {
-  const p = new URLSearchParams(location.hash.slice(1));
+function go(h) {
+  const p = new URLSearchParams(h);
+  // Prefer permanent tags for new selections. Old links still resolve by label.
+  if (p.has("s") && byLabel.has(p.get("s"))) {
+    const tag = ST[byLabel.get(p.get("s"))].g;
+    if (tag) { p.delete("s"); p.set("tag", tag); }
+  }
+  p.delete("scope"); p.delete("remarks");
+  if ($("closure").value !== "direct" && p.size && !p.has("sun")) p.set("scope", $("closure").value);
+  if (!$("rems").checked) p.set("remarks", "0");
+  const next = p.toString().replace(/^sun=(?=&|$)/, "sun");
+  if (location.hash.slice(1) !== next) location.hash = next;
+  else render(true);
+}
+function fromHash(p) {
+  const tag = (p.get("tag") || "").toUpperCase();
+  if (byTag.has(tag)) return {view: "statement", i: byTag.get(tag)};
   if (p.has("s") && byLabel.has(p.get("s"))) return {view: "statement", i: byLabel.get(p.get("s"))};
   if (p.has("entry")) {
     const e = p.get("entry"), i = byStem.has(e) ? byStem.get(e) : EN.findIndex(x => x.n === e);
@@ -324,10 +394,67 @@ function mscEntries(code) {
   EN.forEach((e, i) => { const k = e.m.findIndex(c => under(code, c)); if (k >= 0) out.push({i, primary: k === 0}); });
   return out;
 }
-function closureOf(start) {
+function closureOf(start, workOnly) {
   const seen = new Set(start), stack = [...start];
-  while (stack.length) { const x = stack.pop(); if (ST[x].z === 1) continue; for (const u of ST[x].u) if (!seen.has(u)) { seen.add(u); stack.push(u); } }
+  while (stack.length) {
+    const x = stack.pop();
+    if (workOnly && ST[x].z === 1) continue;
+    for (const u of ST[x].u) if (!seen.has(u)) { seen.add(u); stack.push(u); }
+  }
   return seen;
+}
+const contributes = i => ST[i].z !== 1 && "TPCLD".includes(ST[i].k);
+const roleOf = (input, user) => ST[user].roles[ST[user].u.indexOf(input)];
+const roleNames = {S: "statement", P: "proof", B: "statement and proof"};
+
+// Choose the same set for drawing, labelling and fitting. Hiding remarks changes
+// visibility only. All prerequisites remain reachable through them.
+function selection(state, scope, showRems) {
+  const roots = new Set(), pages = new Set(), secondary = new Set();
+  let focus = -1, page = -1;
+  if (state.view === "statement") {
+    focus = state.i;
+    roots.add(focus);
+    pages.add(ST[focus].e);
+  } else if (state.view === "sun") {
+    ST.forEach((s, i) => { if (s.z === 1) roots.add(i); });
+  } else {
+    if (state.view === "entry") pages.add(page = state.i);
+    if (state.view === "area") EN.forEach((e, i) => { if (e.a === state.i) pages.add(i); });
+    if (state.view === "msc") {
+      for (const {i, primary} of mscEntries(state.code)) {
+        pages.add(i);
+        if (!primary) secondary.add(i);
+      }
+    }
+    for (const i of pages) members[i].forEach(j => roots.add(j));
+  }
+  const on = new Set(roots), links = [];
+  if (scope === "direct" && focus >= 0) {
+    for (const i of [...ST[focus].u, ...users[focus]]) on.add(i);
+  } else if (scope !== "direct") {
+    for (const i of closureOf(roots, scope === "work")) {
+      if (scope === "all" || contributes(i)) on.add(i);
+    }
+  }
+  const visible = i => showRems || i === focus || !"RE".includes(ST[i].k);
+  for (const i of on) {
+    if (!visible(i)) on.delete(i);
+    else if (scope !== "direct") pages.add(ST[i].e);
+  }
+  // Draw just the links incident to the focus, even when the highlight extends farther.
+  if (focus >= 0) {
+    for (const u of ST[focus].u) if (on.has(u)) links.push([u, focus, "down"]);
+    if (scope === "direct") for (const v of users[focus]) if (on.has(v)) links.push([focus, v, "up"]);
+  }
+  const labels = new Set();
+  if (focus >= 0) {
+    labels.add(focus);
+    for (const [i, j] of links) { labels.add(i); labels.add(j); }
+  } else if (page >= 0 || state.view === "sun") {
+    for (const i of roots) if (on.has(i)) labels.add(i);
+  }
+  return {on, pages, secondary, focus, page, visible, links, labels};
 }
 const P = i => [ST[i].x, ST[i].y], PE = i => [EN[i].x, EN[i].y, LW(EN[i].t, 11)];
 const PS = i => [ST[i].x, ST[i].y, LW(KABBR[ST[i].k] + " " + ST[i].n, 10.5)];
@@ -337,47 +464,33 @@ function curve(a, b) {
 }
 
 function render(zoomIt) {
-  state = fromHash();
-  const showRems = $("rems").checked, closure = $("closure").checked;
-  dots.style("display", s => (!showRems && (s.k === "R" || s.k === "E")) ? "none" : null);
-  const on = new Set(), links = [], labels = new Set();
-  onE = new Set(); focusE = -1;
-  let focus = -1, zoomPts = null, msc2 = new Set();
-  if (state.view === "statement") {
-    const i = focus = state.i;
-    on.add(i); labels.add(i);
-    for (const u of ST[i].u) { on.add(u); labels.add(u); links.push([u, i, "down"]); }
-    for (const v of users[i]) { on.add(v); labels.add(v); links.push([i, v, "up"]); }
-    if (closure) for (const x of closureOf([i])) on.add(x);
-    onE.add(ST[i].e);
-    zoomPts = [...new Set([i, ...ST[i].u, ...users[i]])].map(PS);
-  } else if (state.view === "entry") {
-    const e = focusE = state.i;
-    onE.add(e);
-    for (const i of members[e]) { on.add(i); labels.add(i); }
-    if (closure) for (const x of closureOf(members[e])) on.add(x);
-    zoomPts = [...members[e].map(PS), PE(e)];
-  } else if (state.view === "area") {
-    const a = state.i;
-    EN.forEach((e, i) => { if (e.a === a) { onE.add(i); members[i].forEach(j => on.add(j)); } });
-    const A = AR[a];
-    zoomPts = [pt(SUN, A.a0), pt(SUN, A.a1), ...[...onE].map(PE), ...[...on].map(P)];
-  } else if (state.view === "msc") {
-    for (const {i, primary} of mscEntries(state.code)) { onE.add(i); if (!primary) msc2.add(i); members[i].forEach(j => on.add(j)); }
-    zoomPts = [...[...onE].map(PE), ...[...on].map(P)];
-  } else if (state.view === "sun") {
-    ST.forEach((s, i) => { if (s.z === 1) { on.add(i); labels.add(i); } });
-    zoomPts = [[-SUN - 40, -SUN - 40], [SUN + 40, SUN + 40]];
-  }
-  if (closure && on.size) [...on].forEach(i => onE.add(ST[i].e));
+  const params = new URLSearchParams(location.hash.slice(1));
+  state = fromHash(params);
+  const scope = $("closure");
+  scope.options[0].textContent = state.view === "statement" ? "Selection and direct links" : "Selection only";
+  scope.disabled = state.view === "overview" || state.view === "sun";
+  scope.value = !scope.disabled && ["all", "work"].includes(params.get("scope")) ? params.get("scope") : "direct";
+  $("rems").checked = params.get("remarks") !== "0";
+  const {on, pages, secondary, focus, page, visible, links, labels} = selection(state, scope.value, $("rems").checked);
+  onE = pages;
+  focusE = page;
+  dots.style("display", (s, i) => visible(i) ? null : "none");
+  const zoomPts = state.view === "overview" ? null :
+    [...[...onE].map(PE), ...[...on].map(i => labels.has(i) ? PS(i) : P(i))];
+  if (state.view === "sun") zoomPts.push([-SUN - 40, -SUN - 40], [SUN + 40, SUN + 40]);
   const sel = state.view !== "overview";
   svg.classed("sel", sel);
   focusId = focus >= 0 ? ST[focus].id : null;
   dots.classed("on", (s, i) => on.has(i)).classed("focus", (s, i) => i === focus);
-  stars.classed("on", (e, i) => onE.has(i)).classed("focus", (e, i) => i === focusE).classed("msc2", (e, i) => msc2.has(i));
+  stars.classed("on", (e, i) => onE.has(i)).classed("focus", (e, i) => i === focusE).classed("msc2", (e, i) => secondary.has(i));
   entls.classed("on", (e, i) => onE.has(i));
-  d3.select("#links").selectAll("path").data(links).join("path").attr("class", d => "link " + d[2]).attr("d", d => curve(ST[d[0]], ST[d[1]]));
-  const lab = state.view === "area" || state.view === "msc" ? [] : [...labels].map(i => ST[i]);
+  d3.select("#links").selectAll("path:not(.split)").data(links).join("path")
+    .attr("class", ([a, b, direction]) => `link ${direction} ${roleOf(a, b)}`)
+    .attr("d", ([a, b]) => curve(ST[a], ST[b]));
+  d3.select("#links").selectAll("path.split").data(links.filter(([a, b]) => roleOf(a, b) === "B"))
+    .join("path").attr("class", "link split").attr("aria-hidden", "true")
+    .attr("d", ([a, b]) => curve(ST[a], ST[b])).raise();
+  const lab = [...labels].map(i => ST[i]);
   stls.selectAll("text").data(lab, d => d.id).join("text").attr("class", "stl").attr("text-anchor", d => side(d.x)).text(d => `${KABBR[d.k]} ${d.n}`);
   scaleMarks();
   panel();
@@ -388,7 +501,7 @@ let lastPts = null;
 function fitView() { if (lastPts) zoomTo(lastPts, 14); else home(); }
 
 // ------------------------------------------------------------------ panel
-const sl = i => `<span><button class="lk" data-go="s=${esc(ST[i].id)}">${KNAME[ST[i].k]} ${esc(ST[i].n)}</button>${ST[i].t ? " " + esc(ST[i].t) : ""}</span><span class="d">${ST[i].d}</span>`;
+const sl = (i, role) => `<span><button class="lk" data-go="s=${esc(ST[i].id)}">${KNAME[ST[i].k]} ${esc(ST[i].n)}</button>${ST[i].t ? " " + esc(ST[i].t) : ""}${role ? ` <small class="note">(${roleNames[role]})</small>` : ""}</span><span class="d">${ST[i].d}</span>`;
 const elink = i => `<button class="lk" data-go="entry=${esc(EN[i].stem)}">Page ${esc(EN[i].n)}: ${esc(EN[i].t)}</button>`;
 const el = i => `<span>${elink(i)}</span><span class="d">${EN[i].d}</span>`;
 const mscl = c => `<button class="lk" data-go="msc=${c}">${c}</button> ${esc(DATA.msc[c] || "")}`;
@@ -406,21 +519,41 @@ function legend() {
     <span class="sw" style="background:var(--sun);box-shadow:0 0 0 1px var(--sun-e)"></span><span>the sun: what is formalised</span>
   </div>`;
 }
+function linkGroups(s) {
+  const links = s.lean || [];
+  if (!s.leanGroups) return links.map(link => [link]);
+  let end = 0;
+  return s.leanGroups.map(n => {
+    const start = end;
+    end += n;
+    return links.slice(start, end);
+  });
+}
 function coveringNames(s) {
-  const links = (s.lean || []).filter(([, src, m, g]) =>
+  const links = linkGroups(s).filter(([[, src, m, g]]) =>
     g && src !== "modernmath" && ["same", "general", "definition"].includes(m));
-  return links.map(l => esc(l[0])).join(", ") ||
+  return links.map(group => group.map(l => esc(l[0])).join(", ")).join(" · ") ||
     (s.cert && s.cert[0] === "full" ? "ModernMath certificate" : "");
 }
 function leanList(s) {
-  if (!s.lean) return "";
-  return `<h3>Formalisation</h3><ul>` + s.lean.map(([d, src, m, g, code]) => {
+  if (!s.lean && !s.cert) return "";
+  const rows = linkGroups(s).map(group => {
+    const [, src, m] = group[0];
     const info = DATA.sources[src] || {name: src, docs: ""};
-    const url = info.docs ? info.docs.replace("{decl}", encodeURIComponent(d)) : code || "";
-    const who = src === "mathlib" ? "imported from Mathlib" :
-      src === "tauceti" ? "accepted without human review by ModernMath" : GROUP[g];
-    return `<li>${url ? `<a href="${esc(url)}"><code>${esc(d)}</code></a>` : `<code>${esc(d)}</code>`} <span class="note">${esc(info.name)}, ${esc(MATCH[m] || m)}; ${g ? `${who} (group ${g} of the ledger)` : "does not certify the result"}</span></li>`;
-  }).join("") + `</ul>` + (s.cert ? `<p class="note">Certificate: ${s.cert[0] === "full" ? "in full" : "in part"}${s.cert[1] ? ", reviewed" : ", not yet reviewed"}.</p>` : "");
+    const names = group.map(([d, , , g, code]) => {
+      const url = info.docs ? info.docs.replace("{decl}", encodeURIComponent(d)) : code || "";
+      const who = src === "mathlib" ? "imported from Mathlib" :
+        src === "tauceti" ? "accepted without human review by ModernMath" : GROUP[g];
+      const name = url ? `<a href="${esc(url)}"><code>${esc(d)}</code></a>` : `<code>${esc(d)}</code>`;
+      return name + (g ? ` <span class="note">${who} (group ${g} of the ledger)</span>` : "");
+    });
+    const joint = group.length > 1 ? " jointly" : "";
+    const scope = !group[0][3] ? " · does not certify the result" : "";
+    return `<li>${esc(info.name)} · ${esc(MATCH[m] || m)}${joint}${scope}<br>${names.join("<br>")}</li>`;
+  });
+  const credit = s.cert && s.cert[0] === "full" ? "counts towards full coverage" : "counts only in part";
+  return `<h3>Formalisation</h3><ul>${rows.join("")}</ul>` + (s.cert ?
+    `<p class="note">The ModernMath certificate ${credit} in this view. ${s.cert[1] ? "Reviewed." : "Human review is pending."} See the tag page for its precise scope.</p>` : "");
 }
 function pageLink(href, text) {
   const link = document.createElement("a");
@@ -434,17 +567,19 @@ function panel() {
   if (v === "statement") {
     const s = ST[state.i], e = EN[s.e], a = AR[e.a], anchor = s.id.replace(":", "-").toLowerCase();
     const uses = [...s.u].sort((x, y) => ST[x].d - ST[y].d), used = [...users[state.i]].sort((x, y) => ST[x].d - ST[y].d);
-    const rest = closureOf([state.i]); rest.delete(state.i);
-    const open = [...rest].filter(x => ST[x].z !== 1 && "TPCLD".includes(ST[x].k)).length;
+    const ancestors = closureOf([state.i], false).size - 1;
+    const rest = closureOf([state.i], true);
+    rest.delete(state.i);
+    const open = [...rest].filter(contributes).length;
     h = `<h2>${KNAME[s.k]} ${esc(s.n)}${s.t ? " " + esc(s.t) : ""}</h2>
-      <p>${s.f ? `<span class="pill">${FLAG[s.f]}</span>` : ""}${s.z === 1 ? `<span class="pill">formalised</span>` : s.z === 0.5 ? `<span class="pill">formalised in part</span>` : ""}
+      <p>${s.f ? `<span class="pill">${FLAG[s.f]}</span>` : ""}${s.z === 1 ? `<span class="pill">distance 0</span>` : s.z === 0.5 ? `<span class="pill">formalised in part</span>` : ""}
       on ${elink(s.e)}, ${esc(a.title)}</p>
-      <p class="note">${s.z === 1 ? "In the sun: formalised, so nothing it rests on needs to be formalised for it." : workText(s.w, s.d) + `. It rests on ${open} definitions and results not yet formalised.`}</p>
-      <p class="links"><a href="${e.h}#${esc(anchor)}">Read it</a>${s.g ? pageLink(`../latex/tag/${s.g}.html`, `Tag ${s.g}`) : ""}<a href="../proof-tree/#tree=${esc(s.id)}">Proof tree</a><a href="${a.graph}#s=${esc(s.id)}">Dependency graph</a></p>
+      <p class="note">${s.z === 1 ? "The work count stops here." : workText(s.w, s.d) + "."} Across all levels it uses ${ancestors} statements. ${open} prerequisites contribute to its remaining work.</p>
+      <p class="links"><a href="${e.h}#${esc(anchor)}">Read it</a>${s.g ? pageLink(`../latex/tag/${s.g}.html`, `Tag ${s.g}`) + pageLink(`../explore/#tag=${s.g}`, "Explore") : ""}<a href="../proof-tree/#tree=${esc(s.id)}">Proof tree</a><a href="${a.graph}#s=${esc(s.id)}">Dependency graph</a></p>
       ${leanList(s)}
-      <h3>It uses (${uses.length}, in blue)</h3><ul class="rows">${uses.map(x => `<li>${sl(x)}</li>`).join("") || `<li class="note">nothing</li>`}</ul>
-      <h3>Used by (${used.length}, in orange)</h3><ul class="rows">${used.map(x => `<li>${sl(x)}</li>`).join("") || `<li class="note">nothing</li>`}</ul>
-      <p class="note">The number after each statement is its distance. Tick “everything the selection rests on” to light up all that it needs.</p>`;
+      <h3>It uses directly (${uses.length})</h3><ul class="rows">${uses.map(x => `<li>${sl(x, roleOf(x, state.i))}</li>`).join("") || `<li class="note">nothing</li>`}</ul>
+      <h3>Used directly by (${used.length})</h3><ul class="rows">${used.map(x => `<li>${sl(x, roleOf(state.i, x))}</li>`).join("") || `<li class="note">nothing</li>`}</ul>
+      <p class="note">The numbers give distances. Blue lines lead to direct prerequisites. Orange lines show direct users in the direct view. A thin line means a statement use, a dashed line a proof use, and a double line both. Uses combine all recorded proofs.</p>`;
   } else if (v === "entry") {
     const e = EN[state.i], a = AR[e.a], s = SB[e.s];
     h = `<h2>Page ${esc(e.n)}: ${esc(e.t)}</h2>
@@ -470,7 +605,7 @@ function panel() {
   } else if (v === "sun") {
     const f = ST.map((s, i) => i).filter(i => ST[i].z === 1), half = ST.map((s, i) => i).filter(i => ST[i].z === 0.5);
     h = `<h2>The sun: what is formalised</h2>
-      <p>${f.length} statements of ModernMath are formalised in full, by a matching declaration in Mathlib or Tau Ceti or by a certificate of ModernMath's own Lean proofs. Nothing they rest on needs to be formalised for them, so they lie at distance 0, in the direction of their area.</p>
+      <p>${f.length} statements have distance 0 through matching declarations in Mathlib or Tau Ceti, or a reviewed ModernMath certificate with complete coverage. Each lies in the direction of its area. Distance measures remaining work. See the tag page for evidence and review status.</p>
       <ul>${f.map(i => `<li>${sl(i)}<br><span class="note">${coveringNames(ST[i])}</span></li>`).join("")}</ul>
       ${half.length ? `<h3>Formalised in part (${half.length})</h3><p class="note">These count a half, and lie outside the sun with the rest.</p><ul class="rows">${half.map(i => `<li>${sl(i)}</li>`).join("")}</ul>` : ""}`;
   } else {
@@ -481,11 +616,23 @@ function panel() {
       <h3>How it is drawn</h3>
       <p class="note">Each area is a sector, in the order of MSC2020 clockwise from the top, and each sub-area a narrower sector in it. Each page is a ray: its statements lie along it at their distances, and the page itself at the tip.</p>
       <p class="note">The <b>remaining work</b> of a statement counts one for itself and for each definition or result it rests on, directly or through others (the <code>\\uses</code> lists of statements and proofs), that is not yet formalised, and a half for one formalised in part; the count stops at a formalised statement, since its formalisation needs nothing more. The <b>distance</b> is 10 log(1 + work) / log(1 + ${DATA.largest}), ${DATA.largest} being the largest work of a page, so the farthest page lies at 10.</p>
-      <p class="note">Click a dot, a page, an area, or a sub-area, or search above; the address keeps the view, so it can be linked to. Zoom to read the names of the sub-areas and then of the pages.</p>
-      <h3>Areas, nearest first</h3><ul class="rows">${ars.map(i => `<li><button class="lk" data-go="area=${AR[i].slug}">${esc(AR[i].title)}</button><span class="d">${AR[i].d}</span></li>`).join("")}</ul>
+      <p class="note">Choose a statement with search or a dot. The address keeps the selection and filters. To avoid overlap the map shortens names to MSC codes or hides them. Zoom for detail or use the list below.</p>
+      <p class="note">With the map focused, use the arrow keys to pan, + and − to zoom, and Home to fit. Escape returns to the whole atlas.</p>
+      <h3>Areas, nearest first</h3><ul class="rows">${ars.map(i => `<li><button class="lk" data-go="area=${AR[i].slug}">${esc(AR[i].code)} · ${esc(AR[i].title)}</button><span class="d">${AR[i].d}</span></li>`).join("")}</ul>
       <p class="note">The picture of a sun and of distances from it comes from the <a href="https://taucetiproject.org/atlas/">Tau Ceti Atlas</a>; the data and the code are ModernMath's own. Built on ${DATA.built} from commit ${DATA.commit}.</p>`;
   }
-  $("side").innerHTML = h;
+  if (!$("closure").disabled) {
+    const explanation = $("closure").value === "work"
+      ? "Remaining formalisation keeps the selection and adds only definitions and results that contribute to the count. It stops at full formal coverage."
+      : $("closure").value === "all"
+        ? "This view follows the declared uses of statements and proofs at every level, including beyond full formal coverage."
+        : "Use Highlight to compare all declared prerequisites with those contributing to remaining formalisation.";
+    h = h.replace("</h2>", `</h2><p class="note">${explanation}</p>`);
+  }
+  const side = $("side"), refocus = side.contains(document.activeElement);
+  side.innerHTML = h;
+  side.scrollTop = 0;
+  if (refocus) side.focus();
 }
 $("side").addEventListener("click", ev => { const b = ev.target.closest("[data-go]"); if (b) go(b.dataset.go); });
 
@@ -521,12 +668,13 @@ else {
     if (ev.key === "Escape") { ev.target.value = ""; panel(); }
   });
 }
-$("rems").onchange = () => render(false);
-$("closure").onchange = () => render(false);
-document.addEventListener("keydown", ev => { if (ev.key === "Escape" && document.activeElement !== $("q")) go(""); });
+$("rems").onchange = $("closure").onchange = () => go(location.hash.slice(1));
+document.addEventListener("keydown", ev => {
+  if (ev.key === "Escape" && !ev.defaultPrevented && !ev.target.closest("input, select")) go("");
+});
 
 window.addEventListener("hashchange", () => render(true));
-window.addEventListener("resize", () => { resize(); scaleMarks(); });
+window.addEventListener("resize", () => { resize(); fitView(); });
 resize();
 home();
 render(location.hash.length > 1);

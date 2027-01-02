@@ -52,14 +52,20 @@ they are assigned and counts them area by area.
 What each statement uses, in its statement or in its proof, makes up one graph
 without cycles, the *dependency graph* of ModernMath. The *proof tree* of a
 statement is everything it rests on in this graph, in whatever area, together with
-the results of other works that these statements cite with a precise locator. Three
-views draw them: the [dependency graph of each area](https://modernmath.com/depgraph/),
-which each page also shows folded under its title; the
+selected results of other works cited with a precise locator.
+The [dependency graph of each area](https://modernmath.com/depgraph/)
+appears folded under the title of each page. The
 [interactive proof tree](https://modernmath.com/proof-tree/) of the whole
-encyclopaedia, with the
-[proof trees of the main results](https://modernmath.com/proof-tree/main/); and the
-[atlas](https://modernmath.com/atlas/), which draws every statement on one map, with
+encyclopaedia includes the
+[proof trees of the main results](https://modernmath.com/proof-tree/main/). The
+[atlas](https://modernmath.com/atlas/) draws every statement on one map, with
 what is formalised at the centre.
+
+The [statement explorer](https://modernmath.com/explore/#tag=93IN) follows each
+arrow from a prerequisite to the statement that uses it. A direct use remains
+visible even if there is a longer route. Select **Reading order** to mark what
+you know, or **Impact** to see which statements may need checking if a result
+changes. Marks last until you reload or close the page.
 
 (sec-how-written)=
 ## How the pages are written and reviewed
@@ -126,6 +132,19 @@ without going through the web pages.
   sources, such as `Sources` and `Other names`, each in Markdown, with the keys of the works in
   brackets), and `text`, the statement in Markdown. What
   a statement does not have is `null`: definitions, examples, and remarks have no flag.
+
+* **Declared dependencies.** The [JSON graph](https://modernmath.com/data/graph-v2.json)
+  and [SQLite database](https://modernmath.com/data/graph-v2.sqlite) give each
+  statement by its tag. An edge records whether an input occurs in the statement
+  (`S`), proof block 1 (`P1`), proof block 2 (`P2`), or several of these. The older
+  `statements.json` omits from `proof_uses` inputs already in `uses`.
+  The [Obsidian collection](https://modernmath.com/data/statements-v2.zip)
+  gives each statement its own note and links to its prerequisites.
+  At [H0CH](https://modernmath.com/explore/#tag=H0CH), P1 proves the geometric
+  assertion and P2 proves the remaining assertions. Both are required.
+  Each route includes all its parts. Only complete alternatives count as
+  separate routes. Numbered source references and links to formal statements
+  are listed separately. A link alone does not certify a proof.
 
 To cite a page or a statement, give its tag: labels and numbers change when pages are added,
 and a tag always leads to the same page or statement.

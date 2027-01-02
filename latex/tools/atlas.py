@@ -218,10 +218,19 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
     if codes is None or titles is None:
         codes, titles = read_msc()
     st = {s["label"]: s for s in src["statements"]}
-    deps = {}
+    # site_map removes statement uses from the proof list in deps. The individual
+    # proofs retain that overlap, so we can explain each edge without counting it twice.
+    proof_uses = defaultdict(set)
+    for proof in src.get("proofs", []):
+        proof_uses[proof["target"]].update(proof["uses"])
+    deps, roles = {}, {}
     for label in st:
         d = src["deps"].get(label, {"statement": [], "proof": []})
         deps[label] = [u for u in dict.fromkeys(d["statement"] + d["proof"]) if u in st and u != label]
+        statement = set(d["statement"])
+        proof = proof_uses[label].union(d["proof"])
+        roles[label] = {u: ("P" if u not in statement else "B" if u in proof else "S")
+                        for u in deps[label]}
     count = counts(st, links, certs)
     reach = {label: closure(label, deps, count) for label in st}
     swork = {label: work_of({label}, reach[label], st, count) for label in st}
@@ -345,6 +354,7 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
         item = dict(id=label, k=KABBR.get(s["kind"], "R"), n=s["num"], t=site_map.untex(s["title"]),
                     e=entry_index[s["file"]], x=n["x"], y=n["y"], d=round(sdist[label], 2),
                     w=swork[label], u=[index[u] for u in deps[label] if u in index])
+        item["roles"] = "".join(roles[label][u] for u in deps[label] if u in index)
         if label in tags:
             item["g"] = tags[label]
         if flags.get(label):
@@ -355,6 +365,11 @@ def build(src, flags, links, certs=None, ledger=None, codes=None, titles=None, t
             item["z"] = 0.5
         if lean:
             item["lean"] = lean
+            # Keep the existing declaration tuples. A correspondence can cover
+            # the result only through the declarations taken together.
+            sizes = [len(link["decls"]) for link in links[label]]
+            if any(n > 1 for n in sizes):
+                item["leanGroups"] = sizes
         if label in certs:
             item["cert"] = list(certs[label])
         data_st.append(item)
@@ -448,12 +463,24 @@ latex/tools/atlas.py (its docstring says how every number is computed). Commit {
   statements id (label), k (kind: T theorem, P proposition, C corollary, L lemma,
              D definition, R remark, E example, J conjecture), n (number), t (title),
              e (page, as an index in entries), g (permanent tag), x, y, d, w, u (the statements it
-             uses, as indices),
+             uses, as indices), roles (one letter per index in u, S for statement,
+             P for proof, B for both, combining the declared uses of all proofs),
              f (flag: p published, q preprint, c certified), z (1 formalised, 0.5 in part),
              lean ([declaration, source, match, group of the ledger, and the
-             address of the code if the library has no documentation]), cert (coverage, reviewed)
+             address of the code if the library has no documentation]),
+             leanGroups (successive group sizes in lean, absent for singletons),
+             cert (work-count category, reviewed)
 
 Distances: 10 log(1 + work) / log(1 + {largest}), {largest} being the largest work of a page.
+The work count stops at z = 1. Only a current, fully reviewed ModernMath certificate
+with complete mathematical coverage can do this on its own. The category part
+also includes a certificate whose review is pending. See the tag for details.
+
+Link to a statement with #tag=XXXX or #s=LABEL. Other views accept #entry=STEM,
+#area=SLUG, #msc=CODE or #sun. Append &scope=all for all declared prerequisites,
+including those beyond z = 1, or &scope=work for the selection and the prerequisites
+that contribute to remaining work. The default shows direct neighbours for a statement.
+Append &remarks=0 to hide remarks and examples without breaking traversal.
 """
 
 

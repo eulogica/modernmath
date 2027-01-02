@@ -17,7 +17,7 @@ with mock.patch.object(sys, "argv", ["postprocess.py", "unused"]):
 
 class ResultCites(unittest.TestCase):
     def locators(self, tex):
-        return [loc for _, loc in postprocess.result_cites(tex)]
+        return [loc for _, loc in postprocess.result_cites(r"\source{" + tex + "}")]
 
     def test_section_signs(self):
         self.assertEqual(self.locators(r"\cite[Chapter~X, \S2, no.~5, Theorem~2]{A}"),
@@ -29,8 +29,12 @@ class ResultCites(unittest.TestCase):
         self.assertEqual(self.locators(r"\cite[Proposition~19, Th\'eor\`eme~31]{A}"),
                          ["Proposition 19, Théorème 31"])
 
-    def test_each_work_of_a_citation(self):
-        self.assertEqual(postprocess.result_cites(r"\cite[Theorem~1]{A, B}"),
+    def test_a_locator_needs_one_identifiable_work(self):
+        self.assertEqual(postprocess.result_cites(r"\source{\cite[Theorem~1]{A, B}}"), [])
+        self.assertEqual(postprocess.result_cites(r"\cite[Theorem~1]{A}"), [])
+
+    def test_explicit_locator_for_each_work(self):
+        self.assertEqual(postprocess.result_cites(r"\source{\cite[Theorem~1]{A}; \cite[Theorem~1]{B}}"),
                          [("A", "Theorem 1"), ("B", "Theorem 1")])
 
     def test_sections_and_pointers_are_left_out(self):

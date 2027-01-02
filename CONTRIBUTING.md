@@ -27,7 +27,7 @@ read the relevant conventions, and choose the rows that apply.
 | Change | What to edit and check |
 |---|---|
 | Spelling or layout | Correct shared text in both editions. A format-specific fix can stay in one. No new literature search is needed. |
-| Dependencies, source lines, or formal links | Put `\uses` and statement source lines in LaTeX. Record formal links in `formal/links/`. Check the evidence and any affected History, proof tree, or flag. |
+| Dependencies, source lines, or formal links | Put `\uses` and statement source lines in LaTeX. Record formal links in `formal/links/`. Check the [dependency rules](#recording-dependencies-and-proofs), evidence and any affected History, proof tree, or flag. |
 | Definition, result, or proof | Edit both texts. Check the exact passages, the argument, and the claims that depend on the change. Follow [Reviewing a mathematical change](AGENTS.md#reviewing-a-mathematical-change). |
 | New, moved, or split page | Check for an existing home. Follow the [MSC instructions](#the-pages-of-areas-sub-areas-and-subjects), preserve tags and old links, and test both destinations. |
 
@@ -35,6 +35,7 @@ Use one branch. [Check the change](#proposing-a-change), commit any new tags,
 and explain what changed and why. Give the passages you checked and identify
 any gap. Use the missing-source report to guide your search. Leave the
 attribution line out if you could not verify a suitable passage.
+
 
 ## What becomes public
 
@@ -166,6 +167,26 @@ To see the result, run `python3 msc/tools/pages.py _site`, then
 `python3 -m http.server -d _site`, and open <http://localhost:8000/msc/03Cxx/>.
 [AGENTS.md](AGENTS.md) ("The pages of areas, sub-areas and subjects") gives the full
 specification, with the fields of a guide and the form of an introduction.
+
+## Recording dependencies and proofs
+
+List direct inputs in `\uses` separately for the statement and for each proof.
+Repeat an input if both use it. Keep a direct use even when a longer path reaches
+the same statement. After changing a claim, use
+[Impact in the statement explorer](https://modernmath.com/explore/#tag=93IM&view=impact)
+to find its recorded users and recheck affected proofs and formal correspondences.
+
+When several proof environments prove one statement, give them distinct optional
+headings. Under the target label in [the proof register](latex/proof-groups.json),
+list the headings in source order. Copy each heading exactly and add a short
+plain-text title. Number the routes starting at 1. Put all required parts on
+the same route. A different route must prove the whole statement independently.
+For example, the geometric assertion and the remaining assertions of
+[H0CH](https://modernmath.com/explore/#tag=H0CH) belong to one route.
+
+Keep citations and formal correspondences separate from dependencies. Where
+several declarations together match a result, keep them in a single link.
+A correspondence alone does not certify a result.
 
 ## Proposing a change
 

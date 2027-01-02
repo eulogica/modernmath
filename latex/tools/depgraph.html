@@ -96,12 +96,16 @@ const KABBR = {theorem:"Thm", proposition:"Prop", corollary:"Cor", lemma:"Lem", 
 const KNAME = {theorem:"Theorem", proposition:"Proposition", corollary:"Corollary", lemma:"Lemma", definition:"Definition", remark:"Remark", example:"Example", conjecture:"Conjecture"};
 const FLAG = {published:"published (light green)", preprint:"only in preprints (orange)", certified:"certified by a proof assistant (full green)"};
 const node = Object.fromEntries(DATA.nodes.map(n => [n.id, n]));
+const byTag = new Map(DATA.nodes.filter(n => n.tag).map(n => [n.tag, n.id]));
 const entry = Object.fromEntries(DATA.entries.map(e => [e.n, e]));
 const pred = {}, succ = {}, rawKind = {};
 for (const [u, v, k] of DATA.edges) {
   (pred[v] ||= []).push(u); (succ[u] ||= []).push(v);
   const key = u + "\u0000" + v; if (rawKind[key] !== "s") rawKind[key] = k;
 }
+for (const [u, v] of DATA.both || []) rawKind[u + "\u0000" + v] = "b";
+const roles = { s: "S · statement", p: "P · proof", b: "S+P · statement and proof",
+                i: "path through hidden statements", x: "group of statements" };
 const $ = (id) => document.getElementById(id);
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 $("area").textContent = DATA.area;
@@ -117,19 +121,31 @@ const EMBED = new URLSearchParams(location.search).has("embed");
 if (EMBED) document.body.classList.add("embed");
 // The view is kept in the address: #entry=<page> (its source file, as
 // 46-functional-analysis/02-baire-principles, or its label, as 46B99.1) or #s=<label>, so
-// that a view can be linked to and the back button works.
+// that a view can be linked to. #tag=<tag> also opens a statement.
+const checks = ["defs", "rems", "implied"];
+const defaults = { dir: "down", depth: "2" };
 function fromHash() {
   const p = new URLSearchParams(location.hash.slice(1));
-  const s = p.get("s");
-  if (s && node[s]) return { view: "focus", entry: node[s].entry, focus: s };
+  for (const id of checks) $(id).checked = p.get(id) === "1";
+  for (const [id, value] of Object.entries(defaults)) {
+    $(id).value = p.get(id) || value;
+    if (!$(id).value) $(id).value = value;  // invalid option
+  }
+  const tagged = byTag.get((p.get("tag") || "").toUpperCase());
+  const s = tagged || p.get("s");
+  if (s && Object.hasOwn(node, s)) return { view: "focus", entry: node[s].entry, focus: s, tagged };
   const e = p.get("entry");
   const en = e && DATA.entries.find(x => x.stem === e || x.page === e);
   if (en) return { view: "entry", entry: en.n, focus: null };
   return { view: "overview", entry: null, focus: null };
 }
 function toHash() {
-  const h = state.view === "focus" ? "#s=" + state.focus
-    : state.view === "entry" ? "#entry=" + entry[state.entry].stem : "";
+  const parts = [];
+  if (state.view === "focus") parts.push(state.tagged ? "tag=" + node[state.focus].tag : "s=" + encodeURIComponent(state.focus).replace(/%3A/g, ":"));
+  if (state.view === "entry") parts.push("entry=" + entry[state.entry].stem);
+  for (const id of checks) if ($(id).checked) parts.push(id + "=1");
+  for (const [id, value] of Object.entries(defaults)) if ($(id).value !== value) parts.push(id + "=" + $(id).value);
+  const h = parts.length ? "#" + parts.join("&") : "";
   if (h !== location.hash) history.replaceState(null, "", h || location.pathname + location.search);
   $("full").href = location.pathname + h;
   $("tree").href = state.view === "focus" ? "../../proof-tree/#tree=" + encodeURIComponent(state.focus) : "#";
@@ -162,7 +178,7 @@ function induced(keep) {
   }
   return [...out.values()];
 }
-function reduce(edges) {
+function reduce(edges, focus = null) {
   if ($("implied").checked) return edges;
   const s = {};
   for (const [u, v] of edges) (s[u] ||= []).push(v);
@@ -178,7 +194,7 @@ function reduce(edges) {
     }
     return false;
   };
-  return edges.filter(([u, v]) => !reaches(u, v, v));
+  return edges.filter(([u, v, k]) => (k !== "i" && (u === focus || v === focus)) || !reaches(u, v, v));
 }
 function closure(start, map, depth) {
   const lev = new Map([[start, 0]]), q = [start];
@@ -272,7 +288,7 @@ function focusView(x) {
   let edges = induced(keep);
   // Only links inside the cone below or the cone above, not across.
   edges = edges.filter(([u, v]) => (down.has(u) && down.has(v)) || (up.has(u) && up.has(v)));
-  edges = reduce(edges).map(e => [...e]);
+  edges = reduce(edges, x).map(e => [...e]);
   const areas = {};
   for (const id of keep) if (down.has(id)) for (const e of node[id].ext) (areas["A" + e.area] ||= new Set()).add(id);
   for (const [g, ids] of Object.entries(areas)) {
@@ -313,7 +329,7 @@ function draw() {
   svg.textContent = "";
   const defs = el("defs", {}, svg);
   for (const [id, c] of [["ar", css("--edge")], ["arx", css("--grp-e")]]) {
-    const m = el("marker", { id, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 6, markerHeight: 6, orient: "auto-start-reverse" }, defs);
+    const m = el("marker", { id, viewBox: "0 0 10 10", refX: 9, refY: 5, markerUnits: "userSpaceOnUse", markerWidth: 8, markerHeight: 8, orient: "auto-start-reverse" }, defs);
     el("path", { d: "M0,0 L10,5 L0,10 z", fill: c }, m);
   }
   const root = el("g", { id: "root" }, svg);
@@ -322,12 +338,14 @@ function draw() {
     const ed = g.edge(e), pts = ed.points;
     const d = "M" + pts.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" L");
     const k = ed.k, c = ed.c || 1;
+    const width = state.view === "overview" ? (1 + 2.5 * Math.log(c) / Math.log(maxC + 1)).toFixed(2) : k === "b" ? 4 : 1.2;
     el("path", { d, fill: "none", stroke: k === "x" ? css("--grp-e") : css("--edge"),
-      "stroke-width": state.view === "overview" ? (1 + 2.5 * Math.log(c) / Math.log(maxC + 1)).toFixed(2) : 1.2,
-      "stroke-dasharray": k === "p" ? "5 4" : k === "i" ? "1.5 3" : k === "x" ? "2 3" : "none",
+      "stroke-width": width, "data-width": width,
+      "stroke-dasharray": k === "p" ? "5 4" : k === "i" ? "7 3 1 3" : k === "x" ? "2 3" : "none",
       "marker-end": k === "x" ? "url(#arx)" : "url(#ar)", opacity: k === "x" ? .75 : .9,
       "data-u": e.v, "data-v": e.w }, root).appendChild(el("title", {})).textContent =
-      state.view === "overview" ? `${c} link${c > 1 ? "s" : ""}` : k === "p" ? "used in the proof" : k === "i" ? "through hidden statements" : k === "s" ? "used in the statement" : "grouped";
+      state.view === "overview" ? `${c} link${c > 1 ? "s" : ""}` : roles[k];
+    if (k === "b") el("path", { d, fill: "none", stroke: css("--bg"), "stroke-width": 1.3, "pointer-events": "none" }, root);
   }
   for (const id of g.nodes()) {
     const nd = g.node(id), n = nd.data;
@@ -356,10 +374,10 @@ function draw() {
   openView();   // last: what the bar above holds sets the height that is left
 }
 function hover(id, on) {
-  for (const p of document.querySelectorAll("#root path")) {
+  for (const p of document.querySelectorAll("#root path[data-u]")) {
     const rel = p.dataset.u === id || p.dataset.v === id;
     p.setAttribute("stroke", on && rel ? css("--hi") : (p.getAttribute("marker-end") === "url(#arx)" ? css("--grp-e") : css("--edge")));
-    p.setAttribute("stroke-width", on && rel ? 2.4 : (state.view === "overview" ? p.getAttribute("stroke-width") : 1.2));
+    p.setAttribute("stroke-width", +p.dataset.width + (on && rel ? 1.2 : 0));
   }
 }
 function clickNode(n) {
@@ -394,7 +412,9 @@ function legend() {
     <span><span class="sw" style="background:var(--cert);border-color:var(--cert-e)"></span>certified</span>
     <span><span class="sw" style="background:var(--def);border-color:var(--def-e)"></span>definition</span>
     <span><span class="sw" style="background:var(--rem);border-color:var(--rem-e)"></span>remark, example, no flag</span>
-    <span>— in statement</span><span>- - in proof</span><span>··· through hidden statements</span><span>thick border: main result</span></div>`;
+    <span>— S · statement</span><span>- - P · proof</span><span>═ S+P · both</span>
+    <span>—·— path through hidden statements</span><span>··· group of statements</span>
+    <span>Thick border for a main result</span></div>`;
 }
 function otherAreas() {
   const c = {};
@@ -404,20 +424,18 @@ function otherAreas() {
 function side() {
   const s = $("side");
   if (state.view === "overview") {
-    s.innerHTML = `<h2>Overview</h2><p class="note">Each box is a page of the area; an arrow from one page to another means that a statement or proof of the second uses a statement of the first, and its thickness grows with the number of such links. Arrows implied by others are removed: ${DATA.entryEdges.length} arrows remain of ${DATA.entryEdgesAll}. Links to other areas are counted below. Click a page to open it.</p>
-      ${legend()}
+    s.innerHTML = `<h2>Overview</h2><p class="note">Each box is a page of the area. An arrow points from a page to another whose statements or proofs use it. Thicker arrows indicate more links. Showing ${$("implied").checked ? DATA.entryEdgesAll : DATA.entryEdges.length} of ${DATA.entryEdgesAll} page links. Click a page to open it.</p>
       <h3>Links to other areas</h3><ul>${otherAreas()}</ul>
       <h3>Main results of the area</h3><ul>${byNum(DATA.nodes.filter(n => n.main).map(n => n.id)).map(id => `<li>${link(id)}</li>`).join("")}</ul>`;
   } else if (state.view === "entry") {
     const e = entry[state.entry];
     const ns = DATA.nodes.filter(n => n.entry === e.n);
-    s.innerHTML = `<h2>Page ${e.page}: ${esc(e.title)}</h2><p class="note">${ns.length} statements. Arrows inside the page are reduced; grey boxes group what the page uses from other pages and areas, and the pages that use it. Click a statement to see what it rests on in this area.</p>
+    s.innerHTML = `<h2>Page ${e.page}: ${esc(e.title)}</h2><p class="note">${ns.length} statements. Grey boxes group what the page uses from other pages and areas, and the pages that use it. Click a statement to see what it rests on in this area.</p>
       <p><a href="${e.href}">Read the page</a> · <a href="../../atlas/#entry=${encodeURI(e.stem)}" target="_top">in the atlas</a> · <a href="${e.src}" target="_blank" rel="noopener">source</a></p>${legend()}
       <h3>Main results</h3><ul>${ns.filter(n => n.main).map(n => `<li>${link(n.id)}</li>`).join("") || "<li class=note>none</li>"}</ul>`;
   } else {
     const n = node[state.focus];
-    const st = byNum((pred[n.id] || []).filter(u => rawKind[u + "\u0000" + n.id] === "s"));
-    const pr = byNum((pred[n.id] || []).filter(u => rawKind[u + "\u0000" + n.id] === "p"));
+    const inputs = k => byNum((pred[n.id] || []).filter(u => rawKind[u + "\u0000" + n.id] === k));
     const by = byNum(succ[n.id] || []);
     const nd = current.down.size - 1, nu = current.up.size - 1;
     const tagLink = document.createElement("a");
@@ -428,14 +446,14 @@ function side() {
     s.innerHTML = `<h2>${KNAME[n.kind]} ${n.num}${n.title ? ": " + esc(n.title) : ""}</h2>
       <p><span class="pill">${esc(n.id)}</span>${n.tag ? `<span class="pill">tag ${n.tag}</span>` : ""}${n.main ? `<span class="pill">main result</span>` : ""}</p>
       <p class="note">${n.flag ? "Flag: " + FLAG[n.flag] + ". " : ""}On <button class="lk" data-entry="${n.entry}">Page ${entry[n.entry].page}, ${esc(entry[n.entry].title)}</button>.</p>
-      <p><a href="${n.href}">Read it</a>${n.tag ? ` · ${tagLink.outerHTML}` : ""} · <a href="../../atlas/#s=${encodeURIComponent(n.id)}" target="_top">in the atlas</a> · <a href="${n.src}" target="_blank" rel="noopener">source</a></p>
+      <p><a href="${n.href}">Read it</a>${n.tag ? ` · ${tagLink.outerHTML} · <a href="../../explore/#tag=${n.tag}" target="_top">Explore</a>` : ""} · <a href="../../atlas/#s=${encodeURIComponent(n.id)}" target="_top">in the atlas</a> · <a href="${n.src}" target="_blank" rel="noopener">source</a></p>
       <p class="note">${$("dir").value !== "up" ? `It rests on ${nd} statement${nd === 1 ? "" : "s"} of the area` : ""}${$("dir").value === "both" ? "; " : ""}${$("dir").value !== "down" ? `${nu} statement${nu === 1 ? " rests" : "s rest"} on it` : ""}${+$("depth").value ? ` (within ${$("depth").value} step${$("depth").value === "1" ? "" : "s"})` : ""}.</p>
       <p class="note">This graph follows what the statement rests on within the area, and groups by area what comes from other areas. Its <a href="../../proof-tree/#tree=${encodeURIComponent(n.id)}" target="_top">proof tree</a> is all that it rests on, in every area and to every depth, with the results of other works that it and what it rests on cite.</p>
       ${legend()}
-      <h3>Uses in its statement</h3><ul>${st.map(u => `<li>${link(u)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>
-      <h3>Uses in its proof</h3><ul>${pr.map(u => `<li>${link(u)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>
-      <h3>From other areas</h3><ul>${n.ext.map(x => `<li><a href="${x.href}">${esc(x.what)} ${x.num}${x.title ? " (" + esc(x.title) + ")" : ""}</a>, ${esc(x.area)}${x.kind === "p" ? ", in the proof" : ""}</li>`).join("") || "<li class=note>none</li>"}</ul>
-      <h3>Used by</h3><ul>${by.map(w => `<li>${link(w)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>`;
+      <p class="note">All direct links to visible neighbours are drawn. The lists include direct links even when a filter hides the other statement.</p>
+      ${["s", "p", "b"].map(k => `<h3>Uses (${roles[k]})</h3><ul>${inputs(k).map(u => `<li>${link(u)}</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>`).join("")}
+      <h3>From other areas</h3><ul>${n.ext.map(x => `<li><a href="${x.href}">${esc(x.what)} ${x.num}${x.title ? " (" + esc(x.title) + ")" : ""}</a>, ${esc(x.area)} (${roles[x.both ? "b" : x.kind]})</li>`).join("") || "<li class=note>none</li>"}</ul>
+      <h3>Used by</h3><ul>${by.map(w => `<li>${link(w)} (${roles[rawKind[n.id + "\u0000" + w]]})</li>`).join("") || "<li class=note>nothing in this area</li>"}</ul>`;
   }
   for (const b of s.querySelectorAll("[data-go]")) b.onclick = () => { state = { view: "focus", entry: node[b.dataset.go].entry, focus: b.dataset.go }; draw(); };
   for (const b of s.querySelectorAll("[data-entry]")) b.onclick = () => { state = { view: "entry", entry: +b.dataset.entry }; draw(); };

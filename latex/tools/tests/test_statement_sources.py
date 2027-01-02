@@ -214,6 +214,7 @@ class FaultsTest(unittest.TestCase):
 class MystBlockTest(unittest.TestCase):
     def test_the_box_under_a_statement(self):
         context = object.__new__(myst_site_map.Context)
+        context.components = {}
         context.deps, context.st, context.used_by, context.illustrated = {}, {"thm:a": {"text": TEXT}}, {}, {}
         context.flag, context.tags, context.order = {}, {"thm:a": "J000"}, {"thm:a": 0}
         block = context.block("thm:a")
@@ -224,6 +225,25 @@ class MystBlockTest(unittest.TestCase):
         self.assertEqual(at, sorted(at))
         context.st = {"thm:a": {"text": "Every space is a space."}}
         self.assertIn(":::{dropdown} Dependencies and links", context.block("thm:a"))
+
+
+    def test_inputs_shared_with_a_proof_and_complementary_parts(self):
+        context = object.__new__(myst_site_map.Context)
+        context.st = {"thm:a": {"text": "Statement."},
+                      "def:b": {"kind": "definition", "num": "1"},
+                      "def:c": {"kind": "definition", "num": "2"}}
+        context.used_by, context.illustrated, context.flag = {}, {}, {}
+        context.tags, context.order = {"thm:a": "J000"}, {"def:b": 0, "def:c": 1}
+        context.deps = {"thm:a": {"statement": ["def:b"], "proof": []}}
+        context.components = {"thm:a": [dict(index=1, route=1, title="First", uses=["def:b"])]}
+        block = "\n".join(context.block("thm:a"))
+        self.assertEqual(block.count("<def-b>"), 2)
+        self.assertIn("/explore/#tag=J000", block)
+        context.components["thm:a"].append(dict(index=2, route=1, title="Second", uses=["def:c"]))
+        block = "\n".join(context.block("thm:a"))
+        self.assertLess(block.index("Route 1, P1 (First)"), block.index("Route 1, P2 (Second)"))
+        self.assertEqual(block.count("<def-b>"), 2)
+        self.assertEqual(block.count("<def-c>"), 1)
 
 
 if __name__ == "__main__":

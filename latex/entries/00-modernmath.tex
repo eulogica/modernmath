@@ -83,6 +83,15 @@ at \url{https://modernmath.com/proof-tree/main/}; and the atlas, at
 what is formalised at the centre. The front page of the LaTeX site shows the map of
 ModernMath: its areas, with the sub-areas of each and the areas it rests on.
 
+The statement explorer at \url{https://modernmath.com/explore/} follows each
+arrow from a prerequisite to the statement that uses it. A direct use remains
+visible even if there is a longer route. The reading order skips what the reader
+marks as known. The impact view lists statements to recheck if a result changes.
+At \href{https://modernmath.com/explore/\#tag=H0CH}{H0CH} the first part proves
+the geometric assertion and the second proves the remaining assertions.
+The reader needs both parts. Each route groups all the parts of one proof.
+Separate routes give complete alternative proofs.
+
 \subsection*{How the pages are written and reviewed}
 
 The editor of ModernMath is LogicArtificialis. The seed pages were drafted with
@@ -124,6 +133,9 @@ tags, their texts, and what they use, are in one file of data,
 \url{https://modernmath.com/guide/}, describes its fields. To cite a page or a statement,
 give its tag: labels and numbers change when pages are added, and a tag always leads to the
 same page or statement.
+
+The guide also links to a JSON graph, a SQLite database and an Obsidian collection.
+The graph records each direct use in the statement and in each proof separately.
 
 \subsection*{The areas}
 

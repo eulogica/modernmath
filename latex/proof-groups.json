@@ -1,0 +1,14 @@
+{
+  "thm:dlc-geo-thm-main": [
+    {
+      "route": 1,
+      "title": "Geometric assertion",
+      "heading": "Proof of the geometric assertion of Theorem~\\ref{thm:dlc-geo-thm-main}"
+    },
+    {
+      "route": 1,
+      "title": "Remaining assertions",
+      "heading": "Proof of the remaining assertions of Theorem~\\ref{thm:dlc-geo-thm-main}"
+    }
+  ]
+}
