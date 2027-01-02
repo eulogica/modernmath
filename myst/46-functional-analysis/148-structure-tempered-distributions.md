@@ -241,9 +241,12 @@ Liouville's theorem (p. 23 of {cite}`Schwartz1948`).
 
 Reed and Simon prove the structure theorem by means of expansions in Hermite functions (Section
 V.3 of {cite}`ReedSimon1980`). Treves proves it by arguments similar to those for the structure of
-general distributions (Theorem 25.4 of {cite}`Treves1967`). Rudin's book has the results on
-convolutions and on distributions with compact support, with the measure $(2\pi)^{-n/2}\,dx$ in
-place of Lebesgue measure (Chapter 7 of {cite}`Rudin1991`).
+general distributions (Theorem 25.4 of {cite}`Treves1967`). Duistermaat and Kolk convolve the
+distribution with a fundamental solution of a power of $1-\Delta$, and so they write it as
+$(1-\Delta)^Mf$ with one continuous function $f$ of at most polynomial growth (Theorem 17.10, pp.
+275–276 of {cite}`DuistermaatKolk2010`). Rudin's book has the results on convolutions and on
+distributions with compact support, with the measure $(2\pi)^{-n/2}\,dx$ in place of Lebesgue
+measure (Chapter 7 of {cite}`Rudin1991`).
 
 % formalisation-note
 

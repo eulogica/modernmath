@@ -189,14 +189,18 @@ whose support is contained in the set of the zeros of a function need not be ann
 and it uses the fact that the distributions with support in the origin have polynomials as Fourier
 transforms (pp. 22–23 of {cite}`Schwartz1948`).
 
-Rudin proves {prf:ref}`thm-distributions-supported-at-point` by the argument given here, followed
-by a lemma of linear algebra on linear functionals with a given common kernel (Theorem 6.25 of
+Rudin proves {prf:ref}`thm-distributions-supported-at-point` by the argument given here, followed by
+a lemma of linear algebra on linear functionals with a given common kernel (Theorem 6.25 of
 {cite}`Rudin1991`). Reed and Simon state it for tempered distributions (Theorem V.11 of
-{cite}`ReedSimon1980`). Treves writes $\mathcal{E}'$ for the space of the distributions with
-compact support, as the dual of $C^\infty(\Omega)$ (Chapter 24 of {cite}`Treves1967`). The
-singular support is defined as here in Dyatlov's lecture notes, which have not been refereed. They
-prove item (1) of {prf:ref}`prop-singular-support` and the inclusions for derivatives and for
-products in item (2) (Section 8.3 of {cite}`Dyatlov2026Distributions`).
+{cite}`ReedSimon1980`). Treves writes $\mathcal{E}'$ for the space of the distributions with compact
+support, as the dual of $C^\infty(\Omega)$ (Chapter 24 of {cite}`Treves1967`). The singular support
+is defined as here in the book of Duistermaat and Kolk, which also proves item (1) of
+{prf:ref}`prop-singular-support` (Definition 7.8, p. 68 of {cite}`DuistermaatKolk2010`). Grubb
+defines it as the complement of the largest open set on which the distribution is a smooth function,
+and shows that pseudodifferential operators do not enlarge it ((7.35) and Proposition 7.11, p. 177
+of {cite}`Grubb2009`). Dyatlov's lecture notes, which have not been refereed, prove item (1) and the
+inclusions for derivatives and for products in item (2) (Section 8.3 of
+{cite}`Dyatlov2026Distributions`).
 
 % formalisation-note
 

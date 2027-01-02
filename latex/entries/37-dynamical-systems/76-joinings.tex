@@ -42,7 +42,8 @@ $\mathbb{T}=\mathbb{R}/\mathbb{Z}$, and $\lambda$ is its Haar measure with $\lam
 
 \begin{definition}[Joinings]\label{def:joining}
 \uses{def:ergodic-action, def:image-measure, def:product-sigma-algebra}
-\origin{\cite[Definition~1.3]{delaRue2006Introduction} and \cite[p.~40]{HostKra2018} for invertible maps of
+\origin{\cite[Definition~6.1, p.~125]{Glasner2003} for the actions of countable groups on standard probability
+  spaces; \cite[Definition~1.3]{delaRue2006Introduction} and \cite[p.~40]{HostKra2018} for invertible maps of
   standard probability spaces; \cite[p.~65]{Kechris2010} for countably many actions of a countable group}
 Let a semigroup $S$ act by measurable maps on two measure spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$. A \emph{joining} of the
 two actions is a measure $\omega$ on $X\times Y$ with the following properties:
@@ -168,8 +169,9 @@ $\varphi(x)=\varphi'(x)$ for $\mu$-almost every $x$ (Proposition~\ref{prop:image
 \begin{theorem}[Joinings on graphs]\label{thm:joinings-on-graphs}
 \uses{def:joining, cor:graph-joinings, def:factor-map-of-actions, def:isomorphism-of-actions, def:standard-borel, def:ergodic-action,
   def:almost-everywhere}
-\otherhypotheses{\cite[Theorem~2.8]{delaRue2006Introduction} for invertible maps of standard probability
-  spaces}
+\otherhypotheses{\cite[Theorem~6.5, p.~128]{Glasner2003} for the characterisation of the isomorphisms and the
+  ergodic joinings of ergodic actions of countable groups on standard probability spaces;
+  \cite[Theorem~2.8]{delaRue2006Introduction} for invertible maps of standard probability spaces}
 Let a semigroup $S$ act by measurable maps on the probability spaces $(X,\mathcal{A},\mu)$ and $(Y,\mathcal{B},\nu)$, where $Y$ is a
 standard Borel space, and let $\omega$ be a joining of the two actions. The following are equivalent:
 \begin{enumerate}
@@ -244,7 +246,9 @@ It is called the relatively independent joining of the two actions over their co
 \begin{definition}[Disjoint actions]\label{def:disjoint-actions}
 \uses{def:joining, def:ergodic-action, def:product-measure}
 \earliest{\cite[Definition~1, p.~4]{Furstenberg1967} for maps, by common extensions}
-\origin{\cite[Definition~2.1]{delaRue2006Introduction} for invertible maps of standard probability spaces}
+\origin{\cite[Definition~6.21, p.~140]{Glasner2003} for the actions of countable groups on standard
+  probability spaces; \cite[Definition~2.1]{delaRue2006Introduction} for invertible maps of standard
+  probability spaces}
 Let a semigroup $S$ act by measurable maps on two probability spaces $(X,\mu)$ and $(Y,\nu)$ such that the actions preserve $\mu$ and $\nu$.
 The two actions are \emph{disjoint} if $\mu\otimes\nu$ is their only joining.
 \end{definition}
@@ -257,8 +261,9 @@ trivial one, and it characterises ergodicity.
 
 \begin{theorem}[Ergodicity and disjointness]\label{thm:ergodicity-and-disjointness-from-trivial-actions}
 \uses{def:disjoint-actions, def:ergodic-action}
-\otherhypotheses{\cite[Proposition~2.2]{delaRue2006Introduction} for the step from (a) to (b) and
-  \cite[Theorem~1, p.~153]{delaRue2023} for (a) and (b), both for invertible maps of standard probability
+\otherhypotheses{\cite[Theorem~6.26, p.~143]{Glasner2003} for (a) and (b) and the actions of countable groups
+  on standard probability spaces; \cite[Proposition~2.2]{delaRue2006Introduction} for the step from (a) to (b)
+  and \cite[Theorem~1, p.~153]{delaRue2023} for (a) and (b), both for invertible maps of standard probability
   spaces}
 Let a semigroup $S$ act by measurable maps on a probability space $(Y,\mathcal{B},\nu)$ such that the action preserves $\nu$. The following
 are equivalent:
@@ -393,6 +398,8 @@ not depend on the topologies of the two spaces, and there is a topology on the s
 \begin{lemma}[Measures with given marginals]\label{lem:convergence-of-couplings}
 \uses{def:weak-topology-on-measures, def:metrizable-space, def:countability-axioms, def:image-measure, def:filter-convergence,
   def:continuous-map}
+\otherhypotheses{\cite[Theorem~6.2, pp.~125--126]{Glasner2003} for the joinings of ergodic actions of
+  countable groups on Cantor spaces, and for sequences}
 Let $X$ and $Y$ be metrizable spaces with countable bases, let $\mu\in\mathcal{P}(X)$ and $\nu\in\mathcal{P}(Y)$, and let
 $\mathcal{K}\subseteq\mathcal{P}(X\times Y)$ be the set of the measures with the marginals $\mu$ and $\nu$, with the weak topology.
 \begin{enumerate}
@@ -465,8 +472,9 @@ whose Borel sets are the measurable sets. The theorem assumes neither the contin
 
 \begin{theorem}[Ergodic joinings]\label{thm:ergodic-joinings}
 \uses{def:joining, def:ergodic-action, def:extreme-point, def:convex-set, def:signed-measure, def:standard-borel, thm:space-of-joinings}
-\otherhypotheses{\cite[Propositions~1.4 and~1.5]{delaRue2006Introduction} for invertible maps of standard
-  probability spaces}
+\otherhypotheses{\cite[Theorem~6.2, pp.~125--126]{Glasner2003} for item (1) and the actions of countable
+  groups on standard probability spaces; \cite[Propositions~1.4 and~1.5]{delaRue2006Introduction} for
+  invertible maps of standard probability spaces}
 Let a semigroup $S$ act by measurable maps on two probability spaces $(X,\mu)$ and $(Y,\nu)$ such that the actions are ergodic for $\mu$ and
 for $\nu$.
 \begin{enumerate}
@@ -593,6 +601,15 @@ two maps that have no common factor except the one with a single point and are n
 negative \cite[Example~5, p.~120]{Rudolph1979}. Glasner, Host, and Rudolph studied simple systems, that is, ergodic maps for which every
 ergodic joining of two copies is the product measure or the graph joining of an isomorphism of the map with itself
 \cite[p.~132]{GlasnerHostRudolph1992}.
+
+In Glasner's book of 2003 joinings are the leading theme, and the general results of its first part are on the actions of countable groups
+on standard probability spaces \cite[p.~3]{Glasner2003}. The book represents two ergodic actions by continuous actions on Cantor spaces, and
+calls it clear that the set of their joinings is then compact in the weak topology. It proves that a sequence of joinings $\omega_n$
+converges to a joining $\omega$ if and only if $\omega_n(A\times B)\to\omega(A\times B)$ for all measurable sets $A$ and $B$, so that the
+topology does not depend on the representation, and that the ergodic joinings are the extreme points \cite[Definition~6.1 and Theorem~6.2,
+pp.~125--126]{Glasner2003}. The book also characterises the joinings that are given by isomorphisms \cite[Theorem~6.5, p.~128]{Glasner2003},
+and proves that an action is ergodic if and only if it is disjoint from every action by identity maps \cite[Theorem~6.26,
+p.~143]{Glasner2003}.
 
 Joinings are the subject of a survey of de la Rue, for invertible maps of standard probability spaces \cite{delaRue2006Introduction}, and of
 a section in the book of Host and Kra \cite[Chapter~3, Section~5]{HostKra2018}. In the survey are the topology of

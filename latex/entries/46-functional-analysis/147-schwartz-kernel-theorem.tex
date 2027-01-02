@@ -27,6 +27,7 @@ This page contains the following statements.
 
 \begin{lemma}[Families of test functions]\label{lem:distribution-under-integral}
 \uses{def:functions-supported-in-compact, def:distribution}
+\otherhypotheses{\cite[Lemma~11.4, pp.~117--118]{DuistermaatKolk2010} for item (2), where $G_t=0$ for all $t$ outside a compact set}
 Let $K\subseteq Y$ be compact.
 \begin{enumerate}
 \item Let $T$ be a metric space, and let $G_t\in\mathcal{D}_K$ for $t\in T$, such that $(t,y)\mapsto\partial^\alpha G_t(y)$ is continuous on $T\times\mathbb{R}^d$ for every multi-index $\alpha$. Then $t\mapsto G_t$ is a continuous map $T\to\mathcal{D}_K$.
@@ -46,7 +47,7 @@ v(g)=\int_{\mathbb{R}^p}v(G_t)\,dt.
 
 \begin{theorem}[Distributions applied in one variable]\label{thm:distributions-with-parameter}
 \uses{def:distribution, def:test-function-space}
-\origin{\cite[p.~67]{Schwartz1945} (for test functions, without proof)}
+\origin{\cite[p.~67]{Schwartz1945} (for test functions, without proof); \cite[proof of Theorem~11.8, pp.~121--122]{DuistermaatKolk2010} (item (2))}
 \source{\cite[Theorem~40.3]{Treves1967} (item (2)); \cite[Theorem~27.2]{Treves1967} (item (1) for $\Phi(x,y)=\varphi(x-y)$)}
 Let $v$ be a distribution on $Y$.
 \begin{enumerate}
@@ -72,7 +73,7 @@ For a distribution $u$ on $X$ and $\Phi\in\mathcal{D}(X\times Y)$ the test funct
 
 \begin{definition}[Convolution with a test function]\label{def:convolution-distribution-test-function}
 \uses{def:distribution}
-\origin{\cite[pp.~67--68 and~72]{Schwartz1945}}
+\origin{\cite[pp.~67--68 and~72]{Schwartz1945}; \cite[(11.1), p.~115]{DuistermaatKolk2010} (for $X=\mathbb{R}^n$)}
 \source{\cite[Section~6.29]{Rudin1991}; \cite[Definition~27.1]{Treves1967} (both for $X=\mathbb{R}^n$)}
 Let $u$ be a distribution on $X$ and $\theta$ a test function on $\mathbb{R}^n$. Let $X_\theta$ be the open set of the points $x\in\mathbb{R}^n$ with $x-\operatorname{supp}\theta\subseteq X$. The \emph{convolution} $\theta*u$ is the function on $X_\theta$ with
 \[
@@ -85,7 +86,7 @@ The set $X_\theta$ is open because $\operatorname{supp}\theta$ is compact. If $u
 
 \begin{theorem}[Regularisation of distributions]\label{thm:regularisation-distributions}
 \uses{def:convolution-distribution-test-function, def:operations-distributions, thm:locally-integrable-distributions}
-\origin{\cite[p.~72]{Schwartz1945} (without proof); \cite[Chapter~II, \S2, pp.~59--61]{Sobolev1936} (for functionals on functions of class $C^s$)}
+\origin{\cite[p.~72]{Schwartz1945} (without proof); \cite[Chapter~II, \S2, pp.~59--61]{Sobolev1936} (for functionals on functions of class $C^s$); \cite[(3.42), Theorems~3.16 and~3.18, and Lemma~3.17, pp.~41--43]{Grubb2009} and \cite[Theorem~11.2, pp.~115--116, and Theorem~11.5 to Corollary~11.7, pp.~118--120]{DuistermaatKolk2010} (items (1) to (3) for $X=\mathbb{R}^n$, and item (4))}
 \source{\cite[Theorems~6.30 and~6.32]{Rudin1991} (for $X=\mathbb{R}^n$); \cite[Theorems~27.2 and~28.2]{Treves1967}}
 Let $u$ be a distribution on $X$ and $\theta$ a test function on $\mathbb{R}^n$.
 \begin{enumerate}
@@ -111,6 +112,7 @@ Let $u$ be a distribution on $X$ and $\theta$ a test function on $\mathbb{R}^n$.
 
 \begin{theorem}[Density of products]\label{thm:density-products-test-functions}
 \uses{def:test-function-space, def:distribution}
+\origin{\cite[Lemma~11.10, p.~123, and Remark~11.12, p.~124]{DuistermaatKolk2010}}
 \source{\cite[Theorem~39.2]{Treves1967}}
 A distribution on $X\times Y$ that vanishes at $\varphi\otimes\psi$ for all $\varphi\in\mathcal{D}(X)$ and $\psi\in\mathcal{D}(Y)$ is equal to $0$. The linear span of these functions is dense in $\mathcal{D}(X\times Y)$.
 \end{theorem}
@@ -130,7 +132,7 @@ If the linear span $S$ of the products were not dense, there would be a continuo
 
 \begin{theorem}[Tensor product of distributions]\label{thm:tensor-product-distributions}
 \uses{def:distribution, thm:distributions-with-parameter}
-\origin{\cite[p.~67]{Schwartz1945} (without proof)}
+\origin{\cite[p.~67]{Schwartz1945} (without proof); \cite[Theorem~11.8, pp.~121--122]{DuistermaatKolk2010}}
 \source{\cite[Theorem~40.4 and Definition~40.3]{Treves1967}}
 Let $u$ be a distribution on $X$ and $v$ a distribution on $Y$. There is exactly one distribution $u\otimes v$ on $X\times Y$ with
 \[
@@ -146,6 +148,7 @@ By Theorem~\ref{thm:density-products-test-functions} there is at most one such d
 
 \begin{proposition}[Properties of the tensor product]\label{prop:tensor-product-distributions}
 \uses{thm:tensor-product-distributions, def:support-distribution, def:operations-distributions}
+\origin{\cite[p.~123, and Example~11.13, p.~124]{DuistermaatKolk2010} (item (3), for continuous functions $f$ and $g$)}
 \source{\cite[Proposition~40.3]{Treves1967} (without proof)}
 Let $u$ be a distribution on $X$ and $v$ a distribution on $Y$.
 \begin{enumerate}
@@ -171,6 +174,7 @@ Let $u$ be a distribution on $X$ and $v$ a distribution on $Y$.
 
 \begin{lemma}[Separately continuous bilinear forms]\label{lem:separately-continuous-test-functions}
 \uses{def:test-function-space}
+\origin{\cite[Proposition~15.3, with the estimate (15.12), pp.~225--227]{DuistermaatKolk2010}}
 \source{\cite[p.~330]{Gask1960} (without proof); \cite[Theorem~34.1]{Treves1967} (for more general spaces)}
 Let $B\colon\mathcal{D}(X)\times\mathcal{D}(Y)\to\mathbb{C}$ be a bilinear form that is \emph{separately continuous}, that is, continuous in each variable when the other variable is fixed. For all compact sets $K\subseteq X$ and $L\subseteq Y$ there are $N$ and $C$ with
 \[
@@ -185,7 +189,7 @@ For $k\ge1$ let $A_k$ be the set of the $\varphi\in\mathcal{D}_K$ with $|B(\varp
 
 \begin{theorem}[Schwartz kernel theorem]\label{thm:schwartz-kernel}
 \uses{def:distribution, def:test-function-space}
-\origin{\cite[Theorem~1, p.~178]{Schwartz1950Kodaira} (without proof); \cite[Theorem~2]{Schwartz1954Noyaux} (item (2))}
+\origin{\cite[Theorem~1, p.~178]{Schwartz1950Kodaira} (without proof); \cite[Theorem~2]{Schwartz1954Noyaux} (item (2)); \cite[Theorem~15.2, pp.~224--226]{DuistermaatKolk2010} (item (2), for sequentially continuous linear maps)}
 \source{\cite[Theorem~51.7]{Treves1967}; \cite[Theorem~1]{Gask1960}}
 \begin{enumerate}
 \item For every separately continuous bilinear form $B\colon\mathcal{D}(X)\times\mathcal{D}(Y)\to\mathbb{C}$ there is exactly one distribution $k$ on $X\times Y$ with
@@ -229,6 +233,7 @@ The proof of (2) uses only that $\psi\mapsto(T\psi)(\varphi)$ is continuous for 
 
 \begin{proposition}[Operators defined by kernels]\label{prop:kernel-operators}
 \uses{thm:schwartz-kernel, def:support-distribution}
+\origin{\cite[pp.~222--223]{DuistermaatKolk2010} (item (1))}
 Let $k$ be a distribution on $X\times Y$ and $\psi\in\mathcal{D}(Y)$.
 \begin{enumerate}
 \item Let ${}^tk$ be the distribution on $Y\times X$ with ${}^tk(\Psi)=k((x,y)\mapsto\Psi(y,x))$. Then $(T_{{}^tk}\varphi)(\psi)=(T_k\psi)(\varphi)$ for all $\varphi\in\mathcal{D}(X)$.
@@ -248,6 +253,7 @@ Let $k$ be a distribution on $X\times Y$ and $\psi\in\mathcal{D}(Y)$.
 
 \begin{example}[Kernels of some operators]\label{ex:distribution-kernels}
 \uses{thm:schwartz-kernel, thm:tensor-product-distributions, prop:kernel-operators, prop:support-distribution}
+\origin{\cite[p.~223, Example~15.1, p.~224, Example~15.6, p.~228, and Example~15.11, p.~230]{DuistermaatKolk2010} (item (3) for the convolution with any distribution)}
 \begin{enumerate}
 \item The inclusion $\mathcal{D}(X)\to\mathcal{D}'(X)$, which maps a test function to the distribution that it defines, has the kernel $k(\Phi)=\int_X\Phi(x,x)\,dx$ on $X\times X$. If $X\ne\emptyset$, the support of $k$ is the diagonal of $X\times X$. This is a null set, so $k$ is not a function by Proposition~\ref{prop:support-distribution}(3). More generally, for a smooth function $a$ on $X$ the differential operator $\psi\mapsto a\,\partial^\alpha\psi$ has the kernel $k(\Phi)=\int_Xa(x)\,(\partial_y^\alpha\Phi)(x,x)\,dx$.
 \item Let $u\in\mathcal{D}'(X)$ and $v\in\mathcal{D}'(Y)$. The operator $\psi\mapsto v(\psi)\,u$ of rank at most $1$ has the kernel $u\otimes v$.
@@ -259,7 +265,7 @@ Let $k$ be a distribution on $X\times Y$ and $\psi\in\mathcal{D}(Y)$.
 
 The approximation of functionals by functions with a mollifier is already in Sobolev's paper of 1936, for functionals on the functions of class $C^s$ with bounded support \cite[pp.~59--61]{Sobolev1936}. Schwartz described the regularisation of a distribution, the tensor product with Fubini's rule, and the convolution in 1945, without proofs \cite[pp.~67--72]{Schwartz1945}. Rudin's book also shows that the operators $\theta\mapsto\theta*u$ on $\mathcal{D}(\mathbb{R}^n)$ are the continuous linear maps into the continuous functions that commute with translations \cite[Theorem~6.33]{Rudin1991}.
 
-The kernel theorem is due to Schwartz. He states it, for separately continuous bilinear maps and for continuous linear maps, in the text of a talk of March 1950 at the Bourbaki seminar \cite[Theorem~1, p.~178]{Schwartz1950Kodaira}. The printed text has additions of 1958, and one of its notes says that the proof is in his paper of 1954--55 on differentiable functions with values in vector spaces. The theorem for linear maps is also Theorem~2 of a talk that he gave in his own seminar in February 1954 \cite{Schwartz1954Noyaux}. Gask mentions a much simpler proof of Ehrenpreis of 1956. Gask's own proof of 1960 uses expansions in Fourier series, and it also shows that $k\mapsto T_k$ is a homeomorphism for the topologies of uniform convergence on bounded sets \cite[pp.~327--332]{Gask1960}. The proof given here follows the same idea, with the Fourier inversion formula instead of Fourier series. Treves deduces the theorem from the theory of nuclear spaces \cite[Chapter~51]{Treves1967}.
+The kernel theorem is due to Schwartz. He states it, for separately continuous bilinear maps and for continuous linear maps, in the text of a talk of March 1950 at the Bourbaki seminar \cite[Theorem~1, p.~178]{Schwartz1950Kodaira}. The printed text has additions of 1958, and one of its notes says that the proof is in his paper of 1954--55 on differentiable functions with values in vector spaces. The theorem for linear maps is also Theorem~2 of a talk that he gave in his own seminar in February 1954 \cite{Schwartz1954Noyaux}. Gask mentions a much simpler proof of Ehrenpreis of 1956. Gask's own proof of 1960 uses expansions in Fourier series, and it also shows that $k\mapsto T_k$ is a homeomorphism for the topologies of uniform convergence on bounded sets \cite[pp.~327--332]{Gask1960}. The proof given here follows the same idea, with the Fourier inversion formula instead of Fourier series. Duistermaat and Kolk prove the theorem for linear maps in this way \cite[Theorem~15.2, pp.~224--226]{DuistermaatKolk2010}. Treves deduces the theorem from the theory of nuclear spaces \cite[Chapter~51]{Treves1967}.
 
 % formalisation-note
 

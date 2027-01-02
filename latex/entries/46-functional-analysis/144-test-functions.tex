@@ -28,6 +28,7 @@ In such norms the supremum over the empty set is $0$. By the Leibniz rule there 
 
 \begin{definition}[Functions with support in a compact set]\label{def:functions-supported-in-compact}
 \uses{def:seminorm-topology}
+\origin{\cite[(2.11), p.~13]{Grubb2009} (for $m=\infty$)}
 \source{\cite[Section~1.46]{Rudin1991} (for $m=\infty$)}
 Let $K\subseteq\mathbb{R}^n$ be compact. The space $\mathcal{D}^m_K$ is the vector space of the functions $\varphi\colon\mathbb{R}^n\to\mathbb{F}$ of class $C^m$ with $\operatorname{supp}\varphi\subseteq K$, with the topology that is defined by the norms $\|\cdot\|_{C^N}$, where $N$ runs through the integers with $0\le N\le m$. We write $\mathcal{D}_K$ for $\mathcal{D}^\infty_K$.
 \end{definition}
@@ -36,6 +37,7 @@ A sequence $(\varphi_j)$ converges to $\varphi$ in $\mathcal{D}^m_K$ if and only
 
 \begin{proposition}[Completeness]\label{prop:functions-supported-in-compact}
 \uses{def:functions-supported-in-compact, def:frechet-space}
+\origin{\cite[Lemma~2.4 and the text after~(2.11), p.~13]{Grubb2009} (the space $\mathcal{D}_K$)}
 \source{\cite[Section~1.46]{Rudin1991} (for $m=\infty$)}
 Let $K\subseteq\mathbb{R}^n$ be compact. For $m<\infty$ the space $\mathcal{D}^m_K$ is a Banach space with the norm $\|\cdot\|_{C^m}$. The space $\mathcal{D}_K$ is a Fréchet space.
 \end{proposition}
@@ -73,6 +75,7 @@ Let $K\subseteq\mathbb{R}^n$ be compact.
 
 \begin{theorem}[Cut-off functions and decompositions]\label{thm:decomposition-test-functions}
 \uses{def:functions-supported-in-compact, def:partition-of-unity}
+\origin{\cite[Theorem~2.15 and Corollary~2.16, p.~27]{DuistermaatKolk2010} (items (1) and (3)); \cite[Corollary~2.14, p.~22]{Grubb2009} (item (3))}
 \source{\cite[Theorem~6.20]{Rudin1991}; \cite[Theorems~16.3 and~16.4]{Treves1967}}
 Let $K\subseteq\mathbb{R}^n$ be compact, and let $(\Omega_i)_{i\in I}$ be a family of open subsets of $\mathbb{R}^n$ with $K\subseteq\bigcup_{i\in I}\Omega_i$.
 \begin{enumerate}
@@ -95,7 +98,7 @@ Let $K\subseteq\mathbb{R}^n$ be compact, and let $(\Omega_i)_{i\in I}$ be a fami
 
 \begin{definition}[Test functions]\label{def:test-function-space}
 \uses{def:functions-supported-in-compact, def:seminorm-topology}
-\origin{\cite[Definition~1, p.~60]{Schwartz1945} (the test functions for $\Omega=\mathbb{R}^n$, and their convergent sequences)}
+\origin{\cite[Definition~1, p.~60]{Schwartz1945} (the test functions for $\Omega=\mathbb{R}^n$, and their convergent sequences); \cite[(2.12) and~(2.13), pp.~13--14]{Grubb2009} (for $m=\infty$, with the topology of an inductive limit)}
 \source{\cite[Definition~6.3]{Rudin1991} (for $m=\infty$); \cite[Chapter~13]{Treves1967}}
 The space $\mathcal{D}^m(\Omega)$ is the vector space of the functions $\varphi\colon\Omega\to\mathbb{F}$ of class $C^m$ with compact support. It is the union of the spaces $\mathcal{D}^m_K$ for the compact sets $K\subseteq\Omega$, and it has the topology that is defined by the family of all seminorms on $\mathcal{D}^m(\Omega)$ whose restriction to $\mathcal{D}^m_K$ is continuous for every compact set $K\subseteq\Omega$. We write $\mathcal{D}(\Omega)$ for $\mathcal{D}^\infty(\Omega)$. The elements of this space are the \emph{test functions} on $\Omega$.
 \end{definition}
@@ -179,6 +182,7 @@ Let $\theta\ge0$ be a test function on $\mathbb{R}$ with $\theta\ne0$.
 
 \begin{proposition}[Continuous operations on test functions]\label{prop:operations-test-functions}
 \uses{def:test-function-space, def:locally-integrable-function}
+\origin{\cite[Theorem~2.6, p.~15, and~(3.3), p.~27]{Grubb2009} (items (3) to (5) for $m=\infty$)}
 \source{\cite[Sections~6.11 to~6.15]{Rudin1991} (in terms of distributions, for $m=\infty$); \cite[Proposition~23.4]{Treves1967} (differential operators)}
 \begin{enumerate}
 \item If $\Omega'\subseteq\Omega$ is open, the extension of functions by $0$ is a continuous injective linear map $\mathcal{D}^m(\Omega')\to\mathcal{D}^m(\Omega)$.
@@ -196,6 +200,7 @@ All these maps are linear, and in each case we verify condition (d) of Theorem~\
 
 \begin{theorem}[Approximation by test functions]\label{thm:regularisation-test-functions}
 \uses{def:test-function-space, lem:mollification}
+\origin{\cite[proof of Theorem~3.15, p.~41]{DuistermaatKolk2010} (the convergence, for $m<\infty$); \cite[Lemma~3.17, p.~42]{Grubb2009} (the convergence, for $m=\infty$ and $\Omega=\mathbb{R}^n$)}
 \source{\cite[Lemma~15.2 and Theorem~15.3]{Treves1967}}
 Let $\varphi\in\mathcal{D}^m(\Omega)$, let $K=\operatorname{supp}\varphi$, and let $\varepsilon_0>0$ be such that the compact set $L=\{x\in\mathbb{R}^n:\operatorname{dist}(x,K)\le\varepsilon_0\}$ is contained in $\Omega$. For $0<\varepsilon\le\varepsilon_0$ we have
 \[

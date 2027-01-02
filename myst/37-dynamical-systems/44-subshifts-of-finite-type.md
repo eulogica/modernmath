@@ -706,13 +706,15 @@ analogue over countable groups for linear subshifts whose alphabet is a vector s
 {cite}`CeccheriniSilbersteinCoornaertPhung2022`).
 
 The tilings of the plane by translates of finitely many given unit squares with coloured edges, in which the vertices of the squares have
-integer coordinates and abutting edges have the same colour, form a subshift of finite type over the group $\mathbb{Z}^2$. Wang asked
-whether there is a method to decide which finite sets of squares admit such a tiling (p. 177 of {cite}`Robinson1971`). Berger proved in a
-paper of 1966, which we have not seen, that there is none, and found a finite set of squares that admits tilings of the plane but no
-periodic ones; Robinson reduced the number of the squares in such a set to $52$ (pp. 178 and 180 of {cite}`Robinson1971`). So
-{prf:ref}`cor-zeta-functions-of-finite-type`(2) fails over $\mathbb{Z}^2$: a nonempty subshift of finite type need not contain a
-configuration with a finite orbit. Moreover, no algorithm decides whether finitely many forbidden patterns define a nonempty subshift over
-$\mathbb{Z}^2$ (pp. 448–449 of {cite}`Marcus2023`).
+integer coordinates and abutting edges have the same colour, form a subshift of finite type over the group $\mathbb{Z}^2$. Wang asked whether
+there is a method to decide which finite sets of squares admit such a tiling (p. 177 of {cite}`Robinson1971`). Berger proved in a memoir of 1966
+that there is none (Corollary 4-1, p. 36 of {cite}`Berger1966`). The memoir reports that Moore and Wang had shown, in unpublished notes, that
+there would be such a method if every finite set of squares that admits tilings of the plane admitted a periodic one (p. 3 of
+{cite}`Berger1966`), and it gives a finite set of squares that admits tilings of the plane but no periodic ones (Theorem 3-7, p. 27 of
+{cite}`Berger1966`). It has $20426$ squares, most of which occur in no tiling (p. 12 of {cite}`Berger1966`); Robinson reduced the number of the
+squares in such a set to $52$ (pp. 178 and 180 of {cite}`Robinson1971`). So {prf:ref}`cor-zeta-functions-of-finite-type`(2) fails over
+$\mathbb{Z}^2$: a nonempty subshift of finite type need not contain a configuration with a finite orbit. Moreover, no algorithm decides whether
+finitely many forbidden patterns define a nonempty subshift over $\mathbb{Z}^2$ (pp. 448–449 of {cite}`Marcus2023`).
 
 % formalisation-note
 

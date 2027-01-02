@@ -667,7 +667,9 @@ the transformations of the group permute the measures of the disintegration (p. 
 book of 1981 proves this for commutative groups and for probability measures on compact metric spaces: the existence and uniqueness of the
 measures are his Theorem 5.8, and the equivariance is his Proposition 5.9 (pp. 103 and 108–110 of {cite}`Furstenberg1981`). In that book a
 homomorphism of measure-preserving systems is a map between the algebras of measurable sets modulo null sets, and the maps of points are the
-standard examples (Definition 5.4, p. 101 of {cite}`Furstenberg1981`).
+standard examples (Definition 5.4, p. 101 of {cite}`Furstenberg1981`). Glasner's book of 2003 observes the equivariance for the actions of
+countable groups on standard probability spaces (p. 159 of {cite}`Glasner2003`), and remarks that it follows from the invariance of the
+measure and the uniqueness of the disintegration (p. 177 of {cite}`Glasner2003`).
 
 A theorem of Rokhlin, which Furstenberg, Katznelson, and Ornstein report for invertible ergodic maps, says that an ergodic extension can be
 identified with a skew product of the factor and one probability space, and then the fibre measures are copies of the measure of this space
@@ -675,8 +677,10 @@ identified with a skew product of the factor and one probability space, and then
 metric theory of dynamical systems {cite:p}`Rokhlin1949Selected`, in which we have not looked it up. Kechris reports the theorem for the
 ergodic actions of countable groups (p. 69 of {cite}`Kechris2010`). That the fibre measures either have no atoms or are uniformly
 distributed on sets with the same number of elements is stated by Glasner, Host, and Rudolph for the ergodic joinings of two invertible
-ergodic maps, considered as extensions of one of the two maps (p. 134 of {cite}`GlasnerHostRudolph1992`).
-{prf:ref}`thm-fibres-of-ergodic-extensions` is the corresponding statement for the actions of all groups.
+ergodic maps, considered as extensions of one of the two maps (p. 134 of {cite}`GlasnerHostRudolph1992`). Glasner's book proves it for the
+ergodic actions of countable groups on standard probability spaces, as a step in the proof of Rokhlin's theorem for these actions (Theorem
+3.18, pp. 69–70 of {cite}`Glasner2003`). {prf:ref}`thm-fibres-of-ergodic-extensions` is the corresponding statement for the actions of all
+groups.
 
 {prf:ref}`def-factor-map-of-actions` is the one of Kechris (p. 68 of {cite}`Kechris2010`), without conditions on the semigroup and the
 spaces. Kerr and Li require the equations at every point of an invariant conull set (Definitions 1.4 and 1.6, pp. 5–6 of
