@@ -191,7 +191,7 @@
       The [limit sets](37-dynamical-systems/42-omega-limit-sets) and the
       [non-wandering points](37-dynamical-systems/47-non-wandering-points) of a map or a flow
       describe its orbits for large times. In a
-      [gradient system](37-dynamical-systems/157-gradient-systems) a function decreases along
+      [gradient system](37-dynamical-systems/159-gradient-systems) a function decreases along
       all orbits, and the limit sets consist of its critical points. A map is
       [topologically transitive](37-dynamical-systems/48-topological-transitivity) if every
       nonempty open set meets every other one after some number of steps, and
@@ -448,14 +448,14 @@
     canonical transformations in ModernMath.
   about:
     - >-
-      A [Hamiltonian system](37-dynamical-systems/156-hamiltonian-systems) is a system of
+      A [Hamiltonian system](37-dynamical-systems/158-hamiltonian-systems) is a system of
       differential equations for positions and momenta that is given by the partial
       derivatives of one function. The equations of motion of classical mechanics are of
       this kind. The page derives them from Lagrange's equations and from a variational
       principle, and it treats first integrals, Poisson brackets, the preservation of
       volume, and the stability of equilibria.
     - >-
-      A [canonical transformation](37-dynamical-systems/158-canonical-transformations) is a
+      A [canonical transformation](37-dynamical-systems/160-canonical-transformations) is a
       change of variables that preserves the form of Hamilton's equations. The page
       contains generating functions and the solution of the equations by the
       Hamilton–Jacobi equation.
