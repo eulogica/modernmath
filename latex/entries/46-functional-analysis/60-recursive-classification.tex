@@ -46,7 +46,9 @@ C*-algebras and need not be separable or preliminary. Put
 Q(I)=M(I)/I,\qquad q_I:M(I)\longrightarrow Q(I),
 \]
 with $M(0)=Q(0)=0$. Homomorphisms are *-homomorphisms; attaching
-homomorphisms may be degenerate or zero.
+homomorphisms may be degenerate or zero. The groups $K_0(A)$ and
+$K_1(A)$ of a C*-algebra $A$ are those of Definition~\ref{def:k-zero-cstar}
+and Remark~\ref{rem:cuntz-k-theory}.
 
 For a preliminary algebra $A$, irreducibles with the same primitive
 kernel are equivalent: the corresponding quotient is a full matrix
@@ -377,7 +379,7 @@ classes.
 \end{proof}
 
 \begin{proposition}[Structure and ordered $K$-theory of the convergent family]\label{prop:rcl-convergent-structure}
-\uses{prop:rcl-convergent-moduli}
+\uses{prop:rcl-convergent-moduli, rem:cuntz-k-theory}
 \origin{\cite[Proposition~2.6]{LupiniRecursive2026}}
 Choose projections $p_n\in M_n$ of ranks $1\leq r_n\leq n$, and
 put $p=(p_n)$ and $I=\bigoplus_nM_n$. The algebra corresponding to
@@ -931,6 +933,7 @@ subset $C\subset U$ has unital $I_C$, hence $Q(I_C)=0$;
 spectral admissibility therefore prevents it from acquiring boundary points.
 
 \begin{example}[The doubled-endpoint family and multiplicity]\label{ex:rcl-multiplicity}
+\uses{rem:cuntz-k-theory}
 \origin{\cite[Example~3.4]{LupiniRecursive2026}}
 \source{\cite[Section~6, p.~147]{Vasilev1966}}
 For positive $p,q$ and $N=p+q$, let
@@ -2759,7 +2762,7 @@ projection but different multiplicities.
 \end{remark}
 
 \begin{example}[Endpoint matrices and dimension-drop $K$-theory]\label{ex:rcl-nccw-computation}
-\uses{lem:rcl-interval-straightening}
+\uses{lem:rcl-interval-straightening, rem:cuntz-k-theory}
 \origin{\cite[Example~8.5]{LupiniRecursive2026}}
 \source{\cite[Section~11.2]{Pedersen1999}; \cite[Example~1.5]{Phillips2007}}
 Let $B=\bigoplus_{j=1}^sM_{m_j}$, $D=\bigoplus_{i=1}^tM_{n_i}$,
@@ -3489,7 +3492,7 @@ upper bound.
 \end{proof}
 
 \begin{proposition}\label{prop:la-rcl-convergent}
-\uses{thm:la-rcl-recursive, def:la-spr-ranks, ex:rcl-unbounded}
+\uses{thm:la-rcl-recursive, def:la-spr-ranks, ex:rcl-unbounded, rem:cuntz-k-theory}
 \origin{\cite[Proposition~2.5, Proposition~2.6, Proposition~10.2]{LupiniRecursive2026}}
 \source{\cite[Proposition~2.5]{LupiniRecursive2026}; \cite[Definition~6.1]{Niemiec2013};
   \cite[Proposition~2.6]{LupiniRecursive2026}; \cite[Proposition~10.2]{LupiniRecursive2026}}
@@ -3640,7 +3643,7 @@ $(\ell_P,\mathrm{rk}_{P},\mathrm{rk}_{F})=(1,2,1)$, whereas $SU(2)$, whose
 irreducible degrees are $1,2,3,\ldots$, gives $(1,\omega,1)$.
 
 \begin{example}[The infinite dihedral group]\label{ex:rcl-dihedral-invariant}
-\uses{def:rcl-imported-ranks, ex:rcl-nccw-computation}
+\uses{def:rcl-imported-ranks, ex:rcl-nccw-computation, rem:cuntz-k-theory}
 \origin{\cite[Example~10.3]{LupiniRecursive2026}}
 \source{\cite[Proposition~1.1, Theorem~1.3, and its proof, pp.~279--280]{RaeburnSinclair1989};
   \cite[Section~3, pp.~71--73]{Pedersen1968};

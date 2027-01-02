@@ -56,7 +56,9 @@ Q(I)=M(I)/I,\qquad q_I:M(I)\longrightarrow Q(I),
 $$
 
 with $M(0)=Q(0)=0$. Homomorphisms are *-homomorphisms; attaching
-homomorphisms may be degenerate or zero.
+homomorphisms may be degenerate or zero. The groups $K_0(A)$ and
+$K_1(A)$ of a C*-algebra $A$ are those of {prf:ref}`def-k-zero-cstar`
+and {prf:ref}`rem-cuntz-k-theory`.
 
 For a preliminary algebra $A$, irreducibles with the same primitive
 kernel are equivalent: the corresponding quotient is a full matrix
