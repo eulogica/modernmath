@@ -527,17 +527,20 @@ credits the case of tori to Berg (Theorem 9 and the following remark, p. 406 of 
 have not seen. The proofs on this page follow Bowen's method. Walters's book has the formula for affine maps of the torus with a surjective
 linear part, for the topological entropy and for the entropy with respect to the Haar measure (Theorem 8.15, p. 203 of {cite}`Walters1982`).
 
-The inequality between the two kinds of entropy was proved by Goodwyn in 1968 {cite:p}`Goodwyn1969`, as Walters reports (p. 187 of
-{cite}`Walters1982`). Bowen's paper of 1971 has a proof for the compact metric spaces of finite covering dimension. It uses partitions for
-which every small ball meets a bounded number of members. This proves the inequality with an error that does not depend on the map, and the
-error is removed by an application to the powers of the map (Proposition 5, pp. 404–405 of {cite}`Bowen1971`). The proof of
-{prf:ref}`thm-goodwyn-inequality-on-the-torus` is this proof for the torus. Walters gives a proof for all compact metric spaces that is due
-to Misiurewicz and removes an error in the same way (Theorem 8.6, pp. 188–189 of {cite}`Walters1982`). The lower bound for the entropy with
-respect to the Haar measure, by the measures of Bowen balls, is that of Bowen (Proposition 7, pp. 405–406 of {cite}`Bowen1971`), which
-Walters gives for the affine transformations of compact metrizable groups (Theorem 8.11, p. 197 of {cite}`Walters1982`). If the entropy of
-such a transformation with respect to the Haar measure is finite, then the Haar measure is the only measure of maximal entropy if and only
-if it is ergodic. Walters's book credits this result to Berg {cite:p}`Berg1969`, to Conze, and to an earlier paper of Walters (p. 194 of
-{cite}`Walters1982`). The papers of Goodwyn and Berg we have not seen.
+The inequality between the two kinds of entropy was conjectured by Adler, Konheim, and McAndrew for the homeomorphisms of a compact space,
+as Goodwyn reports (p. 679 of {cite}`Goodwyn1969`). Goodwyn proved it in 1969 for the continuous maps of a compact metric space (Theorem 4,
+p. 687 of {cite}`Goodwyn1969`). The paper first treats the shift on the sequences of points of an $n$-dimensional cube. Closed covers of the
+cube by small boxes, of which at most $n+1$ have a common point, give the inequality with the error $\log(n+1)$, and the error is removed by
+an application to the powers of the map (Corollaries 1 and 2, p. 683 of {cite}`Goodwyn1969`). Bowen's paper of 1971 has another proof, for
+the compact metric spaces of finite covering dimension. It uses partitions for which every small ball meets a bounded number of members.
+This proves the inequality with an error that does not depend on the map, and the error is removed in the same way (Proposition 5, pp.
+404–405 of {cite}`Bowen1971`). The proof of {prf:ref}`thm-goodwyn-inequality-on-the-torus` is this proof for the torus. Walters gives a
+proof for all compact metric spaces that is due to Misiurewicz and removes an error in the same way (Theorem 8.6, pp. 188–189 of
+{cite}`Walters1982`). The lower bound for the entropy with respect to the Haar measure, by the measures of Bowen balls, is that of Bowen
+(Proposition 7, pp. 405–406 of {cite}`Bowen1971`), which Walters gives for the affine transformations of compact metrizable groups (Theorem
+8.11, p. 197 of {cite}`Walters1982`). If the entropy of such a transformation with respect to the Haar measure is finite, then the Haar
+measure is the only measure of maximal entropy if and only if it is ergodic. Walters's book credits this result to Berg {cite:p}`Berg1969`,
+to Conze, and to an earlier paper of Walters (p. 194 of {cite}`Walters1982`). Berg's paper we have not seen.
 
 Walters also shows that the entropy of an expansive toral automorphism is the exponential growth rate of the number of its periodic points,
 and adds that this holds for every ergodic toral automorphism, with a more delicate proof (Theorem 8.18, p. 205 of {cite}`Walters1982`).
