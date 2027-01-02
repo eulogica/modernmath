@@ -173,7 +173,10 @@ $-x=y-(x+y)$ belongs to $C$. Hence $x\in\operatorname{lin}(C)$ and $z=0$. If $\p
 Let $\langle\cdot,\cdot\rangle\colon V\times W\to K$ be a bilinear map, which we call a *pairing*. The *dual cone* of a set $S\subseteq V$ and the dual cone of a set $T\subseteq W$ are
 
 $$
-S^*=\{y\in W:\langle x,y\rangle\ge0\text{ for all }x\in S\},\qquad T^*=\{x\in V:\langle x,y\rangle\ge0\text{ for all }y\in T\}.
+\begin{aligned}
+S^*&=\{y\in W:\langle x,y\rangle\ge0\text{ for all }x\in S\},\\
+T^*&=\{x\in V:\langle x,y\rangle\ge0\text{ for all }y\in T\}.
+\end{aligned}
 $$
 
 The pairings that we use are the following.
