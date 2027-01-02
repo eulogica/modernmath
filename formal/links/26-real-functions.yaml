@@ -2206,3 +2206,608 @@ thm:chain-rule-for-continuous-functions-of-bounded-variation:
       bounded variation is not in the declaration. Several functions and the
       additional variable t of (2) are not treated.
     checked: 2027-01-02
+
+
+# 20-sequences-of-real-numbers
+
+def:limit-real-sequence:
+  - decl: [Filter.Tendsto, Metric.tendsto_atTop, Filter.tendsto_atTop_atTop, BddAbove, Bornology.IsBounded]
+    match: definition
+    note: >-
+      Mathlib defines limits by filters. The second declaration is the condition of item (1), for sequences
+      in a metric space, and the third one is the condition for the limit ∞ in item (2), with a weak
+      inequality. The one for the limit -∞ is similar. The sequence is bounded above or bounded if the set of its
+      terms is, and BddBelow is the dual notion. Subsequences are compositions with strictly increasing maps.
+    checked: 2027-01-02
+
+ex:powers-of-a-number:
+  - decl: [one_add_mul_le_pow, one_add_mul_self_lt_rpow_one_add, tendsto_pow_atTop_atTop_of_one_lt, tendsto_pow_atTop_nhds_zero_of_abs_lt_one]
+    match: partial
+    note: >-
+      Bernoulli's inequality, for h ≥ -2, its strict form for h ≥ -1, h ≠ 0, and a real exponent larger than 1, and the
+      limits of the powers for q > 1 and for |q| < 1. The statement on q ≤ -1 was not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+prop:limits-and-order:
+  - decl: [tendsto_order, tendsto_nhds_unique, Filter.Tendsto.comp, StrictMono.tendsto_atTop, Filter.Tendsto.congr', Metric.isBounded_range_of_tendsto, le_of_tendsto_of_tendsto_of_frequently, tendsto_of_tendsto_of_tendsto_of_le_of_le', Filter.tendsto_atTop_mono', EReal.tendsto_coe, EReal.tendsto_coe_nhds_top_iff, EReal.tendsto_coe_nhds_bot_iff]
+    match: general
+    note: >-
+      For filters and for spaces with the order topology. Limits in [-∞,∞] are those of the sequence in the extended
+      real numbers, by the last three declarations. Item (3) is the composition with a strictly increasing sequence of
+      indices, and the change of finitely many terms (Filter.Tendsto.congr').
+    checked: 2027-01-02
+
+thm:algebra-of-limits:
+  - decl: [Filter.Tendsto.zero_mul_isBoundedUnder_le, Filter.Tendsto.mul, Filter.Tendsto.const_mul, Filter.Tendsto.eventually_ne, Filter.Tendsto.div, Filter.Tendsto.mabs]
+    match: general
+    note: >-
+      For normed rings, topological monoids, topological fields, and ordered groups. The attribute to_additive derives
+      the rule for sums from the second declaration, and item (5) from the last one.
+    checked: 2027-01-02
+
+prop:rules-infinite-limits:
+  - decl: [Filter.tendsto_atTop_mul_right_of_le', Filter.Tendsto.atTop_mul_const, Filter.tendsto_atTop_mono', Filter.Tendsto.atTop_mul_pos, Filter.Tendsto.atTop_mul_atTop₀, tendsto_bdd_div_atTop_nhds_zero, Filter.Tendsto.inv_tendsto_nhdsGT_zero]
+    match: partial
+    note: >-
+      Items (1)--(3). The attribute to_additive derives item (1) from the first declaration. By
+      the next two aₙbₙ tends to ∞, because it is at least c aₙ, and the two after them are the cases of a limit b of
+      (bₙ). The declaration before the last one gives the first limit in item (3), for |bₙ| and |aₙ|. The examples in
+      item (4) were not found in Mathlib at this commit.
+    checked: 2027-01-02
+
+ex:limits-of-quotients:
+  - decl: [Polynomial.div_tendsto_atTop_leadingCoeff_div_of_degree_eq, Polynomial.div_tendsto_atTop_zero_of_degree_lt, Polynomial.div_tendsto_atTop_of_degree_gt, Polynomial.div_tendsto_atBot_of_degree_gt]
+    match: partial
+    note: >-
+      Item (1), for a real variable that tends to ∞.
+    checked: 2027-01-02
+
+thm:monotone-sequences:
+  - decl: [tendsto_atTop_ciSup, Filter.tendsto_atTop_atTop_of_monotone', tendsto_atTop_of_monotone]
+    match: general
+    note: >-
+      For monotone nets in a conditionally complete linear order with the order topology. The statements on
+      decreasing sequences are the dual ones.
+    checked: 2027-01-02
+
+thm:nested-intervals:
+  - decl: [ciSup_mem_iInter_Icc_of_antitone_Icc, Monotone.ciSup_mem_iInter_Icc_of_antitone]
+    match: partial
+    note: >-
+      The supremum of the left end points lies in all intervals, so the intersection is not empty. This is stated in a
+      conditionally complete lattice, for a decreasing sequence of intervals and for an increasing and a decreasing
+      sequence of end points. The formula for the intersection and item (2) are not stated.
+    checked: 2027-01-02
+
+thm:bolzano-weierstrass-sequences:
+  - decl: [exists_increasing_or_nonincreasing_subseq, tendsto_subseq_of_bounded, CompactSpace.tendsto_subseq, tendsto_nhds_of_unique_mapClusterPt, MapClusterPt.tendsto_subseq]
+    match: general
+    note: >-
+      Item (1) for a transitive relation, item (2) in a proper metric space, and items (3) and (4) in a compact space
+      with countable bases of neighbourhoods, such as [-∞,∞]. By the last declaration every cluster point of the
+      sequence is the limit of a subsequence, and by the one before it the sequence converges if it has only one
+      cluster point.
+    checked: 2027-01-02
+
+thm:cauchy-criterion-sequences:
+  - decl: [Metric.cauchySeq_iff, Filter.Tendsto.cauchySeq, cauchySeq_tendsto_of_complete, cauchySeq_of_le_geometric, dist_le_of_le_geometric_of_tendsto]
+    match: general
+    note: >-
+      For complete metric spaces. That the real line is complete is the instance Real.instCompleteSpace.
+    checked: 2027-01-02
+
+prop:limsup-sequences:
+  - decl: [Filter.limsup_eq_iInf_iSup_of_nat, Filter.limsup_le_iff, Filter.le_limsup_iff, isGreatest_mapClusterPt_limsup, exists_seq_tendsto_limsup, tendsto_of_le_liminf_of_limsup_le, Filter.Tendsto.limsup_eq, Filter.limsup_le_limsup]
+    match: general
+    note: >-
+      For filters, and for orders such as [-∞,∞], in which the sequence is taken. The second and the third
+      declaration are item (1): u ≤ x and x ≤ u are each equivalent to one of the two properties for x, so u is the
+      only element with both. In item (2) the limits of subsequences are replaced by cluster points. The statements
+      for the limit inferior are the dual ones.
+    checked: 2027-01-02
+
+thm:number-e:
+  - decl: [Real.exp_bound', Real.sum_le_exp_of_nonneg, Real.tendsto_one_add_div_pow_exp]
+    match: partial
+    note: >-
+      Item (2), and the limit of (1 + 1/n)ⁿ in item (1). For x = 1 the first declaration is e ≤ sₙ + 1/(n!·n), and
+      for n + 1 in place of n it gives the strict inequality. By the second one sₙ < sₙ₊₁ ≤ e. Mathlib defines e
+      as exp(1), which is item (4).
+    checked: 2027-01-02
+  - decl: [TauCeti.monotone_one_add_inv_pow, Real.one_add_inv_pow_lt_exp, TauCeti.transcendental_exp_of_isAlgebraic]
+    source: tauceti
+    match: partial
+    note: >-
+      Parts of item (1), and item (3). The sequence (1 + 1/n)ⁿ is increasing, in every ordered field, and its terms
+      are smaller than e. The last declaration says for α = 1 that e is transcendental, so e is irrational. That the
+      sequence is strictly increasing, and the statements on (1 + 1/n)ⁿ⁺¹, were not found in Mathlib or Tau Ceti at
+      these commits.
+    checked: 2027-01-02
+
+thm:exponential-limit:
+  - decl: [Complex.tendsto_one_add_pow_exp_of_tendsto, Real.tendsto_one_add_pow_exp_of_tendsto, Complex.tendsto_one_add_div_pow_exp, Real.tendsto_one_add_div_pow_exp]
+    match: same
+    note: >-
+      The hypothesis is that n g(n) tends to t, and the conclusion is about (1 + g(n))ⁿ.
+    checked: 2027-01-02
+
+prop:growth-of-sequences:
+  - decl: [tendsto_rpow_neg_atTop, isLittleO_log_rpow_atTop, tendsto_rpow_div, Real.continuous_const_rpow, isLittleO_rpow_exp_pos_mul_atTop, FloorSemiring.tendsto_pow_div_factorial_atTop, tendsto_factorial_div_pow_self_atTop]
+    match: general
+    note: >-
+      The declarations for items (1)--(3) are about a real variable that tends to ∞. The second limit in item (2) is
+      the continuity of x ↦ cˣ at 0, for x = 1/n. In item (3) the power qˣ is written exp(bx) with b = log q.
+    checked: 2027-01-02
+
+thm:stolz-cesaro:
+  - decl: Filter.Tendsto.cesaro
+    match: partial
+    note: >-
+      Item (2) for a real limit.
+    checked: 2027-01-02
+  - decl: TauCeti.isLittleO_sum_range_sub
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for a real limit ℓ, for sequences in normed groups. Take bₙ for G(n), which may be assumed not
+      negative, and aₙ₊₁ - aₙ - (ℓ - 1)(bₙ₊₁ - bₙ) for S(n). The cases ℓ = ∞ and ℓ = -∞ and items (3) and (4)
+      were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+# 21-continuous-functions-of-one-variable
+
+def:limit-of-function:
+  - decl: [AccPt, Filter.Tendsto, nhdsWithin, ContinuousAt, ContinuousWithinAt, Metric.tendsto_nhdsWithin_nhds]
+    match: definition
+    note: >-
+      The first declaration is the accumulation point, with a filter in place of the set D. Limits are defined by
+      filters: the filter of a limit at a is that of the neighbourhoods of a in the punctured domain, or to one side of
+      a, and for a = ∞ or for the limit ∞ it is atTop. The last declaration is the condition with ε and δ, which
+      Mathlib states for all x in the set with distance from a less than δ, so the point a has to be removed from the
+      set. Asymptotes have no name of their own. They are written as the limits in item (5).
+    checked: 2027-01-02
+
+ex:limits-of-functions:
+  - decl: [tendsto_floor_right', tendsto_floor_left', continuousOn_floor]
+    match: partial
+    note: >-
+      Item (3), for the integer part in an ordered ring: the limits from the right and from the left at an integer, and
+      the continuity on the intervals [n, n + 1).
+    checked: 2027-01-02
+
+prop:function-limits-by-sequences:
+  - decl: [Filter.exists_seq_tendsto, Filter.tendsto_iff_seq_tendsto, tendsto_nhds_iff_seq_tendsto]
+    match: partial
+    note: >-
+      Items (1) and (3). The first two declarations are for a filter with a countable basis, and they give the two
+      claims of item (1). The third one is item (3), for Fréchet--Urysohn spaces. Item (2), where the limits along
+      the sequences are not assumed to be equal, was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+prop:rules-for-function-limits:
+  - decl: [Filter.Tendsto.mul, Filter.Tendsto.div, Filter.Tendsto.mabs, le_of_tendsto_of_tendsto, tendsto_of_tendsto_of_tendsto_of_le_of_le', tendsto_order, nhdsWithinLT_sup_nhdsWithinGT, Filter.tendsto_sup, Filter.Tendsto.comp, tendsto_nhdsWithin_of_tendsto_nhds_of_eventually_within]
+    match: general
+    note: >-
+      For filters. The attribute to_additive derives the rule for sums and the one for the absolute value from the
+      first and the third declaration. Item (4): the filter of the punctured neighbourhoods of a in D is the supremum
+      of the filters to the left and to the right of a. Item (5) is the composition of limits. By the last declaration
+      f(x) tends to b within the points different from b.
+    checked: 2027-01-02
+
+thm:continuous-functions-rules:
+  - decl: [ContinuousAt.mul, Filter.Tendsto.mabs, ContinuousAt.sup, ContinuousAt.eventually_ne, ContinuousAt.div, ContinuousAt.comp, Polynomial.continuous]
+    match: general
+    note: >-
+      For functions on a topological space, such as D. The attribute to_additive derives the rule for sums and the one
+      for the absolute value from the first two declarations, and the rule for the minimum is the dual of the one for
+      the maximum.
+    checked: 2027-01-02
+
+thm:intermediate-value-bisection:
+  - decl: [intermediate_value_Icc, intermediate_value_Icc']
+    match: partial
+    note: >-
+      Item (2), for functions on an interval of a conditionally complete dense linear order.
+    checked: 2027-01-02
+  - decl: TauCeti.NewtonTypeMethodsAndAlgorithmicDifferentiation.exists_bisection_root
+    source: tauceti
+    match: partial
+    note: >-
+      Item (1) for f(a) < 0 ≤ f(b), with the same error bound. If f is zero at a midpoint, the construction
+      goes on with the left half.
+    checked: 2027-01-02
+
+ex:zeros-by-bisection:
+  - decl: [IsRealClosed, exists_mem_Icc_isFixedPt_of_mapsTo]
+    match: partial
+    note: >-
+      Items (2) and (3). That every polynomial of odd degree has a zero is the last of the three conditions in the
+      definition of a real closed field, and Mathlib proves in Mathlib/FieldTheory/IsRealClosed/Real.lean that ℝ is
+      one.
+    checked: 2027-01-02
+
+thm:extreme-value-interval:
+  - decl: [IsCompact.exists_isMinOn, IsCompact.exists_isMaxOn, Continuous.exists_forall_le]
+    match: general
+    note: >-
+      For nonempty compact sets, and for continuous functions that tend to ∞ outside the compact sets of a
+      topological space.
+    checked: 2027-01-02
+
+cor:images-of-intervals:
+  - decl: [IsPreconnected.image, isPreconnected_iff_ordConnected, ContinuousOn.image_Icc]
+    match: general
+    note: >-
+      The first claim follows from the first two declarations: the intervals are the preconnected subsets of the
+      line.
+    checked: 2027-01-02
+
+thm:uniform-continuity-interval:
+  - decl: [IsCompact.uniformContinuousOn_of_continuous, continuousOn_Icc_extendFrom_Ioo]
+    match: partial
+    note: >-
+      Item (2), for compact sets in uniform spaces, and one direction of item (3): the second declaration extends the
+      function to the closed interval, where it is uniformly continuous. Item (1) was not found in Mathlib or Tau Ceti
+      at these commits.
+    checked: 2027-01-02
+  - decl: UniformContinuousOn.exists_tendsto_nhdsWithin
+    source: tauceti
+    match: partial
+    note: >-
+      The other direction of item (3): a uniformly continuous function on a set with values in a complete space has a
+      limit at every point of the closure. Together with the declarations of Mathlib this gives items (2) and (3).
+    checked: 2027-01-02
+
+ex:uniform-continuity-on-line:
+  - decl: Real.abs_sqrt_sub_sqrt_le
+    source: tauceti
+    match: partial
+    note: >-
+      The inequality |√t - √s| ≤ √|t - s| in item (3), which gives the uniform continuity with δ = ε². Mathlib's square
+      root is 0 for negative numbers, and the inequality holds for all real numbers.
+    checked: 2027-01-02
+
+thm:monotone-functions-interval:
+  - decl: [Monotone.tendsto_nhdsLT, Monotone.leftLim_le, Monotone.rightLim_le_leftLim, Monotone.continuousAt_iff_leftLim_eq_rightLim, Monotone.countable_not_continuousAt, Monotone.continuous_of_surjective, IsPreconnected.image, isPreconnected_iff_ordConnected]
+    match: general
+    note: >-
+      For functions on a linear order with the order topology, such as the interval I with the topology of a subspace
+      (orderTopology_of_ordConnected). The first three declarations are item (1), where the limit from the right is the
+      dual of the limit from the left, and the next two are item (2). If f(I) is an interval, the function from I onto
+      f(I) is continuous by Monotone.continuous_of_surjective. The last two declarations are the other direction of
+      item (3). The statements for decreasing functions are the dual ones.
+    checked: 2027-01-02
+
+thm:continuous-inverse-interval:
+  - decl: [Continuous.strictMono_of_inj, StrictMonoOn.orderIso, OrderIso.continuous, induced_topology_le_preorder, IsPreconnected.image, isPreconnected_iff_ordConnected]
+    match: general
+    note: >-
+      For functions on a conditionally complete dense linear order with the order topology, such as the interval I with
+      the topology of a subspace (orderTopology_of_ordConnected). The first declaration is item (1). A strictly monotone
+      function gives an order isomorphism of I onto f(I), whose inverse is continuous for the order topology of f(I). By
+      the fourth declaration the topology of f(I) as a subspace is finer, so the inverse is continuous for it too. The
+      last two declarations say that f(I) is an interval in item (3).
+    checked: 2027-01-02
+
+ex:continuity-of-roots:
+  - decl: [Real.rpow_inv_natCast_pow, Real.pow_rpow_inv_natCast, Real.strictMonoOn_rpow_Ici_of_exponent_pos, Real.continuous_rpow_const, Real.rpow_add_le_add_rpow, IsRealClosed.exists_eq_pow_of_odd, Odd.strictMono_pow]
+    match: partial
+    note: >-
+      The n-th root of a number y ≥ 0 is the power with the exponent 1/n. The first two declarations say that it is the only
+      root, and the next two that it is strictly increasing and continuous. For the exponent 1/n the fifth one is the
+      bound for the difference of two roots. By the last two every real number has exactly one n-th root if n is odd. The
+      continuity of this root on ℝ is not stated.
+    checked: 2027-01-02
+
+ex:dirichlet-function:
+  - decl: Real.not_continuousAt_indicator_rat
+    source: tauceti
+    match: partial
+    note: >-
+      The function is not continuous at any point. The statements on the limits from one side and on the function x f(x)
+      are not there.
+    checked: 2027-01-02
+
+# 22-elementary-functions
+
+thm:exponential-function-real:
+  - decl: [Real.exp_add, Real.exp_neg, Real.exp_strictMono, Real.tendsto_exp_atTop, Real.tendsto_exp_atBot, Real.add_one_lt_exp, Real.one_sub_lt_exp_neg, Real.hasDerivAt_exp]
+    match: partial
+    note: >-
+      Items (1) and (2), and the derivative that is needed for the easy direction of item (3). The two inequalities
+      are strict for x ≠ 0. The second one is 1 - x < e⁻ˣ, which for x < 1 is eˣ < 1/(1 - x). Together with the
+      declaration of Tau Ceti below they give the whole theorem.
+    checked: 2027-01-02
+  - decl: TauCeti.eq_exp_smul_of_hasDerivWithinAt_smul
+    source: tauceti
+    match: partial
+    note: >-
+      The other direction of item (3), for functions with values in a normed space: if f' = cf between s and t, then
+      f(t) = exp(c(t - s)) f(s). So A = f(s) exp(-cs).
+    checked: 2027-01-02
+
+prop:real-logarithm-rules:
+  - decl: [Real.strictMonoOn_log, Real.surjOn_log, Real.log_one, Real.log_exp, Real.tendsto_log_atTop, Real.tendsto_log_nhdsGT_zero, Real.log_mul, Real.log_div, Real.log_rpow, Real.one_sub_inv_le_log_of_pos, Real.log_le_sub_one_of_pos, Real.log_lt_sub_one_of_pos, Real.hasDerivAt_log]
+    match: same
+    note: >-
+      The declaration before the last one is the strict upper bound for x ≠ 1, and for 1/x it is the strict lower
+      bound. Mathlib's logarithm is log |x| for x ≠ 0, so the last declaration is item (3).
+    checked: 2027-01-02
+
+prop:exponentials-to-a-base:
+  - decl: [Real.rpow_def_of_pos, Real.hasStrictDerivAt_const_rpow, Real.strictMono_rpow_of_base_gt_one, Real.strictAnti_rpow_of_base_lt_one, Real.logb, Real.log_div_log, Real.logb_rpow, Real.rpow_logb, Real.logb_mul, Real.logb_rpow_eq_mul_logb_of_pos, Real.mul_logb]
+    match: same
+    note: >-
+      Real.logb_rpow and Real.rpow_logb say that the two functions are inverse to each other, which gives the bijection
+      in item (1) and item (2). The last declaration is the formula for two bases, written as a product.
+    checked: 2027-01-02
+
+thm:cauchy-functional-equations:
+  - decl: [map_real_smul, AddMonoidHom.continuous_of_isBounded_nhds_zero, continuous_of_continuousAt_one, Monotone.measurable, MeasureTheory.Measure.AddMonoidHom.continuous_of_measurable]
+    match: partial
+    note: >-
+      Item (1) for functions that are bounded near 0, continuous at 0, or monotone. The first declaration is the
+      formula for a continuous additive map. The others say that an additive map is continuous if it is bounded
+      near 0, if it is continuous at 0 (by the attribute to_additive), or if it is measurable, as monotone functions
+      are. A function that is only bounded above on an interval is not covered, and items (2)--(4) were not found in
+      Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+prop:growth-of-exponential-and-logarithm:
+  - decl: [tendsto_exp_mul_div_rpow_atTop, isLittleO_log_rpow_rpow_atTop, isLittleO_abs_log_rpow_rpow_nhdsGT_zero, tendsto_rpow_div, Real.continuous_mul_log]
+    match: general
+    note: >-
+      Items (2) and (3) are written as relations of asymptotic smallness, and the exponent of the logarithm is any real
+      number. The second limit in item (4) follows from the last declaration: x log x is continuous, with the value 0
+      at 0, and xˣ = exp(x log x).
+    checked: 2027-01-02
+
+thm:sine-cosine-differential-equation:
+  - decl: [Real.hasSum_cos, Real.hasSum_sin]
+    match: partial
+    note: >-
+      Item (1). Together with the declaration of Tau Ceti below they give the theorem.
+    checked: 2027-01-02
+  - decl: IsPreconnected.eq_exp_sub_smul_of_hasDerivWithinAt
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2) after a change of the unknown function. The declaration solves z' = a(x)z on an interval by the
+      exponential function of an antiderivative of a. For z = f' + if the equation f'' = -f is z' = iz. So
+      z(x) = exp(i(x - x₀)) z(x₀), and the imaginary part is the formula in item (2).
+    checked: 2027-01-02
+
+prop:trigonometric-formulas:
+  - decl: [Real.cos_two_mul', Real.cos_two_mul, Real.cos_two_mul_eq_one_sub, Real.sin_two_mul, Real.two_mul_cos_mul_cos, Real.two_mul_sin_mul_sin, Real.two_mul_sin_mul_cos, Real.cos_add_cos, Real.cos_sub_cos, Real.sin_add_sin]
+    match: same
+    note: >-
+      Each formula is a declaration of its own.
+    checked: 2027-01-02
+
+thm:periods-and-values:
+  - decl: [Real.cos_add_pi_div_two, Real.sin_add_pi_div_two, Real.cos_antiperiodic, Real.sin_antiperiodic, Real.sin_eq_zero_iff, Real.cos_eq_zero_iff, Real.cos_periodic, Real.sin_periodic, Real.cos_eq_one_iff, Real.strictMonoOn_sin, Real.bijOn_sin, Real.strictAntiOn_cos, Real.bijOn_cos, Real.sin_pi_div_six, Real.cos_pi_div_three, Real.sin_pi_div_four, Real.cos_pi_div_four, Real.sin_pi_div_three, Real.cos_pi_div_six, Real.sin_pi_div_two]
+    match: same
+    note: >-
+      All items. That every period T is a multiple of 2π follows from cos T = 1, which is Real.cos_eq_one_iff. For the
+      cosine take x = 0, and for the sine take x = π/2.
+    checked: 2027-01-02
+
+prop:elementary-limits-at-zero:
+  - decl: [Real.sin_lt, Real.sin_gt_sub_cube, Real.one_sub_sq_div_two_lt_cos, Real.mul_lt_sin, Real.lt_tan, Real.continuous_sinc, hasDerivAt_iff_tendsto_slope_zero, Real.hasDerivAt_exp, Real.hasDerivAt_log, Real.hasDerivAt_rpow_const]
+    match: partial
+    note: >-
+      Item (1) without the upper bound for the cosine, item (2), and item (3) without the second limit. The continuity
+      of the function sin x / x with the value 1 at 0 is the first limit of item (3). The third, the fourth, and the
+      fifth one are the derivatives of the exponential function at 0 and of the logarithm and the power at 1. The last one
+      follows from the fourth one, since (1 + x)^(1/x) = exp(log(1 + x)/x).
+    checked: 2027-01-02
+  - decl: [TauCeti.cos_bound_six, Real.one_sub_cos_eq_sq_div_two_mul_sinc_sq]
+    source: tauceti
+    match: partial
+    note: >-
+      The first declaration gives the upper bound for the cosine in item (1) for |x| ≤ 1. The second one is
+      1 - cos x = (x²/2)(sin(x/2)/(x/2))², which gives the second limit of item (3). The upper bound for all x was not
+      found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+ex:elementary-limits:
+  - decl: [Real.pi_gt_three, Real.pi_lt_d2, tendsto_rpow_sub_one_log, Real.tendsto_one_add_div_rpow_exp]
+    match: partial
+    note: >-
+      Items (1), (3), and (4). The upper bound for π is 3.15. The third declaration is item (3) for p = 1/x, which tends
+      to 0 from the right.
+    checked: 2027-01-02
+
+thm:length-of-circular-arc:
+  - decl: [Complex.norm_exp_I_mul_ofReal_sub_one, eVariationOn]
+    match: partial
+    note: >-
+      The first declaration is item (1) for u = 0, and the general case follows after a multiplication by exp(-iu).
+      The second one is the supremum of the numbers L(t₀,…,tₙ) in item (2), for a map into any metric space.
+    checked: 2027-01-02
+  - decl: [TauCeti.eVariationOn_eq_lintegral_enorm_derivWithin, ContinuousOn.eVariationOn_eq_of_image_eq_sphere]
+    source: tauceti
+    match: partial
+    note: >-
+      Item (2). The supremum for a continuously differentiable curve on [s,t] is the integral of the norm of the
+      derivative, and for u ↦ exp(iu) this norm is 1. The second declaration is the length 2πr of a circle of radius
+      r. Item (3) was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+def:inverse-trigonometric-functions:
+  - decl: [Real.tan, Real.arcsin, Real.arccos, Real.arctan, Real.tanOrderIso]
+    match: definition
+    note: >-
+      The tangent is defined on the whole line, with the value 0 at the zeros of the cosine. The arc sine and the arc
+      cosine are defined on the whole line, with constant values on each side of [-1,1].
+    checked: 2027-01-02
+
+prop:inverse-trigonometric-functions:
+  - decl: [Real.arccos_eq_pi_div_two_sub_arcsin, Real.hasDerivAt_arcsin, Real.hasDerivAt_arccos, Real.hasDerivAt_arctan, Real.tendsto_arctan_atTop, Real.tendsto_arctan_atBot, Real.arctan_inv_of_pos, Real.arctan_inv_of_neg, Real.arctan_add, Real.arctan_add_eq_add_pi, Real.arctan_add_eq_sub_pi]
+    match: same
+    note: >-
+      All items, each in a declaration of its own.
+    checked: 2027-01-02
+
+ex:arctangent-formulas:
+  - decl: [Real.arctan_inv_2_add_arctan_inv_3, Real.sin_arctan, Real.cos_arctan]
+    match: partial
+    note: >-
+      Item (1), and the values of the sine and the cosine at arctan x that are used in item (3).
+    checked: 2027-01-02
+
+def:hyperbolic-functions:
+  - decl: [Real.cosh, Real.sinh, Real.tanh, Real.cosh_eq, Real.sinh_eq, Real.tanh_eq]
+    match: definition
+    note: >-
+      The functions are defined by the complex ones, and the last three declarations are the formulas of this definition.
+    checked: 2027-01-02
+
+prop:hyperbolic-functions:
+  - decl: [Real.cosh_sq_sub_sinh_sq, Real.cosh_add, Real.sinh_add, Real.hasDerivAt_cosh, Real.hasDerivAt_sinh, Real.sinh_strictMono, Real.sinh_bijective, Real.cosh_strictMonoOn, Real.cosh_bijOn, Real.tanh_bijOn, Real.arsinh, Real.sinh_arsinh, Real.arcosh, Real.cosh_arcosh, Real.tanh_artanh, Real.artanh_eq_half_log, Real.hasDerivAt_arsinh, Real.hasDerivAt_arcosh]
+    match: partial
+    note: >-
+      Items (1)--(3) without the monotonicity of the hyperbolic tangent and without its derivative and that of its
+      inverse. The inverse functions of the hyperbolic sine and cosine are defined by the logarithmic formulas.
+      Item (4) was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+  - decl: [Real.tanh_strictMono, Real.hasDerivAt_tanh, Real.one_sub_tanh_sq, Real.hasDerivAt_artanh]
+    source: tauceti
+    match: partial
+    note: >-
+      The parts of items (2) and (3) that are missing above: the hyperbolic tangent is strictly increasing, and the
+      derivatives of it and of its inverse. Together with the declarations of Mathlib they give items (1)--(3).
+    checked: 2027-01-02
+
+# 23-riemann-integral
+
+def:riemann-integral:
+  - decl: [BoxIntegral.HasIntegral, BoxIntegral.IntegrationParams.Riemann]
+    match: related
+    note: >-
+      The integral over a box in ℝⁿ as a limit of sums over tagged partitions, and the parameter for which this is the
+      Riemann integral. For dimension 1 it is the characterisation of the integral in
+      Theorem~\ref{thm:riemann-sums}. The file Archive/RiemannStieltjes.lean of the repository of Mathlib derives the
+      integral from a to b from it. Upper and lower sums were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+ex:riemann-integral-examples:
+  - decl: [BoxIntegral.integral_const, integral_pow, integral_one_div_of_pos]
+    match: partial
+    note: >-
+      The values of the integrals in items (1)--(3), the first one for integrals over boxes in ℝⁿ and the others for the
+      Lebesgue integral. The lower and upper sums and item (4) are not there.
+    checked: 2027-01-02
+
+thm:riemann-sums:
+  - decl: TauCeti.intervalIntegral.tendsto_riemannSum
+    source: tauceti
+    match: partial
+    note: >-
+      The case of a continuous function, of partitions into equal parts, and of the left end points, with the Lebesgue
+      integral as the limit. Item (1) and the equivalence in item (2) were not found in Mathlib or Tau Ceti at these
+      commits.
+    checked: 2027-01-02
+
+prop:rules-for-the-riemann-integral:
+  - decl: [BoxIntegral.integral_add, BoxIntegral.integral_smul, BoxIntegral.integral_nonneg, BoxIntegral.norm_integral_le_of_le_const, BoxIntegral.Integrable.to_subbox, BoxIntegral.Integrable.sum_integral_congr]
+    match: partial
+    note: >-
+      Items (1) and (2), and item (3) for a function that is integrable on the whole box, for integrals over boxes in
+      ℝⁿ that are limits of sums. The monotonicity is the third declaration for g - f. The converse in item (3) and item (4) were
+      not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+  - decl: [exists_eq_interval_average, intervalIntegral.integral_pos]
+    match: partial
+    note: >-
+      Item (5), for the Lebesgue integral, which is equal to the Riemann integral for continuous functions.
+    checked: 2027-01-02
+
+thm:classes-of-riemann-integrable-functions:
+  - decl: [BoxIntegral.integrable_of_continuousOn, BoxIntegral.integrable_of_bounded_and_ae_continuousWithinAt, MonotoneOn.countable_not_continuousWithinAt]
+    match: partial
+    note: >-
+      Items (2) and (4), and the first claim of item (1), for integrals over boxes in ℝⁿ. The second declaration is for
+      bounded functions that are continuous almost everywhere, and by the third one a monotone function is continuous
+      outside a countable set. Items (3) and (5) were not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+  - decl: [AntitoneOn.mul_sum_le_integral_le_mul_sum, AntitoneOn.uniform_mesh_darboux_bounds]
+    source: tauceti
+    match: partial
+    note: >-
+      For a decreasing function on [0,b] and equal parts, the lower and the upper sum of item (1) are bounds for the
+      Lebesgue integral, and their difference tends to 0. The formula for the difference is not stated.
+    checked: 2027-01-02
+
+thm:fundamental-theorem-riemann:
+  - decl: [intervalIntegral.norm_integral_le_of_norm_le_const, intervalIntegral.integral_hasDerivWithinAt_right, MeasureTheory.integral_eq_of_hasDerivAt_off_countable_of_le]
+    match: partial
+    note: >-
+      Both items for the Lebesgue integral, with a countable exceptional set in item (2). A Riemann integrable function
+      has the same Lebesgue integral by Theorem~\ref{thm:riemann-and-lebesgue-integral}.
+    checked: 2027-01-02
+  - decl: [TauCeti.BoxIntegral.HasHenstockIntervalIntegral.norm_le_of_norm_le_const, TauCeti.BoxIntegral.hasDerivWithinAt_henstockPrimitive_of_continuousWithinAt, TauCeti.BoxIntegral.hasHenstockIntervalIntegral_sub_of_primitive, TauCeti.BoxIntegral.hasIntegral_Henstock_of_hasDerivAt_off_countable]
+    source: tauceti
+    match: partial
+    note: >-
+      Both items for the integral of Henstock and Kurzweil, with a countable exceptional set in item (2). A function with
+      a Riemann integral, as a limit of sums, has the same integral in this sense, by BoxIntegral.HasIntegral.mono in
+      Mathlib. That this is the integral of the page is Theorem~\ref{thm:riemann-sums}.
+    checked: 2027-01-02
+
+cor:parts-and-substitution-riemann:
+  - decl: [intervalIntegral.integral_mul_deriv_eq_deriv_mul_of_hasDeriv_right, intervalIntegral.integral_comp_mul_deriv'', MeasureTheory.ContinuousOn.hasBoxIntegral]
+    match: general
+    note: >-
+      Both items for the Lebesgue integral, which is equal to the Riemann integral for the continuous functions in the
+      statement, by the last declaration. The first declaration needs only integrable derivatives.
+    checked: 2027-01-02
+
+ex:integrals-by-antiderivatives:
+  - decl: [integral_rpow, integral_sin, integral_one_div_one_add_sq, Real.arctan_one, integral_log, integral_sqrt_one_sub_sq]
+    match: general
+    note: >-
+      For the Lebesgue integral, which is equal to the Riemann integral for these continuous functions. For the powers,
+      the sine, and the logarithm the end points are arbitrary, as far as the formula makes sense.
+    checked: 2027-01-02
+
+ex:limits-of-sums-as-integrals:
+  - decl: TauCeti.intervalIntegral.tendsto_riemannSum_zero_one
+    source: tauceti
+    match: partial
+    note: >-
+      The limit of the sums with the left end points i/n, 0 ≤ i < n, for a continuous function f. The three examples are
+      not stated.
+    checked: 2027-01-02
+
+thm:uniform-limits-riemann-integral:
+  - decl: TendstoUniformlyOn.tendsto_intervalIntegral_of_continuousOn
+    match: partial
+    note: >-
+      The limit of the integrals if the functions fₙ are continuous, for the Lebesgue integral. The statement for
+      Riemann integrable functions was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:lebesgue-criterion-riemann:
+  - decl: BoxIntegral.integrable_of_bounded_and_ae_continuousWithinAt
+    match: partial
+    note: >-
+      One direction, for integrals over boxes in ℝⁿ: a bounded function that is continuous almost everywhere is
+      integrable. The other direction was not found in Mathlib or Tau Ceti at these commits.
+    checked: 2027-01-02
+
+thm:riemann-and-lebesgue-integral:
+  - decl: [MeasureTheory.AEContinuous.hasBoxIntegral, MeasureTheory.ContinuousOn.hasBoxIntegral]
+    match: partial
+    note: >-
+      The integrals agree for bounded functions that are continuous almost everywhere, and for continuous functions.
+    checked: 2027-01-02
+  - decl: [TauCeti.BoxIntegral.HenstockIntervalIntegrable.aemeasurable, TauCeti.BoxIntegral.HasHenstockIntervalIntegral.eq_intervalIntegral]
+    source: tauceti
+    match: partial
+    note: >-
+      For the integral of Henstock and Kurzweil, which extends the Riemann integral as a limit of sums
+      (BoxIntegral.HasIntegral.mono in Mathlib). An integrable function is equal almost everywhere to a Borel measurable
+      one. If it is bounded, it is therefore Lebesgue integrable, and the integrals agree. That the limit of sums is
+      the integral of the page is Theorem~\ref{thm:riemann-sums}.
+    checked: 2027-01-02
