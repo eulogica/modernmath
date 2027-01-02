@@ -1122,6 +1122,8 @@ stem	primary	secondary	note
 54-general-topology/105-pseudo-arc	54F15	54F65 54F16 54E52	the pseudo-arc (54F15); its characterisations (54F65); most continua are pseudo-arcs (54F16, 54E52)
 54-general-topology/106-chains-in-the-pseudo-arc	54F15	54E45 54C05	chains and maps to the interval on the pseudo-arc (54F15); coverings of compact metric spaces by chains (54E45); approximation of continuous maps by homeomorphisms (54C05)
 54-general-topology/107-continuous-decompositions-into-pseudo-arcs	54F15	54B15 54C10 54F16	decompositions of chainable continua into pseudo-arcs (54F15); quotient spaces (54B15); open maps (54C10); Whitney maps (54F16)
+54-general-topology/109-extending-homeomorphisms-of-the-pseudo-arc	54F15	54C20 57S05	extension of homeomorphisms from subcontinua of the pseudo-arc (54F15, 54C20); the group of its homeomorphisms (57S05)
+54-general-topology/110-periodic-homeomorphisms-of-chainable-continua	54F15	54H25 57S17	periodic homeomorphisms of the pseudo-arc and of other chainable continua (54F15); their fixed points (54H25); actions of finite groups (57S17)
 54-general-topology/43-extremally-disconnected-spaces	54G05	54D30 54D35	extremally disconnected spaces (54G05); projective compact Hausdorff spaces (54D30); compactifications of discrete spaces (54D35)
 54-general-topology/44-connected-spaces	54D05	54D10 54D35	connected spaces (54D05); connected spaces with separation axioms (54D10); connected compactifications (54D35)
 54-general-topology/45-connected-components	54D05	54B15 54D30	connected components and quasi-components (54D05); the space of components (54B15); components of compact Hausdorff spaces (54D30)
