@@ -3,6 +3,7 @@
   "solution_module": "ModernMath.Proofs.FunctionalAnalysis.BairePrinciples",
   "theorem_names": [
     "ModernMath.uniform_boundedness",
+    "ModernMath.uniform_boundedness_isMeagre",
     "ModernMath.open_mapping",
     "ModernMath.inverse_mapping",
     "ModernMath.closed_graph",
