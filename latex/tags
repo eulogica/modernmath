@@ -22523,3 +22523,5 @@ H7D1 prop:cstar-jb-triple
 H7D2 thm:jb-triple-facts
 H7D3 cor:spaces-without-triple-product
 H7D4 thm:transitive-jb-triples
+J10O sec:sequence-of-arcs-and-pseudo-arcs
+J10P ex:arcs-and-pseudo-arcs-converging-to-a-point
