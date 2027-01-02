@@ -414,7 +414,9 @@ absolutely convergent series can be multiplied, and he gives the series of
 {prf:ref}`ex-cauchy-products`(3) to show that convergence alone is not enough (Chapter VI, §3, pp.
 147–150 of {cite}`Cauchy1821`). His criterion for convergence is stated as necessary and
 sufficient. Its sufficiency rests on the completeness of the real numbers, for which he gives no
-argument.
+argument. The criterion is also in Bolzano's paper of 1817, with the remark that it is not enough
+that the terms tend to $0$, as the series $\frac12+\frac13+\frac14+\cdots$ shows (§§9–10, pp.
+39–40 of {cite}`Bolzano1817`).
 
 The test of {prf:ref}`thm-raabe-test` is proved in {cite:p}`Duhamel1839`, where it is compared
 with the integral test. A note by Raabe says that he had proved the same test before, in the tenth

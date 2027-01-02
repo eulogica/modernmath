@@ -23,8 +23,8 @@ As usual, an interval is a set $I$ of real numbers that contains with any two po
 
 \begin{definition}[Limits and continuity]\label{def:limit-of-function}
 \uses{def:extended-real-numbers}
-\earliest{\cite[Chapter~II, \S2, pp.~34--35]{Cauchy1821} for continuity between two limits and near a value, in words}
-\origin{\cite[B, \S2, Definition~1]{Heine1872} for item (4); \cite[Definitions~4.1, 4.5, 4.25, and~4.33]{Rudin1976} for items (2)--(4); \cite[Definitions~4.2.1 and~4.3.1]{Abbott2015} for limits at real points and item (4)}
+\earliest{\cite[pp.~11--12]{Bolzano1817} for continuity at all values within certain limits}
+\origin{\cite[Chapter~II, \S2, pp.~34--35]{Cauchy1821} for continuity between two limits and near a value, in words; \cite[B, \S2, Definition~1]{Heine1872} for item (4); \cite[Definitions~4.1, 4.5, 4.25, and~4.33]{Rudin1976} for items (2)--(4); \cite[Definitions~4.2.1 and~4.3.1]{Abbott2015} for limits at real points and item (4)}
 Let $D$ be a set of real numbers and $f\colon D\to\mathbb{R}$ a function.
 \begin{enumerate}
 \item An element $a$ of $[-\infty,\infty]$ is an \emph{accumulation point} of $D$ if every basic neighbourhood of $a$ contains a point of $D$ different from $a$.
@@ -133,7 +133,7 @@ By Proposition~\ref{prop:rules-for-function-limits}~(4), $f$ is continuous at $a
 
 \begin{theorem}[Intermediate value theorem by bisection]\label{thm:intermediate-value-bisection}
 \uses{def:limit-of-function}
-\earliest{\cite[Note~III, Theorem~1, pp.~460--462]{Cauchy1821} for item (1), with a division into any number of equal parts}
+\earliest{\cite[\S15, pp.~51--55]{Bolzano1817} for item (2), without bisection; \cite[Note~III, Theorem~1, pp.~460--462]{Cauchy1821} for item (1), with a division into any number of equal parts}
 \origin{\cite[B, \S3, Theorem~2, pp.~185--186]{Heine1872} for zeros; \cite[Theorem~4.23]{Rudin1976} for item (2); \cite[Theorem~4.5.1]{Abbott2015} for item (2); \cite[Theorem~4.33]{Apostol1974} for item (2)}
 Let $a<b$ be real numbers, and let $f\colon[a,b]\to\mathbb{R}$ be a continuous function.
 \begin{enumerate}
@@ -295,7 +295,9 @@ Thomae's function (Example~\ref{ex:thomae-function}) is continuous at all irrati
 
 \history
 
-Cauchy's textbook of 1821 calls a function continuous between two limits if, between these limits, an infinitely small increment of the variable always produces an infinitely small increment of the function, and it speaks also of continuity in the neighbourhood of a value \cite[Chapter~II, \S2, pp.~34--35]{Cauchy1821}. The intermediate value theorem is deduced there from the picture of a curve that meets a line \cite[Chapter~II, \S2, Theorem~4, pp.~43--44]{Cauchy1821}. A note at the end of the book, on the numerical solution of equations, proves it by repeated division of the interval into $m$ equal parts, and observes that half the length of the interval bounds the error of its midpoint \cite[Note~III, Theorem~1, pp.~460--463]{Cauchy1821}. The bisection of this page is the case $m=2$. Abbott's textbook reports that Bolzano gave an analytic proof of the theorem in 1817, in a paper that also contains a definition of continuity \cite[\S4.5]{Abbott2015}.
+Bolzano's paper of 1817 objects to proofs of the intermediate value theorem that use geometry, time, or motion. It calls a function continuous for the values $x$ within certain limits if for every such $x$ the difference $f(x+\omega)-f(x)$ can be made smaller than any given quantity by taking $\omega$ small enough \cite[pp.~6--12]{Bolzano1817}. Let a property hold for all $x$ below some number, but not for all $x$. Bolzano shows that there is a greatest number $U$ such that the property holds for all $x<U$. He deduces that two continuous functions $f$ and $\varphi$ with $f(\alpha)<\varphi(\alpha)$ and $f(\beta)>\varphi(\beta)$ have the same value at a point between $\alpha$ and $\beta$ \cite[\S\S12 and~15, pp.~41--55]{Bolzano1817}.
+
+Cauchy's textbook of 1821 calls a function continuous between two limits if, between these limits, an infinitely small increment of the variable always produces an infinitely small increment of the function, and it speaks also of continuity in the neighbourhood of a value \cite[Chapter~II, \S2, pp.~34--35]{Cauchy1821}. The intermediate value theorem is deduced there from the picture of a curve that meets a line \cite[Chapter~II, \S2, Theorem~4, pp.~43--44]{Cauchy1821}. A note at the end of the book, on the numerical solution of equations, proves it by repeated division of the interval into $m$ equal parts, and observes that half the length of the interval bounds the error of its midpoint \cite[Note~III, Theorem~1, pp.~460--463]{Cauchy1821}. The bisection of this page is the case $m=2$.
 
 Heine's paper of 1872 on the elements of the theory of functions starts with a construction of the real numbers and then treats continuous functions. A function is continuous at a single value by the condition with two small quantities that is now usual, and Heine shows that this means that it maps sequences with the limit $X$ to sequences with the limit $f(X)$. He credits Cantor with this idea \cite[B, \S2]{Heine1872}. He distinguishes continuity at the single points from uniform continuity. He proves, with sequences that he constructs step by step, that a continuous function on a closed interval with values of both signs has a zero, that it attains its largest and its smallest value, and that it is uniformly continuous \cite[B, \S3]{Heine1872}. The last result is now called the Heine--Cantor theorem.
 

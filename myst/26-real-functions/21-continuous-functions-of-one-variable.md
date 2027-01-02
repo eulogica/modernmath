@@ -282,6 +282,15 @@ Thomae's function ({prf:ref}`ex-thomae-function`) is continuous at all irrationa
 
 % history
 
+Bolzano's paper of 1817 objects to proofs of the intermediate value theorem that use geometry,
+time, or motion. It calls a function continuous for the values $x$ within certain limits if for
+every such $x$ the difference $f(x+\omega)-f(x)$ can be made smaller than any given quantity by
+taking $\omega$ small enough (pp. 6–12 of {cite}`Bolzano1817`). Let a property hold for all $x$
+below some number, but not for all $x$. Bolzano shows that there is a greatest number $U$ such
+that the property holds for all $x<U$. He deduces that two continuous functions $f$ and $\varphi$
+with $f(\alpha)<\varphi(\alpha)$ and $f(\beta)>\varphi(\beta)$ have the same value at a point
+between $\alpha$ and $\beta$ (§§12 and 15, pp. 41–55 of {cite}`Bolzano1817`).
+
 Cauchy's textbook of 1821 calls a function continuous between two limits if, between these limits,
 an infinitely small increment of the variable always produces an infinitely small increment of the
 function, and it speaks also of continuity in the neighbourhood of a value (Chapter II, §2, pp.
@@ -290,9 +299,7 @@ a curve that meets a line (Chapter II, §2, Theorem 4, pp. 43–44 of {cite}`Cau
 the end of the book, on the numerical solution of equations, proves it by repeated division of the
 interval into $m$ equal parts, and observes that half the length of the interval bounds the error
 of its midpoint (Note III, Theorem 1, pp. 460–463 of {cite}`Cauchy1821`). The bisection of this
-page is the case $m=2$. Abbott's textbook reports that Bolzano gave an analytic proof of the
-theorem in 1817, in a paper that also contains a definition of continuity (§4.5 of
-{cite}`Abbott2015`).
+page is the case $m=2$.
 
 Heine's paper of 1872 on the elements of the theory of functions starts with a construction of the
 real numbers and then treats continuous functions. A function is continuous at a single value by

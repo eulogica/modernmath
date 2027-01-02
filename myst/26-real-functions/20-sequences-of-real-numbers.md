@@ -434,16 +434,21 @@ the same limit as $f(x+1)-f(x)$, and that $f(x)^{1/x}$ has the same limit as
 $\frac{f(x+1)}{f(x)}$, and Cauchy states both again for sequences. They give the limits of
 $\frac{\log x}x$, $\frac{A^x}x$, and $x^{1/x}$ for $x\to\infty$.
 
-Cauchy states for series the criterion that now has his name, and he says without proof that it is
-sufficient (Chapter VI, §1, pp. 125–126 of {cite}`Cauchy1821`). Dedekind's essay of 1872, which
-constructs the real numbers from the rational numbers by cuts, ends with proofs of two theorems on
-limits. A variable that grows all the time but not beyond all bounds approaches a limit, and so
-does a variable whose variation finally becomes smaller than every given positive number. He shows
-that the first theorem is equivalent to the continuity of the line, which is now called its
-completeness, and he proves the second one with the numbers that are now called the limit superior
-and the limit inferior (§7 of {cite}`Dedekind1872`). In the same year Heine published a
-construction of the real numbers by sequences of rational numbers that satisfy Cauchy's criterion,
-with an acknowledgement to Cantor {cite:p}`Heine1872`.
+The criterion that now has Cauchy's name is in Bolzano's paper of 1817 on the intermediate value
+theorem. If the difference between the $n$-th term and every later term becomes smaller than any
+given quantity for large $n$, then there is exactly one fixed value that the terms approach.
+Bolzano's argument shows that this value can be determined as exactly as one wishes, but it does
+not prove that the value exists (§7, pp. 35–38 of {cite}`Bolzano1817`). Cauchy states the
+criterion for series, and he says without proof that it is sufficient (Chapter VI, §1, pp. 125–126
+of {cite}`Cauchy1821`). Dedekind's essay of 1872, which constructs the real numbers from the
+rational numbers by cuts, ends with proofs of two theorems on limits. A variable that grows all
+the time but not beyond all bounds approaches a limit, and so does a variable whose variation
+finally becomes smaller than every given positive number. He shows that the first theorem is
+equivalent to the continuity of the line, which is now called its completeness, and he proves the
+second one with the numbers that are now called the limit superior and the limit inferior (§7 of
+{cite}`Dedekind1872`). In the same year Heine published a construction of the real numbers by
+sequences of rational numbers that satisfy Cauchy's criterion, with an acknowledgement to Cantor
+{cite:p}`Heine1872`.
 
 Euler's *Introductio* of 1748 derives the exponential series from the power $\bigl(1+\frac
 zi\bigr)^i$ with an infinitely large number $i$, introduces the letter $e$ for the base of the
