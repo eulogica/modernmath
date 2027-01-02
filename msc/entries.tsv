@@ -577,6 +577,7 @@ stem	primary	secondary	note
 26-real-functions/09-derivatives-almost-everywhere	26A24	26A46 26A48 26A45 28A15	absolutely continuous functions (26A46); monotone functions (26A48); functions of bounded variation (26A45); differentiation of measures (28A15)
 26-real-functions/11-integrals-over-intervals	26A42	26A06 26A24 28A25	one-variable calculus (26A06); mean value theorems (26A24); integrals with respect to a measure (28A25)
 26-real-functions/12-improper-integrals	26A42	28A25 40A10	integrals over exhausting sequences of sets (28A25); convergence of integrals (40A10)
+26-real-functions/20-sequences-of-real-numbers	26A03	40A05	limits of sequences (40A05)
 26-real-functions/06-frechet-derivative	26B05	46G05 58C20	derivatives of maps between normed spaces (46G05, 58C20)
 26-real-functions/07-inverse-implicit-functions	26B10	58C15 47J07 46G05	implicit function theorems in Banach spaces (58C15, 47J07); derivatives of maps between Banach spaces (46G05)
 26-real-functions/10-change-of-variables	26B15	28A75 26B10	the measure of the image of a map (28A75); Jacobians (26B10)
