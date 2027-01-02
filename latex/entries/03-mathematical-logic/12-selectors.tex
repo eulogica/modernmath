@@ -38,11 +38,13 @@ selector.
 \earliest{\cite[Lemma, p.~129]{RyllNardzewski1964} for the second claim, put another way: if a complete
   separable metric space is decomposed into closed sets, and the saturation of every open set is
   open, there is a Borel transversal; the orbits form such a decomposition}
-\earliest{\cite[Theorem~4.1, pp.~78--80]{Christensen1974} for the first claim, a more general section
-  theorem; apply it to the scheme of open sets that is described on p.~80}
-\origin{\cite[Theorem~3.4.1, pp.~75--76]{Arveson1976} for the first claim, put another way: the quotient
-  map onto $X/E$ has a Borel cross section; \cite[Propositions~3.4.6 and~3.4.7, pp.~87--88]{Gao2009};
-  \cite[Theorem~12.16, p.~78]{Kechris1995} for the first claim}
+\earliest{\cite[Lemma~2, p.~279]{Dixmier1962} for the first claim, with a Borel set that meets each
+  class in exactly one point}
+\origin{\cite[Theorem~4.1, pp.~78--80]{Christensen1974} for the first claim, a more general section
+  theorem; apply it to the scheme of open sets that is described on p.~80;
+  \cite[Theorem~3.4.1, pp.~75--76]{Arveson1976} for the first claim, put another way: the quotient
+  map onto $X/E$ has a Borel cross section; \cite[Propositions~3.4.6 and~3.4.7, pp.~87--88]{Gao2009}}
+\source{see also \cite[Theorem~12.16, p.~78]{Kechris1995}, for the first claim}
 \otherhypotheses{\cite[Theorem~5.1, p.~291]{Srivastava1979} and \cite[Theorem~5.9.2,
   pp.~213--214]{Srivastava1998}: for the first claim it is enough that the classes are $G_\delta$}
 Let $E$ be an equivalence relation on a Polish space $X$ whose classes are
@@ -178,12 +180,16 @@ belongs to $\sigma(\boldsymbol{\Sigma}^1_1)$.
 \uses{def:universally-measurable}
 \earliest{\cite[pp.~597--598]{Jankoff1941} for analytic sets in the plane; the proof shows that the sets
   $\{f>c\}$ are countable unions of differences of two analytic sets}
-\origin{\cite[Theorem~3.4.3, pp.~77--78]{Arveson1976} for a universally measurable map, put another
+\origin{\cite[Lemma~5, pp.~448--451]{vonNeumann1949} for a continuous real function on an analytic
+  subset of a Polish space, which has a right inverse that is measurable for a given measure; the proof
+  has the same differences of analytic sets;
+  \cite[Theorem~3.4.3, pp.~77--78]{Arveson1976} for a universally measurable map, put another
   way: the projection of $P$ onto its image has an absolutely measurable cross section;
   \cite[Theorem~18.1, pp.~120--121]{Kechris1995}; \cite[Theorems~5.5.2 and~5.5.3,
-  pp.~198--199]{Srivastava1998}, for Polish spaces; \cite[Theorem~8.5.3, pp.~268--269]{Cohn2013} for
-  the first claim; \cite[Theorem~2.54, pp.~29--30]{Hjorth2000} for the last sentence}
+  pp.~198--199]{Srivastava1998}, for Polish spaces; \cite[Theorem~2.54,
+  pp.~29--30]{Hjorth2000} for the last sentence}
 \source{\cite[Theorem~6.4.3]{Gao2009}}
+\source{see also \cite[Theorem~8.5.3, pp.~268--269]{Cohn2013}, for the first claim}
 Let $X,Y$ be standard Borel spaces and $P\subseteq X\times Y$ an analytic set.
 There is a $\sigma(\boldsymbol{\Sigma}^1_1)$-measurable map $f$, defined on the
 projection of $P$ to $X$, with $(x,f(x))\in P$ for all $x$ in its domain. In particular, for Polish $X$ and $Y$
@@ -239,20 +245,24 @@ Jankoff, proved in 1941 that an analytic set in the plane has a uniformisation t
 and is a countable intersection of countable unions of differences of two analytic sets
 \cite[p.~597]{Jankoff1941}; it is also Lebesgue measurable \cite[p.~598]{Jankoff1941}. The paper says that
 Lusin had already uniformised the analytic sets by sets of the $\sigma$-algebra that they generate
-\cite[p.~597]{Jankoff1941}. Von Neumann proved a measurable selection theorem in the paper on the reduction
-theory of rings of operators \cite{vonNeumann1949}. The paper appeared in 1949, but the result was obtained
-before the war \cite[p.~272]{Moschovakis1980}. Theorem~\ref{thm:jankov-von-neumann} bears the two names, as
-in the books of Gao \cite[Theorem~6.4.3]{Gao2009} and Hjorth \cite[Theorem~2.54]{Hjorth2000}.
+\cite[p.~597]{Jankoff1941}. Von Neumann proved in the paper on the reduction theory of rings of operators
+that a continuous real function on an analytic set has a measurable right inverse, whose value at a point is
+the least one in a lexicographic order \cite[Lemma~5, pp.~448--451]{vonNeumann1949}. The paper appeared in
+1949, but it was written in 1937 and 1938 \cite[p.~401]{vonNeumann1949}.
+Theorem~\ref{thm:jankov-von-neumann} bears the two names, as in the books of Gao
+\cite[Theorem~6.4.3]{Gao2009} and Hjorth \cite[Theorem~2.54]{Hjorth2000}.
 
-For classes that are closed, Ryll-Nardzewski proved in 1964 that a decomposition of a complete separable
-metric space has a Borel transversal if the saturation of every open set is open \cite[Lemma,
-p.~129]{RyllNardzewski1964}. Such results were also used in the theory of C*-algebras: Effros applied in
-1965 a lemma of Dixmier to closed orbits \cite[p.~49]{Effros1965}, and Arveson proves a variation of a
-theorem of Dixmier \cite[Theorem~3.4.1, p.~75]{Arveson1976}. In 1965 Kuratowski and Ryll-Nardzewski proved a
-general theorem on Borel selectors for maps whose values are closed sets
-\cite{KuratowskiRyllNardzewski1965}, which is Theorem~5.2.1 in the book of Srivastava
-\cite[p.~189]{Srivastava1998}. Proposition~\ref{prop:closed-classes-selector} is of this kind, and
-Srivastava extended the statement in 1979 to classes that are $G_\delta$ \cite[Theorem~5.1,
+For classes that are closed, Dixmier proved in 1962 that there is a Borel set with exactly one point in each
+class if the saturation of every open set is Borel, and applied this to the cosets of a closed subgroup of a
+Polish group \cite[Lemmas~2 and~3, p.~279]{Dixmier1962}. Ryll-Nardzewski proved in 1964 that a decomposition
+of a complete separable metric space has a Borel transversal if the saturation of every open set is open
+\cite[Lemma, p.~129]{RyllNardzewski1964}. Such results were used in the theory of C*-algebras: Dixmier's
+paper is on the representations of these algebras, Effros applied Dixmier's lemma in 1965 to closed orbits
+\cite[p.~49]{Effros1965}, and Arveson proves a variation of a theorem of Dixmier \cite[Theorem~3.4.1,
+p.~75]{Arveson1976}. In 1965 Kuratowski and Ryll-Nardzewski proved a general theorem on Borel selectors for
+maps whose values are closed sets \cite{KuratowskiRyllNardzewski1965}, which is Theorem~5.2.1 in the book of
+Srivastava \cite[p.~189]{Srivastava1998}. Proposition~\ref{prop:closed-classes-selector} is of this kind,
+and Srivastava extended the statement in 1979 to classes that are $G_\delta$ \cite[Theorem~5.1,
 p.~291]{Srivastava1979}. This answered a question of Kallman and Mauldin, who had proved it for classes that
 are both $F_\sigma$ and $G_\delta$ \cite[pp.~283 and~291]{Srivastava1979}; a proof is also in the book
 \cite[Theorem~5.9.2, pp.~213--214]{Srivastava1998}.

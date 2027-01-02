@@ -35,13 +35,12 @@ $T^0$ is the identity.
 \begin{definition}[Shift, internal maps, and shift-commuting maps]\label{def:shift-commuting-map}
 \uses{def:cube-infinite-subsets, def:e0}
 \earliest{\cite[Example~3.2, p.~10]{KechrisSoleckiTodorcevic1999} for the shift, on strictly increasing sequences}
-\earliest{\cite[Theorem~1.4, p.~228, and Lemma~4.2, pp.~237--240]{TodorcevicVidnyanszky2021} for maps that commute with the shift, between
-  Borel sets of infinite sets, without a definition}
-\origin{\cite[p.~226]{TodorcevicVidnyanszky2021} for the shift on sets;
+\earliest{\cite[Definition~4, p.~1865]{DiPriscoTodorcevic2006} for item (2), with $M=\mathbb{N}$}
+\origin{\cite[p.~1862]{DiPriscoTodorcevic2006} and \cite[p.~226]{TodorcevicVidnyanszky2021} for the shift on sets;
   \cite[Section~2.1, p.~2, and Example~3.3, p.~6]{BursicsImolayKocsisLyonsVidnyanszky2026} for maps that commute;
   \cite[Section~6, p.~18, and Section~6.2, p.~20]{LupiniHypersmooth2026} for items (3) and (4)}
-\othername{maps that commute with the shift are called \emph{shift-invariant} in \cite[Theorem~1.4,
-  p.~228]{TodorcevicVidnyanszky2021}}
+\othername{maps that commute with the shift are called \emph{shift-invariant} in \cite[Definition~4,
+  p.~1865]{DiPriscoTodorcevic2006} and \cite[Theorem~1.4, p.~228]{TodorcevicVidnyanszky2021}}
 Let $M\subseteq\mathbb{N}$ be infinite.
 \begin{enumerate}
 \item The \emph{shift} $S\colon[M]^\omega\to[M]^\omega$ deletes the least element: $S(x)=x\setminus\{x_0\}$. So $S^a(x)_n=x_{a+n}$ for all
@@ -105,6 +104,8 @@ before the least element of $V(x)$.
 \uses{def:shift-commuting-map, def:cube-infinite-subsets, def:borel-sets}
 \origin{\cite[Section~1.2, p.~6]{LupiniHypersmooth2026} for item (5), and \cite[Section~7,
   p.~25]{LupiniHypersmooth2026} for the formula in item (2)}
+\otherhypotheses{\cite[Proposition~3, p.~1865]{DiPriscoTodorcevic2006} for item (2) and continuous maps $V$ that commute with the
+  shift and need not be internal: $V(x)_n=V(S^n(x))_0$, and this number depends only on a finite initial segment of $S^n(x)$}
 Let $M\subseteq\mathbb{N}$ be infinite.
 \begin{enumerate}
 \item Let $p\colon[M]^\omega\to\mathbb{N}$ be a Borel map with $p(x)\leq p(S(x))$ for all $x$. Then
@@ -198,7 +199,8 @@ of the map. If it will, one takes the next element of $y$, and otherwise one tak
 \otherhypotheses{\cite[Section~7, p.~25]{LupiniHypersmooth2026} without the parameter $c$, for maps such that
   $V(x)\subseteq S(x)$ for all $x$ and $x\mapsto\min V(x)$ separates first elements; \cite[Lemma~6.1, p.~19, and
   Section~6, p.~24]{LupiniHypersmooth2026} for the map $A(x)_n=x_{n+x_n}$, with fibres that have the cardinality of
-  the continuum}
+  the continuum; \cite[Theorem~3, pp.~1868--1869]{DiPriscoTodorcevic2006} for the inclusion $[Q]^\omega\subseteq V([M]^\omega)$ and
+  continuous maps $V$ that need not be internal, under a condition on a canonical form of $V$, which holds if $V$ is internal}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel internal map that commutes with the shift.
 \begin{enumerate}
 \item There are an infinite set $Q\subseteq M$ and a continuous map $L\colon[Q]^\omega\times2^{\mathbb{N}}\to[M]^\omega$ such that
@@ -310,7 +312,8 @@ equality, is a finite Borel colouring.
 \begin{lemma}[Removing powers of the shift]\label{lem:shift-commuting-thinning}
 \uses{def:shift-commuting-map, def:shift-difference, def:borel-sets}
 \otherhypotheses{\cite[Section~7, pp.~24--25]{LupiniHypersmooth2026} if $x\setminus V(x)$ is infinite for every $x$;
-  then condition (2) holds}
+  then condition (2) holds; \cite[proof of Proposition~6, pp.~1867--1868]{DiPriscoTodorcevic2006} if there is an $n$ such that
+  $V(x)_0$ depends only on the first $n$ elements of $x$; then condition (1) holds}
 Let $M\subseteq\mathbb{N}$ be infinite, and let $V\colon[M]^\omega\to[M]^\omega$ be a Borel internal map that commutes with the shift. There
 are an infinite set $N\subseteq M$, a number $j\in\mathbb{N}$, and a Borel internal map $W\colon[N]^\omega\to[N]^\omega$ that commutes with
 the shift, such that
@@ -924,12 +927,16 @@ would be necessary. This shows that Ramsey's theorem does not extend to the part
 \cite[Theorem~1, p.~339]{NesetrilRodl1985}.
 
 Maps that commute with the shift were studied before, under the name of shift-invariant maps. Di Prisco and
-Todorcevic published canonical forms for them in 2006 \cite{DiPriscoTodorcevic2006}. As Vidnyánszky reports
-in the slides of a talk of 2025, they proved that every Borel homomorphism of the graph of the shift into
-itself is given, on the infinite subsets of some infinite set, by a function of finite initial segments
-\cite[p.~34]{Vidnyanszky2025}. Todorcevic and Vidnyánszky used such maps in 2021 to pass from Borel sets to
-closed sets without a change of the Borel chromatic number \cite[Theorem~1.4,
-p.~228]{TodorcevicVidnyanszky2021}.
+Todorcevic studied the continuous ones in 2006. They proved that such a map is given by a function of finite
+initial segments, and brought this function to a canonical form on the infinite subsets of some infinite set
+\cite[Proposition~3, p.~1865, and p.~1867]{DiPriscoTodorcevic2006}. They used this to answer a question of
+Kechris, Solecki, and Todorcevic: on some Borel set of infinite sets that is closed under the shift, the
+graph of the shift has no Borel colouring with finitely many colours, although the set does not contain all
+infinite subsets of any infinite set \cite[Section~4, p.~1869]{DiPriscoTodorcevic2006}. In the slides of a
+talk of 2025, Vidnyánszky states the first result for the Borel homomorphisms of the graph of the shift into
+itself, on the infinite subsets of some infinite set \cite[p.~34]{Vidnyanszky2025}. Todorcevic and
+Vidnyánszky used such maps in 2021 to pass from Borel sets to closed sets without a change of the Borel
+chromatic number \cite[Theorem~1.4, p.~228]{TodorcevicVidnyanszky2021}.
 
 The answers date from December 2026, and they are contained in preprints that have not been refereed. Wang
 found two commuting maps, on a space of arrays made from infinite sets of natural numbers, that generate a
