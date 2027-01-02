@@ -129,7 +129,11 @@ def classify(src=None, links=None, types=None):
         if status is None:
             status = kind_of(proof_cites.get(label, []), types)
         out[label] = status
-    for label, (status, _) in overrides().items():
+    for label, (status, reason) in overrides().items():
+        if not isinstance(reason, str) or not reason.strip():
+            raise ValueError(f"{label}: a status override needs a reason")
+        if status == "certified" and out.get(label) != "certified":
+            raise ValueError(f"{label}: a status override cannot supply formal evidence")
         if label in out:
             out[label] = status
     return out

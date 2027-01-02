@@ -234,8 +234,39 @@ machine); reading a definition means reading all of it. The record holds the SHA
 the declaration's code when it was read, which
 `python3 formal/tools/ledger.py --hash DECL --file FILE` prints with the rest of the
 record. When the code changes, the declaration goes back to the first group until
-it is read again. The hash covers the declaration. Check changes to the prose
-separately, as described above. Only the human reviewer records a review.
+it is read again. Keep each previous record and add new ones at the end, with dates in order. The last record
+for the same source, file and declaration supersedes all earlier records, including an
+earlier approval. Where an earlier record has a later date, none counts until the
+register is corrected.
+
+For native code, the reviewer fills in their name, a calendar date in YYYY-MM-DD
+format and, only after a full independent review, `decision: approved`,
+`scope: full` and `independent: true`. The template starts pending. A person
+other than the preparer compares the statement and its effective definitions.
+An author of the Lean code is not independent: the approval of a person whom the
+`Authors:` line of the module names, or that of a local file it imports, does not
+count, also with initials in place of the first names.
+The editor must verify identity and independence in the review history. The
+program can check the recorded fields but cannot authenticate a person's judgement.
+
+Keep the printed `sha256` and `context_sha256`. The latter covers the full
+module, the local files that it imports, directly or not, the Lake files and the
+toolchain. For statements it also covers the tag, its row of `native-coverage.json`
+and both source pages; for definitions, both editions of the pages that they serve.
+This conservative check reopens a review after a wording or formatting edit, and
+after a change of the pins. A new file of definitions that the module does not
+import leaves it as it is. List other pages whose definitions enter the comparison in
+`also_read` as entry paths without extensions. Both editions of those pages
+enter the context hash too. Editing a separate proof file calls
+for proof checks and leaves an unchanged statement context intact.
+
+In `native-coverage.json` map each permanent tag to its entry and label. Give
+every target a description of the assertions it represents and list the gaps,
+including translations still to justify. An empty list is a proposal for
+review. `tools/check.py` refuses a row that disagrees with the tags, the statement
+file or the pages. Missing rows, open gaps and partial native links prevent
+a certificate from counting for the whole result. A separate qualifying
+Mathlib or Tau Ceti link keeps its own standing.
 
 ## What readers see of the Lean code
 
@@ -243,7 +274,7 @@ Every declaration of Lean code that the sites show carries a flag for where it c
 from: **Mathlib** or **Tau Ceti**, imported (whose code ModernMath accepts as it is), or
 **ModernMath**, native (`formal.PROVENANCE`). ModernMath's own code carries two more
 flags: its review by a person, from `reviews.yaml` through the ledger (*not reviewed by a
-person*, *reviewed by NAME, DATE*, or *changed since its review*), and its way upstream,
+person*, *reviewed by NAME, DATE*, or *no current full approval*), and its way upstream,
 from `upstream.yaml` (*candidate for a Tau Ceti roadmap*, *being revised for Mathlib*,
 *proposed to Mathlib*, …). The build reads both files again, so a flag changes as soon as
 a review or a stage is recorded. The page *Formalisation* of the LaTeX site lists
@@ -273,7 +304,7 @@ is. Each property below is decided on its own, and none implies another:
 * a certificate is **authenticated** when the verification manifest records its exact
   bytes as verified; this says who issued it, not that the proof is correct;
 * it is **stale** when a Lean file it read has changed since it was issued (the SHA-256 in
-  `sources`), a local definition file has been added, or the Lean toolchain, the direct pins
+  `sources`), a local definition file has been added, or the complete Lake lock, Lean toolchain, direct pins
   of Mathlib and Tau Ceti, or the Mathlib commit of `sources.yaml` have changed;
 * it is **consistent** when, not being stale, its tag, label, declarations, statements,
   coverage and comparator configuration reconcile with the repository
@@ -282,15 +313,16 @@ is. Each property below is decided on its own, and none implies another:
   `reviews.yaml`, which may be recorded after the certificate was issued; this is never read
   off the certificate, and no tool writes a review;
 * it is **current** when it is authenticated, not stale and consistent, and it **counts**
-  when it is also full and reviewed: the result is then flagged *certified*
+  when it covers all targets, the page mapping has no gaps and the independent
+  review is current. The result is then eligible for *certified*
   (`latex/tools/status.py`).
 
 Under each statement with a current certificate, both sites add a line *Certificate*. The
 tag page has a section *Certificate* with the certified Lean statements, the checks, the
 provenance verified at the build (or why it was not), the commits, and how to check it
 again, and the page *Formalisation* lists every certificate with its provenance, coverage,
-review and state. The atlas counts a current certificate, reviewed or not, as formalising
-its statement (in full or in part). To see the certificates in a local build, put them in
+review and state. The atlas gives a current certificate partial credit until all criteria
+for full coverage hold. To see the certificates in a local build, put them in
 `_certificates/` and authenticate them (with `gh` logged in):
 
     mkdir -p _certificates && git fetch origin formal-data && \

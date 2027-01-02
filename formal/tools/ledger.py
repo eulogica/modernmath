@@ -22,7 +22,7 @@ Usage:
   python3 formal/tools/ledger.py --hash DECL [--file FILE]
       print the record a reviewer adds to formal/reviews.yaml for DECL (FILE, under
       formal/lean, tells apart a theorem that a statement file and a proof file both
-      declare); the reviewer fills in their name and the date
+      declare); the reviewer supplies their name, date, decision, scope and independence
 """
 import argparse
 import hashlib
@@ -36,6 +36,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import formal  # noqa: E402
 import locate  # noqa: E402
+import correspondence  # noqa: E402
 
 FORMAL = formal.FORMAL
 LEAN = FORMAL / "lean"
@@ -103,18 +104,19 @@ def classify(items, revs):
         if it["source"] in formal.COUNTING_SOURCES:  # accepted without review
             it["group"], it["review"] = 2, NAMES[it["source"]]
             continue
-        mine = [r for r in revs if r.get("decl") == it["decl"]
+        mine = [r for r in revs if isinstance(r, dict) and r.get("decl") == it["decl"]
                 and r.get("source", "modernmath") == it["source"]
-                and (it["source"] != "modernmath" or r.get("file") == it["file"])]
-        current = [r for r in mine if r.get("sha256") == it["sha256"]]
-        if current:
-            r = current[-1]
+                and (it["source"] != "modernmath" or r.get("file") in (it["file"], None))]
+        # The last record supersedes older decisions, even if an old hash matches. One that
+        # names no file approves nothing, but it still supersedes.
+        r = correspondence.latest(mine)
+        if r and correspondence.approved(formal.ROOT, it, r):
             it["group"], it["review"] = 2, f"{r.get('reviewer')}, {r.get('date')}"
             if r.get("scope"):
                 it["review"] += f" ({r['scope']})"
         else:
             it["group"] = 1
-            it["review"] = "changed since its review" if mine else ""
+            it["review"] = "no current full approval" if mine else ""
     return items
 
 
@@ -215,6 +217,8 @@ def main():
                    reviewer="YOUR NAME", date="YYYY-MM-DD")
         if it["source"] == "modernmath":
             rec["file"] = it["file"]
+            rec.update(context_sha256=correspondence.context(formal.ROOT, it),
+                       decision="pending", scope="pending", independent=False)
         print(yaml.safe_dump([rec], sort_keys=False, allow_unicode=True))
         return
     md, js = build()
