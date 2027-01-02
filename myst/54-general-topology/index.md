@@ -35,7 +35,8 @@ keep it.
 * [54Fxx Special properties of topological spaces](https://modernmath.com/msc/54Fxx/):
   order topologies, closed orders, monotone maps, topologies on preordered sets with the
   Scott and Lawson topologies, Priestley spaces, chainable and indecomposable continua
-  with the pseudo-arc, its continuous decompositions, and its homeomorphisms, and zero-dimensional spaces with the small inductive dimension.
+  with the pseudo-arc, its continuous decompositions, and its homeomorphisms, arcs and curves of
+  pseudo-arcs, and zero-dimensional spaces with the small inductive dimension.
 * [54Gxx Peculiar topological spaces](https://modernmath.com/msc/54Gxx/): extremally
   disconnected spaces, and scattered spaces with the Cantor–Bendixson derivatives.
 * [54Hxx Connections of general topology with other structures, applications](https://modernmath.com/msc/54Hxx/):
