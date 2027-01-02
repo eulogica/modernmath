@@ -519,8 +519,8 @@ This gives the formula.
 
 Let $\ell$ be the first Lyapunov coefficient of the equilibrium $0$ of {eq}`eq-weak-focus`.
 
-1. There is a real polynomial $W$ in $x$ and $y$ of degree at most $4$ with $W=x^2+y^2+\text{(terms of degree $3$ and $4$)}$ whose
-   derivative along the solutions is
+1. There are real forms $W_3$ and $W_4$ in $x$ and $y$, of degree $3$ and $4$, such that the derivative of $W=x^2+y^2+W_3+W_4$ along the
+   solutions is
 
    $$
    \dot W=2\ell(x^2+y^2)^2+o\bigl((x^2+y^2)^2\bigr)\qquad\text{as }(x,y)\to(0,0).

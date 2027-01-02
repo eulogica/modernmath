@@ -359,7 +359,7 @@ and the claim follows by induction.
 (3) The first statement is (1). From $Q_k^{-1}=R_k(A_k-\sigma_k)^{-1}$ we get $Q_k=(Q_k^{-1})^*=\bigl((A_k-\sigma_k)^*\bigr)^{-1}R_k^*$. The matrix $R_k^*$ is lower triangular. So $R_k^*e_n=\overline r\,e_n$, where $r$ is the last diagonal entry of $R_k$, and
 
 $$
-q_{k+1}=\hat Q_kQ_ke_n=\overline r\,\hat Q_k\bigl((A_k-\sigma_k)^*\bigr)^{-1}e_n=\overline r\,\bigl((A-\sigma_k)^*\bigr)^{-1}q_k . \qedhere
+q_{k+1}=\hat Q_kQ_ke_n=\overline r\,\hat Q_k\bigl((A_k-\sigma_k)^*\bigr)^{-1}e_n=\overline r\,\bigl((A-\sigma_k)^*\bigr)^{-1}q_k .
 $$
 :::
 
