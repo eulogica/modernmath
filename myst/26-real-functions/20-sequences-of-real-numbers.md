@@ -456,13 +456,18 @@ also in the book of Hardy and Wright (Theorem 47 of {cite}`HardyWright2008`). Be
 limit formula for $\exp(z)$ with complex $z$ by comparing the coefficients of the powers of $z$
 (Proposition 9.8 of {cite}`Beals2004`).
 
-Cesàro's note of 1888 proves that the means of a convergent sequence, also with positive weights
-whose sum is infinite, tend to its limit. It deduces the rule for quotients of differences, the
-statement on geometric means, and the passage from quotients to roots that Cauchy had proved
-directly (pp. 51–54 of {cite}`Cesaro1888`). The textbooks of Rudin (Chapter 3 of
-{cite}`Rudin1976`), Abbott (Chapter 2 of {cite}`Abbott2015`), and Knapp (Chapter I, §1 of
-{cite}`Knapp2016c`) treat the other theorems of this page. Abbott derives the Bolzano–Weierstrass
-theorem from nested intervals (Theorem 2.5.5 of {cite}`Abbott2015`).
+Stolz generalised Cauchy's theorem on the differences $f(x+1)-f(x)$ in 1878. For continuous
+monotone functions $f$ and $\varphi$, where $\varphi$ is unbounded, he shows that
+$\frac{f(x)}{\varphi(x)}$ has the same limit for $x\to\infty$ as
+$\frac{f(x+h)-f(x)}{\varphi(x+h)-\varphi(x)}$, also if this limit is infinite, and he applies this
+to quotients of derivatives (§§1–2, pp. 232–238 of {cite}`Stolz1878`). Cesàro's note of 1888
+proves that the means of a convergent sequence, also with positive weights whose sum is infinite,
+tend to its limit. It deduces the rule for quotients of differences, the statement on geometric
+means, and the passage from quotients to roots that Cauchy had proved directly (pp. 51–54 of
+{cite}`Cesaro1888`). The textbooks of Rudin (Chapter 3 of {cite}`Rudin1976`), Abbott (Chapter 2 of
+{cite}`Abbott2015`), and Knapp (Chapter I, §1 of {cite}`Knapp2016c`) treat the other theorems of
+this page. Abbott derives the Bolzano–Weierstrass theorem from nested intervals (Theorem 2.5.5 of
+{cite}`Abbott2015`).
 
 % formalisation-note
 

@@ -430,9 +430,9 @@ made positive and the other ones. For the first class he says that the terms can
 arbitrarily, and for the second class he shows that a suitable order of the terms gives any
 prescribed sum (§3 of {cite}`Riemann1868Trigonometric`). The form with a prescribed limit inferior
 and limit superior is in Theorem 3.54 of {cite}`Rudin1976` and Theorem 8.33 of
-{cite}`Apostol1974`. The theorem on the product of an absolutely convergent and a convergent
-series is attributed to Mertens in both books (Theorem 3.50 of {cite}`Rudin1976`; Theorem 8.46 of
-{cite}`Apostol1974`).
+{cite}`Apostol1974`. Mertens extends Cauchy's theorem on products to the case in which only one of
+the two convergent series converges absolutely (pp. 182–184 of {cite}`Mertens1875`). This form is
+in Theorem 3.50 of {cite}`Rudin1976` and Theorem 8.46 of {cite}`Apostol1974`.
 
 The results of this page are also treated in Chapter VIII of {cite}`Hardy1921`, Chapter 2 of
 {cite}`Abbott2015`, and Chapter 4 of {cite}`Beals2004`. The equivalence of absolute convergence

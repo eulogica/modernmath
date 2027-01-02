@@ -389,7 +389,7 @@ The proposition says nothing about small indices. For example, $\frac{n^{10}}{2^
 
 \begin{theorem}[Stolz--Cesàro theorem]\label{thm:stolz-cesaro}
 \uses{def:limit-real-sequence, prop:exponential-logarithm-powers}
-\earliest{\cite[Chapter~II, \S3, Theorems~3 and~4, p.~59]{Cauchy1821} for item (1) with $b_n=n$, and for item (4)}
+\earliest{\cite[Chapter~II, \S3, Theorems~3 and~4, p.~59]{Cauchy1821} for item (1) with $b_n=n$, and for item (4); \cite[\S1, no.~2, pp.~234--235]{Stolz1878} for item (1), for continuous monotone functions of a real variable}
 \origin{\cite[pp.~51--54]{Cesaro1888} for finite limits; \cite[Theorem~1.47]{Knapp2016c} for item (2) and finite limits}
 Let $(a_n)_{n\geq1}$ and $(b_n)_{n\geq1}$ be sequences of real numbers, and let $\ell\in[-\infty,\infty]$.
 \begin{enumerate}
@@ -442,7 +442,7 @@ Cauchy states for series the criterion that now has his name, and he says withou
 
 Euler's \emph{Introductio} of 1748 derives the exponential series from the power $\bigl(1+\frac zi\bigr)^i$ with an infinitely large number $i$, introduces the letter $e$ for the base of the natural logarithms, and gives its value to many digits \cite[Chapter~VII, \S\S114--125]{Euler1748}. Cauchy proves that the series of the reciprocals of the factorials converges, and estimates the error of its partial sums \cite[Chapter~VI, \S1, pp.~128--129]{Cauchy1821}. The proofs on this page that $\bigl(1+\frac1n\bigr)^n$ tends to the sum of the series and that $e$ is irrational are those of Rudin \cite[Theorems~3.31 and~3.32]{Rudin1976}; the second one is also in the book of Hardy and Wright \cite[Theorem~47]{HardyWright2008}. Beals proves the limit formula for $\exp(z)$ with complex $z$ by comparing the coefficients of the powers of $z$ \cite[Proposition~9.8]{Beals2004}.
 
-Cesàro's note of 1888 proves that the means of a convergent sequence, also with positive weights whose sum is infinite, tend to its limit. It deduces the rule for quotients of differences, the statement on geometric means, and the passage from quotients to roots that Cauchy had proved directly \cite[pp.~51--54]{Cesaro1888}. The textbooks of Rudin \cite[Chapter~3]{Rudin1976}, Abbott \cite[Chapter~2]{Abbott2015}, and Knapp \cite[Chapter~I, \S1]{Knapp2016c} treat the other theorems of this page. Abbott derives the Bolzano--Weierstrass theorem from nested intervals \cite[Theorem~2.5.5]{Abbott2015}.
+Stolz generalised Cauchy's theorem on the differences $f(x+1)-f(x)$ in 1878. For continuous monotone functions $f$ and $\varphi$, where $\varphi$ is unbounded, he shows that $\frac{f(x)}{\varphi(x)}$ has the same limit for $x\to\infty$ as $\frac{f(x+h)-f(x)}{\varphi(x+h)-\varphi(x)}$, also if this limit is infinite, and he applies this to quotients of derivatives \cite[\S\S1--2, pp.~232--238]{Stolz1878}. Cesàro's note of 1888 proves that the means of a convergent sequence, also with positive weights whose sum is infinite, tend to its limit. It deduces the rule for quotients of differences, the statement on geometric means, and the passage from quotients to roots that Cauchy had proved directly \cite[pp.~51--54]{Cesaro1888}. The textbooks of Rudin \cite[Chapter~3]{Rudin1976}, Abbott \cite[Chapter~2]{Abbott2015}, and Knapp \cite[Chapter~I, \S1]{Knapp2016c} treat the other theorems of this page. Abbott derives the Bolzano--Weierstrass theorem from nested intervals \cite[Theorem~2.5.5]{Abbott2015}.
 
 % formalisation-note
 
